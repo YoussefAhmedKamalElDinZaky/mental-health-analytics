@@ -1,0 +1,1001 @@
+Employee_ID|Age|Gender|Job_Role|Industry|Years_of_Experience|Work_Location|Hours_Worked_Per_Week|Number_of_Virtual_Meetings|Work_Life_Balance_Rating|Stress_Level|Mental_Health_Condition|Access_to_Mental_Health_Resources|Productivity_Change|Social_Isolation_Rating|Satisfaction_with_Work|Physical_Activity|Sleep_Quality|Region
+EMP5001|30|M|Cloud Engineer|IT|10|Onsite|36|13|3|High|Good|Yes|No Change|4|Neutral|Weekly|Poor|Asia
+EMP5002|43|M|Cloud Engineer|IT|21|Onsite|38|10|4|Medium|Bad|Yes|Increase|4|Unsatisfied|Daily|Average|North America
+EMP5003|59|F|QA Engineer|IT|20|Remote|43|10|5|Medium|Good|Yes|Decrease|2|Satisfied|None|Average|Africa
+EMP5004|33|Non-binary|Frontend Developer|IT|15|Hybrid|40|7|3|Low|Good|Yes|Increase|3|Neutral|Weekly|Average|North America
+EMP5005|34|Non-binary|Cloud Engineer|IT|3|Hybrid|45|7|1|High|Bad|No|Increase|3|Unsatisfied|None|Average|South America
+EMP5006|49|Prefer not to say|UI/UX Designer|IT|22|Hybrid|32|9|3|High|Good|Yes|Decrease|3|Satisfied|Weekly|Poor|North America
+EMP5007|53|F|Frontend Developer|IT|33|Remote|32|10|3|Medium|Good|No|Increase|4|Satisfied|None|Good|Europe
+EMP5008|34|F|Backend Developer|IT|7|Hybrid|43|15|2|Low|Bad|Yes|Decrease|3|Neutral|Weekly|Poor|Africa
+EMP5009|38|F|Data Scientist|IT|16|Onsite|35|11|3|Low|Good|Yes|Increase|3|Satisfied|None|Good|South America
+EMP5010|45|Non-binary|Cybersecurity Specialist|IT|4|Remote|39|6|4|Low|Good|No|No Change|3|Satisfied|Weekly|Good|Oceania
+EMP5011|22|Non-binary|Frontend Developer|IT|3|Hybrid|27|10|4|Low|Good|Yes|Increase|4|Neutral|Daily|Good|North America
+EMP5012|34|F|Full Stack Developer|IT|8|Remote|44|14|4|High|Bad|No|Decrease|4|Neutral|None|Average|Asia
+EMP5013|42|F|UI/UX Designer|IT|1|Hybrid|47|10|5|Low|Bad|No|Decrease|1|Neutral|Weekly|Average|Europe
+EMP5014|24|Non-binary|IT Support Specialist|IT|2|Remote|29|12|1|Medium|Bad|No|Increase|2|Satisfied|Weekly|Average|Oceania
+EMP5015|54|Prefer not to say|QA Engineer|IT|20|Remote|24|4|3|Low|Good|Yes|No Change|5|Satisfied|None|Good|Oceania
+EMP5016|36|Prefer not to say|Cybersecurity Specialist|IT|13|Onsite|37|5|4|Medium|Good|No|No Change|3|Neutral|Daily|Poor|North America
+EMP5017|57|M|Data Scientist|IT|21|Hybrid|39|9|1|Low|Good|No|No Change|4|Unsatisfied|Daily|Good|North America
+EMP5018|28|Non-binary|IT Support Specialist|IT|2|Remote|54|4|4|Low|Bad|Yes|No Change|2|Unsatisfied|Weekly|Average|Oceania
+EMP5019|46|Non-binary|Data Analyst|IT|16|Hybrid|40|15|4|Low|Good|Yes|Increase|3|Neutral|Daily|Good|North America
+EMP5020|36|M|Cloud Engineer|IT|11|Onsite|59|12|2|High|Good|No|No Change|5|Unsatisfied|None|Poor|North America
+EMP5021|28|Non-binary|QA Engineer|IT|10|Onsite|41|18|3|Medium|Good|No|No Change|4|Unsatisfied|Weekly|Average|Oceania
+EMP5022|37|Prefer not to say|Frontend Developer|IT|9|Rmeote|28|13|4|Low|Good|Yes|Increase|4|Neutral|Daily|Good|Asia
+EMP5023|19|M|Data Analyst|IT|2|Onsite|34|9|1|High|Good|No|Increase|3|Unsatisfied|Weekly|Average|Asia
+EMP5024|58|Prefer not to say|Cybersecurity Specialist|IT|11|Hybrid|32|16|3|High|Good|No|Increase|3|Neutral|None|Average|South America
+EMP5025|45|Non-binary|UI/UX Designer|IT|23|Onsite|39|14|4|Low|Good|Yes|Decrease|5|Neutral|Weekly|Poor|South America
+EMP5026|40|M|Software Engineer|IT|13|Hybrid|45|10|2|High|Bad|Yes|Increase|3|Neutral|Weekly|Average|South America
+EMP5027|22|F|IT Support Specialist|IT|3|Hybrid|44|10|4|Low|Good|Nox|No Change|2|Satisfied|None|Good|Asia
+EMP5028|46|Non-binary|DevOps Engineer|IT|8|Remote|41|10|2|Low|Bad|Yes|Increase|3|Neutral|Weekly|Good|Asia
+EMP5029|49|F|Cybersecurity Specialist|IT|22|Hybrid|32|2|3|Medium|Bad|Yes|Increase|4|Neutral|None|Poor|Africa
+EMP5030|41|Prefer not to say|Frontend Developer|IT|8|Remote|41|3|3|High|Good|Yes|Increase|3|Neutrla|Weekly|Good|Europe
+EMP5031|45|Prefer not to say|Data Scientist|IT|27|Remote|42|10|4|Medium|Bad|No|Decrease|4|Neutral|Daily|Poor|Europe
+EMP5032|31|Non-binary|Software Engineer|IT|12|Onsite|44|15|4|High|Bad|No|No Change|1|Neutral|Weekly|Average|Africa
+EMP5033|57|Prefer not to say|Backend Developer|IT|16|Hybrid|40|11|4|Low|Good|Yes|Decrease|3|Satisfied|Weekly|Good|Oceania
+EMP5034|40|Prefer not to say|QA Engineer|IT|10|Remote|47|11|3|High|Bad|Yse|Decrease|2|Neutral|Weekly|Average|South America
+EMP5035|52|M|Cybersecurity Specialist|IT|28|Hybrid|42|8|2|High|Bad|No|Increase|3|Neutral|Weekly|Poor|Asia
+EMP5036|45|Non-binary|IT Support Specialist|IT|15|Hybrid|47|7|2|High|Good|No|Increase|4|Unsatisfied|Daily|Good|Africa
+EMP5037|56|M|Software Engineer|IT|3|Remote|35|0|4|Low|Good|No|No Change|2|Satisfied|Weekly|Good|Oceania
+EMP5038|59|M|Data Analyst|IT|30|Remote|43|2|2|High|Good|Yes|Increase|5|Unsatisfied|None|Average|Africa
+EMP5039|41|M|IT Support Specialist|IT|23|Onsite|44|11|4|Medium|Good|Yes|Decrease|4|Neutral|Weekly|Poor|North America
+EMP5040|55|Non-binary|Software Engineer|IT|34|Remote|25|10|2|High|Good|No|No Change|4|Neutral|Daily|Good|Africa
+EMP5041|57|M|Backend Developer|IT|12|Onsite|31|10|4|Medium|Good|No|No Change|3|Satisfied|None|Average|Europe
+EMP5042|57|F|Frontend Developer|IT|24|Hybrid|37|5|3|High|Bad|No|No Change|2|Satisfied|Daily|Average|North America
+EMP5043|32|M|Cloud Engineer|IT|12|Remote|43|11|3|Low|Good|Yes|Decrease|1|Neutral|Weekly|Average|Africa
+EMP5044|33|M|Cybersecurity Specialist|IT|11|Onsite|41|10|4|High|Bad|Yes|No Change|3|Satisfied|Daily|Poor|Africa
+EMP5045|56|Non-binary|Full Stack Developer|IT|7|Remote|43|0|3|Low|Good|No|Decrease|2|Unsatisfied|Weekly|Good|Asia
+EMP5046|41|F|QA Engineer|IT|9|Onsite|37|21|3|Medium|Good|No|Decrease|1|Unsatisfied|Daily|Average|Europe
+EMP5047|40|F|Backend Developer|IT|18|Hybrid|38|1|3|Medium|Bad|Yes|No Change|4|Unsatisfied|Daily|Average|Africa
+EMP5048|51|M|DevOps Engineer|IT|17|Hybrid|33|9|3|High|Bad|No|Decrease|1|Neutral|Daily|Poor|North America
+EMP5049|38|M|Data Analyst|IT|19|Hybrid|47|7|1|Medium|Bad|No|No Change|5|Unsatisfied|Weekly|Poor|Oceania
+EMP5050|52|Non-binary|Frontend Developer|IT|29|Hybrid|37|12|4|Low|Good|Yes|No Change|2|Neutral|Weekly|Good|Asia
+EMP5051|60|F|Data Analyst|IT|25|Remote|53|5|3|High|Bad|No|Decrease|4|Neutral|None|Average|Asia
+EMP5052|47|F|UI/UX Designer|IT|15|Onsite|50|17|3|Medium|Bad|Yes|Decrease|3|Unsatisfied|Weekly|Good|Oceania
+EMP5053|40|F|Full Stack Developer|IT|15|Onsite|40|5|1|Medium|Bad|Yes|Increase|3|Neutral|None|Average|North America
+EMP5054|27|Non-binary|Software Engineer|IT|2|Hybrid|38|8|4|Low|Good|No|No Change|4|Satisfied|None|Good|Europe
+EMP5055|42|M|Cloud Engineer|IT|16|Hybrid|55|0|3|High|Good|Yes|Decrease|2|Satisfied|Daily|Average|Europe
+EMP5056|56|F|DevOps Engineer|IT|2|Onsite|28|9|1|High|Bad|No|no change|2|Satisfied|Weekly|Poor|Europe
+EMP5057|36|Prefer not to say|Backend Developer|IT|4|Remote|46|5|4|Medium|Good|No|No Change|3|Neutrla|None|Average|Africa
+EMP5058|32|Prefer not to say|Data Scientist|IT|10|Hybrid|35|4|4|Medium|Bad|Yes|No Change|4|Unsatisfied|None|Good|Oceania
+EMP5059|27|M|Full Stack Developer|IT|6|Onsite|47|13|1|Medium|Bad|No|Decrease|4|Neutral|Weekly|Avergae|Europe
+EMP5060|31|F|IT Support Specialist|IT|5|Onsite|38|8|4|Medium|Good|No|Increase|2|Satisfied|None|Poor|Oceania
+EMP5061|23|M|UI/UX Designer|IT|3|Onsite|31|1|4|High|Good|No|No Change|5|Neutral|Daily|Poor|South America
+EMP5062|27|Prefer not to say|Full Stack Developer|IT|2|Hybrid|24|17|4|Low|Bad|Yes|Decrease|4|Neutral|Weekly|Average|Europe
+EMP5063|25|Prefer not to say|UI/UX Designer|IT|5|Remote|53|0|4|Medium|Good|No|Increase|3|Neutral|None|Average|Oceania
+EMP5064|37|F|Backend Developer|IT|1|Onsite|32|5|5|Medium|Bad|No|No Change|1|Unsatisfied|Weekly|Poor|Europe
+EMP5065|44|M|Software Engineer|it|13|Hyrbid|39|12|2|High|Good|No|No Change|4|Unsatisfied|Weekly|Average|Europe
+EMP5066|29|Non-binary|QA Engineer|IT|7|Hybrid|25|10|3|Medium|Good|No|No Change|3|Neutral|None|Poor|Africa
+EMP5067|24|M|Frontend Developer|IT|5|Onsite|54|11|3|High|Bad|Yes|Increase|4|Unsatisfied|Weekly|Average|Africa
+EMP5068|47|Non-binary|Data Analyst|IT|7|Remote|36|4|4|Meduim|Good|Yes|No Change|3|Neutral|Daily|Average|South America
+EMP5069|53|Prefer not to say|Backend Developer|IT|10|Remote|52|3|4|High|Good|No|No Change|5|Neutral|Daily|Average|South America
+EMP5070|38|F|Data Scientist|IT|1|Onsite|48|16|3|High|Bad|No|Decrease|3|Unsatisfied|Daily|Poor|Europe
+EMP5071|46|Non-binary|Backend Developer|IT|3|Onsite|42|4|3|Low|Good|No|Decrease|3|Satisfied|Weekly|Average|South America
+EMP5072|38|F|IT Support Specialist|IT|15|Remote|38|11|2|Medium|Good|No|Decrease|3|Unsatisfied|Daily|Average|Africa
+EMP5073|28|Prefer not to say|IT Support Specialist|IT|9|Onsite|48|12|3|Low|Bad|Yes|No Change|5|Neutral|Daily|Average|Asia
+EMP5074|59|F|Backend Developer|IT|22|Onsite|34|13|2|High|Bad|Yes|No Change|4|Satisfied|Weekly|Average|North America
+EMP5075|26|F|Cybersecurity Specialist|IT|7|Hybrid|54|11|2|High|Bad|Yes|Increase|3|Satisfied|None|Average|Europe
+EMP5076|45|F|Cloud Engineer|IT|23|Remote|44|9|2|High|Bad|No|No Change|3|Satisfied|Daily|Poor|North America
+EMP5077|41|Prefer not to say|Frontend Developer|IT|9|Hybrid|59|12|4|High|Bad|Yes|No Change|3|Satisfied|None|Average|Asia
+EMP5078|55|Non-binary|UI/UX Designer|IT|11|Hybrid|49|4|5|Medium|Bad|Yes|Increase|3|Neutral|Weekly|Good|Asia
+EMP5079|45|F|Frontend Developer|IT|1|Hybrid|40|8|4|Low|Good|Yes|Increase|5|Unsatisfied|Weekly|Good|Africa
+EMP5080|34|M|Full Stack Developer|IT|11|Onsite|39|15|2|Medium|Good|Yes|Increase|1|Satisfied|Daily|Average|Oceania
+EMP5081|41|M|Frontend Developer|IT|12|Remote|51|3|4|Medium|Bad|No|Decrease|1|Neutral|Weekly|Average|Europe
+EMP5082|58|M|Data Scientist|IT|37|Hybrid|42|3|3|High|Good|No|No Change|3|Unsatisfied|None|Poor|South America
+EMP5083|22|M|Backend Developer|IT|1|Remote|48|9||Medium|Good|Yes|Decrease|4|Satisfied|None|Average|Asia
+EMP5084|33|F|Data Scientist|IT|13|Onsite|16|15|3|High|Bad|No|Decrease|4|Neutral|Weekly|Good|North America
+EMP5085|55|F|Software Engineer|IT|3|Remote|29|8|2|Medium|Good|No|Decrease|3|Unsatisfied|Daily|Poor|Oceanai
+EMP5086|29|Prefer not to say|Frontend Developer|IT|7|Onsite|37|1|3|Medium|Bad|Yes|No Change|3|Satisfied|Daily|Poor|Africa
+EMP5087|24|M|Cybersecurity Specialist|IT|3|Hybrid|50|5|3|High|Bad|Yes|Decrease|1|Satisfied|None|Poor|Europe
+EMP5088|22|Non-binary|UI/UX Designer|IT|4|Hybrid|30|7|4|Hihg|Good|No|Decrease|2|Satisfied|None|Average|North America
+EMP5089|52|Non-binary|UI/UX Designer|IT|32|Remote|58|15|4|High|Good|Yes|Decrease|4|Neutral|Weekly|Poor|South America
+EMP5090|46|Non-binary|QA Engineer|IT|14|Remote|47|8|1|Low|Good|No|No Change|5|Unsatisfied|Weekly|Poor|Europe
+EMP5091|32|Non-binary|DevOps Engineer|IT|3|Hybrid|32|9|3|Low|Good|No|No Change|3|Unsatisfied|None|Good|Asia
+EMP5092|25|Non-binary|Full Stack Developer|IT|1|Onsite|34|11|4|Low|Good|Yes|Increase|1|Unsatisfied|None|Average|Africa
+EMP5093|28|Non-binary|Software Engineer|IT|10|Onsite|58|6|2|High|Bad|No|Decrease|2|Unsatisfied|Weekly|Poor|Europe
+EMP5094|31|M|Cybersecurity Specialist|IT|9|Remote|49|2|2|High|Bad|No|Decrease|3|Unsatisfied|Weekly|Poor|Asia
+EMP5095|45|Non-binary|Backend Developer|IT|2|Onsite|30|5|1|Medium|Good|Yes|Decrease|4|Satisfied|Daily|Average|Oceania
+EMP5096|52|Prefer not to say|Full Stack Developer|IT|34|Onsite|46|14|3|Medium|Good|Yes|Decrease|2|Unsatisfied|None|Average|Oceania
+EMP5097|57|Non-binary|UI/UX Desinger|IT|21|Onsite|47|9|3|Medium|Bad|No|No Change|3|Unsatisfied|None|Average|South America
+EMP5098|52|M|UI/UX Designer|IT|30|Hybrid|46|2|3|Low|Good|Yes|No Change|3|Satisfied|Daily|Good|Asia
+EMP5099|24|F|Backend Developer|IT|6|Hybrid|60|16|3|Medium|Bad|No|Decrease|1|Satisfied|Daily|Good|South America
+EMP5100|42|F|Cybersecurity Specialist|IT|3|Remote|34|4|3|Medium|Good|Yes|No Change|2|Satisfied|Weekly|Average|Europe
+EMP5101|55|M|Data Analyst|IT|28|Onsite|39|11|3|Low|Good|Yes|No Change|2|Satisfied|None|Good|Africa
+EMP5102|26|Non-binary|Cloud Engineer|IT|1||37|13|1|High|Bad|Yes|Decrease|3|Satisfied|Weekly|Average|Oceania
+EMP5103|60|Non-binary|UI/UX Desinger|IT|18|Remote|17|12|3|Low|Good|No|No Change|3|Unsatisfied|None|Poor|Oceania
+EMP5104|31|F|Data Analyst|IT|6|Onsite|39|15|2|High|Good|Yes|Decrease|4|Satisfied|Weekly|Poor|Africa
+EMP5105|46|Non-binary|Data Analyst|IT|11|Remote|46|2|4|High|Good|No|Decrease|4|Satisfied|Daily|Poor|Oceania
+EMP5106|56|M|IT Support Specialist|IT|4|Remote|35|13|4|Low|Bad|No|Decrease|2|Unsatisfied|Daily|Average|Asia
+EMP5107|28|Prefer not to say|Data Analyst|IT|8|Hybrid|55|6|3|Medium|Good|Yes|No Change|2|Satisfied|None|Average|Oceania
+EMP5108|53|M|Software Engineer|IT|19|Remote||4|5|Low|Good|No|No Change|2|Neutral|Daily|Average|Oceania
+EMP5109|53|Prefer not to say|IT Support Specialist|it|20|Remote|39|3|5|High|Bad|Yes|No Change|4|Neutral|None|Poor|North America
+EMP5110|52|Non-binary|Backend Developer|IT|27|Hybrid|35|8|4|Low|Good|Yes|Decrease|5|Neutral|Weekly|Good|Europe
+EMP5111|58|Prefer not to say|Software Engineer|IT|3|Onsite|29|12|3|Low|Good|No| decrease |3|Unsatisfied|None|Good|Africa
+EMP5112|36|M|DevOps Engineer|IT|4|Remote|21|9|3|Low|Good|No|Decrease|4|Neutral|Weekly|Good|Europe
+EMP5113|27|Non-binary|Data Analyst|IT|5|Hybrid|43|14|3|Medium|Bad|No|No Change|2|Unsatisfied|Daily|Good|Europe
+EMP5114|37|Non-binary|QA Engineer|IT|3|Remote|40|8|5|Medium|Bad|No|No Change|3|Unsatisfied|Weekly|Poor|North America
+EMP5115|43|Non-binary|Cloud Engineer|it|2|Onsite|28|18|5|Medium|Good|Yes|Increase|2|Satisfied|None|Poor|South America
+EMP5116|31|Prefer not to say|DevOps Engineer|IT|7|Hybrid|43|6|3|High|Good|No|No Change|3|Satisfied|Daily|Poor|Africa
+EMP5117|40|M|UI/UX Designer|IT|16|Remote|53|9|4|High|Good|No|Decrease|4|Neutral|Weekly|Good|Oceania
+EMP5118|31|F|Cloud Engineer|IT|3|Remote|48|7|2|Medium|Good|Nox|Increase|4|Unsatisfied|Weekly|Average|Oceania
+EMP5119|35|Prefer not to say|Backend Developer|IT|-2|Onsite|42|8|4|Low|Good|No|Increase|3|Satisfied|Weekly|Average|Africa
+EMP5120|23|Prefer not to say|QA Engineer|IT|2|Hybrid|50|0|3|High|Good|Yes|No Change|3|Satisfied|None|Poor|North America
+EMP5121|30|M|Data Analyst|IT|4|Hybrid|38|15|1|High|Good|Yes|Increase|1|Neutral|Weekly|Poor|Asia
+EMP5122|24|Prefer not to say|Data Analyst|IT|3|Onsite|57|11|1|High|Bad|Yes|Increase|1|Unsatisfied|None|Poor|Asia
+EMP5123|46|Non-binary|Cybersecurity Specialist|IT|5|Onsite|44|18|1|High|Bad|Yes|Decrease|3|Unsatisfied|Weekly|Poor|Asia
+EMP5124|50|Prefer not to say|Frontend Developer|IT|8|Hybrid|29|8|3|High|Bad|Yes|No Change|4|Neutral|Weekly|Poor|Oceania
+EMP5125|29|Prefer not to say|DevOps Engineer|IT|11|Hybrid|39|4|5|High|Bad|Yes|No Change|1|Neutral|None|Average|Europe
+EMP5126|25|F|DevOps Engineer|IT|7|Remote|46|5|2|High|Good|No|Increase|2|Unsatisfied|Daily|Poor|South America
+EMP5127|37|F|QA Engineer|IT|19|Hybrid|42|2|3|High|Bad|Yes|Decrease|4|Satisfied|Weekly|Average|Africa
+EMP5128|41|F|Cloud Engineer|IT|19|Remote|37|12|4|Low|Good|No|No Change|5|Satisfied|Weekly|Good|Africa
+EMP5129|55|Prefer not to say|Data Analyst|IT|12|Onsite|26|0|2|High|Bad|No|No Change|3|Satisfied|None|Poor|Africa
+EMP5130|48|F|Cybersecurity Specialist|IT|4|Remote|37|10|3|Low|Good|Yes|Decrease|2|Unsatisfied|Weekly|Good|Asia
+EMP5131|59|Prefer not to say|Full Stack Developer|IT|40|Hybrid|43|5|3|Medium|Bad|No|No Change|4|Neutral|Daily|Average|Asia
+EMP5132|43|Prefer not to say|Cybersecurity Specialist|IT|3|Hybrid|32|21|4|Medium|Bad|No|No Change|4|Neutral|Weekly|Average|Oceania
+EMP5133|34|F|IT Support Specialist|IT|6|Onsite|54|8|4|Medium|Good|No|Increase|3|Unsatisfied|None|Average|South America
+EMP5134|31|Non-binary|Cybersecurity Specialist|IT|3|Onsite|34|15|5|Low|Good|No|Decrease|4|Unsatisfied|Weekly|Poor|South America
+EMP5135|29|Prefer not to say|QA Engineer|IT|1|Hybrid|39|8|4|Low|Good|No|Increase|1|Satisfied|None|Average|Asia
+EMP5136|40|Prefer not to say|Full Stack Developer|IT|13|Remote|38|12|4|Low|Bad|Yes|No Change|1|Unsatisfied|Weekly|Poor| asia 
+EMP5137|60|Non-binary|Frontend Developer|IT|16|Hybrid|48|17|4|High|Good|Yes|Decrease|1|Neutral|Weekly|Average|South America
+EMP5138|58|F|UI/UX Designer|IT|16|Remote|34|6|2|Low|Good|No|No Change|3|Neutral|Weekly|Average|North America
+EMP5139|60|Prefer not to say|Full Stack Developer|IT|24|Remote|37|6|2|Medium|Good|Yes|Decrease|3|Neutral|Daily|Average|North America
+EMP5140|33|M|Cloud Engineer|IT|13|Remote|48|10|3|Medium|Good|No|Decrease|3|Neutral|Daily|Poor|Africa
+EMP5141|25|Non-binary|Cybersecurity Specialist|IT|7|Hybrid|47|6|1|Medium|Good|Yes|Increase|2|Unsatisfied|Weekly|Poor|Asia
+EMP5142|49|Prefer not to say|Frontend Developer|IT|23|Remote|41|8|3|Medium|Good|No|Increase|4|Satisfied|None|Average|Africa
+EMP5143|23|M|Full Stack Developer|IT|1|Hybrid|26|0|3|Medium|Bad|Yes|No Change|1|Unsatisfied|None|Poor|South America
+EMP5144|56|Non-binary|Data Scientist|IT|10|Hybrid|45|7|3|High|Bad|No|Decrease|4|Unsatisfied|Weekly|Average|Oceania
+EMP5145|52|Prefer not to say|IT Support Specialist|IT|1|Remote|29|11|5|Medium|Good|Yes|No Change|4|Neutral|None|Good|South America
+EMP5146|58|Non-binary|Software Engineer|IT|39|Hybrid|24|14|3|Low|Good|Yes|Increase|4|Unsatisfied|None|Average|South America
+EMP5147|51|Prefer not to say|DevOps Engineer|IT|14|Hybrid|52|17|3|High|Bad|No|Increase|1|Unsatisfied|Weekly|Poor|Europe
+EMP5148|23|F|Cloud Engineer|IT|3|Remote|38|10|3|High|Bad|No|Decrease|1|Neutral|None|Average|Africa
+EMP5149|57|Non-binary|Software Engineer|IT|21|Onsite|27|8|1|High|Good|No|No Change|2|Neutral|Weekly|Good|Europe
+EMP5150|26|F|Data Scientist|IT|5|Hybrid|32|6|2|Medium|Bad|No|No Change|2|Unsatisfied|Daily|Average|Africa
+EMP5151|49|M|DevOps Engineer|IT|4|Remote|49|6|2|Medium|Bad|Yes|Decrease|4|Unsatisfied|Weekly|Average|North America
+EMP5152|24|Prefer not to say|Cloud Engineer|IT|4|Remote|42|3|2|High|Bad|No|Increase|4|Neutral|Weekly|Average|Africa
+EMP5153|41|Non-binary|IT Support Specialist|IT|13|Remote|27|5|3|High|Good|No|No Change|3|Satisfied|Daily|Average|Europe
+EMP5154|47|M|Software Engineer|IT|11|Remote|49|21|1|High|Bad|Yes|Decrease|3|Unsatisfied|Weekly|Poor|Asia
+EMP5155|52|F|Cybersecurity Specialist|IT|31|Remote|43|17|1|Medium|Good|No|Increase|3|Neutral|Weekly|Average|Europe
+EMP5156|35|Non-binary|Frontend Developer|IT|5|Remote|46|12|2|High|Good|No|No Change|1|Satisfied|None|Average|Oceania
+EMP5157|57|F|Cybersecurity Specialist|IT|9|Remote|51|1|3|High|Bad|Yes|No Change|3|Satisfied|Daily|Average|Oceania
+EMP5158|53|F|DevOps Engineer|IT|26|Hybrid|28|10|1|Low|Good|Yes|No Change|5|Unsatisfied|Daily|Good|Asia
+EMP5159|51|M|Data Scientist|IT|5|Remote|26|13|3|Medium|Good|Yes|Increase|2|Neutral|Daily|Average|North America
+EMP5160|39|Non-binary|DevOps Engineer|IT|6|Remote|42|7|4|Medium|Good|Yes|No Change|4|Satisfied|Daily|Average|Asia
+EMP5161|49|M|Frontend Developer|IT|12|Hybrid|50|15|4|High|Good|Yes|Decrease|2|Neutral|Weekly|Average|Oceania
+EMP5162|24|Non-binary|Data Analyst|IT|6|Onsite|59|16|4|High|Bad|Yes|Increase|4|Neutral|Weekly|Poor|North America
+EMP5163|28|F|Data Scientist|IT|10|Onsite|43|1|1|Medium|Bad|Yes|No Change|4|Satisfied|None|Good|Oceania
+EMP5164|41|Prefer not to say|QA Engineer|IT|12|Onsite|32|11|3|Low|Bad|No|Increase|4|Unsatisfied|Weekly|Average|Africa
+EMP5165|56|Non-binary|Frontend Developer|IT|36|Hybrid|41|21|4|Medium|Good|No|Increase|1|Satisfied|Weekly|Average|North America
+EMP5166|60|M|UI/UX Designer|IT|28|Hybrid|30|9|3|High|Good|No|Increase|2|Satisfied|Daily|Average|Asia
+EMP5167|30|F|IT Support Specialist|IT|11|Hybrid|48|15|4|Low|Bad|No|Increase|2|Unsatisfied|Weekly|Poor|Asia
+EMP5168|50|Non-binary|QA Engineer|IT|12|Remote|48|14|3|Medium|Bad||No Change|3|Satisfied|Weekly|Average|Africa
+EMP5169|24|M|Backend Developer|IT|2|Onsite|37|8|3|Low|Good|Yes|No Change|4|Neutral|Weekly|Good|Europe
+EMP5170|48|Non-binary|Frontend Developer|IT|18|Hybrid|46|14|3|Medium|Good|Yes|No Change|3|Satisfied|None|Average|Asia
+EMP5171|39|Non-binary|Cloud Engineer|IT|2|Hybrid|21|12|2|Low|Good|No|No Change|1|Neutral|None|Average|North America
+EMP5172|45|M|DevOps Engineer|IT|3|Onsite|46|16|4|Low|Good|Yes|Increase|2|Unsatisfied|Weekly|Good|Africa
+EMP5173|24|Non-binary|Cybersecurity Specialist|IT|3|Remote|29|14|2|Medium|Bad|No|Increase|2|Unsatisfied|Daily|Average|Asia
+EMP5174|26|F|DevOps Engineer|IT|7|Onsite|43|13|3|Medium|Good|No|Increase|3|Unsatisfied|None|Poor|Asia
+EMP5175|60|M|Full Stack Developer|IT|3|Hybrid|48|8|4|High|Bad|Yes|Decrease|4|Unsatisfied|Weekly|Poor|Asia
+EMP5176|31|F|Cybersecurity Specialist|IT|5|Remote|46|9|3|High|Good|No|No Change|3|Neutral|Daily|Poor|Oceania
+EMP5177|57|M|Frontend Developer|IT|30|Remote|35|13|3|High|Bad|Yes|No Change|2|Unsatisfied|Weekly|Poor|Europe
+EMP5178|54|F|UI/UX Designer|IT|24|Onsite|29|4|5|High|Good|No|No Change|3|Neutral|Daily|Poor|Africa
+EMP5179|29|F|Data Analyst|it|11||40|6|4|Medium|Bad|Yes|No Change|4|Neutral|Weekly|Average|Africa
+EMP5180|42|M|Backend Developer|IT|8|Hybrid|50|4|2|Medium|Good|Yes|Increase|5|Unsatisfied|Weekly|Average|Africa
+EMP5181|30|M|Data Scientist|IT|10|Remote|44|9|5|Medium|Good|Yes|No Change|4|Satisfied|Weekly|Average|North America
+EMP5182|40|M|Backend Developer|IT|1|Onsite|26|10|4|Lwo|Bad|No|Decrease|4|Unsatisfied|Weekly|Average|North America
+EMP5183|23|Prefer not to say|Cybersecurity Specialist|IT|3|Remote|41|7|3|Medium|Good|Yes|Decrease|2|Unsatisfied|None|Good|Asia
+EMP5184|42|M|IT Support Specialist|IT|23|Hybrid|24|11|3|High|Good|No|Decrease|4|Unsatisfied|Weekly|Average|South America
+EMP5185|44|M|Cloud Engineer|IT|12|Onsite|38|9|3|High|Bad|No|No Change|5|Unsatisfied|Weekly|Good|Oceania
+EMP5186|38|F|Software Engineer|IT|16|Onsite|45|12|3|Low|Good|Yes|Increase|5|Neutral|None|Average|Asia
+EMP5187|33|F|Data Analyst|IT|13|Hybrid|25|4|4|Medium|Bad|No|Increase|2|Unsatisfied|Weekly|Average|Asia
+EMP5188|24|Prefer not to say|Data Analyst|IT|4|Remote|36|13|3|Medium|Good|No| increase |2|Satisfied|Weekly|Good|South America
+EMP5189|52|M|Software Engineer|IT|26|Onsite|23|1|3|Low|Good|No|Increase|2|Neutral|Weekly|Average|Africa
+EMP5190|28|Prefer not to say|Cybersecurity Specialist|IT|8|Onsite|34|14|4|Low|Good|No|No Change|3|Satisfied|Weekly|Average|North America
+EMP5191|24|Prefer not to say|Full Stack Developer|IT|6|Remote|47|4|5|Low|Good|No|Increase|4|Satisfied|Weekly|Average|Africa
+EMP5192|42|Prefer not to say|Data Scientist|IT|3|Onsite|57|3|1|Low|Good|Yes|Increase|2|Satisfied|Daily|Good|South America
+EMP5193|36|F|Data Scientist|IT|9|Onsite|25|8|2|Low|Bad|No|Decrease|2|Unsatisfied|None|Average|South America
+EMP5194|54|M|Software Engineer|IT|6|Onsite|47|12|4|Medium|Bad|No|No Change|5|Unsatisfied|Daily|Poor|Africa
+EMP5195|57|Prefer not to say|Full Stack Developer|IT|24|Hybrid|51|7|2|High|Good|Yes|Decrease|3|Satisfied|Weekly|Poor|Africa
+EMP5196|22|Non-binary|QA Engineer|IT|2|Onsite|30|12|3|Low|Good|Yes|No Change|1|Unsatisfied|Weekly|Good|South America
+EMP5197|27|M|Full Stack Developer|IT|8|Onsite|41|5|5|Low|Good|Yes|Decrease|3|Neutral|None|Average| asia 
+EMP5198|42|Non-binary|Full Stack Developer|IT|14|Hybrid|31|7|3|Low|Good|Yes|No Change|5|Satisfied|None|Good|South America
+EMP5199|60|M|Cybersecurity Specialist|IT|12|Remote|38|9|5|Low|Good|No|Increase|4|Neutral|Weekly|Average|South America
+EMP5200|46|M|Backend Developer|IT|13|Remote|32|12|2|Medium|Bad|Yes|Incerase|1|Neutral|Weekly|Good|South America
+EMP5201|60|M|Cloud Engineer|IT|15|Onsite|28|6|2|Low|Good|No|Decrease|4|Satisfied|Weekly|Average|Africa
+EMP5202|48|Non-binary|Software Engineer|IT|3|Onsite|34|9|2|High|Bad|Yes|Decrease|2|Unsatisfied|Daily|Poor|North America
+EMP5203|23|Non-binary|UI/UX Designer|IT|5|Hybrid|39|17|4|Low|Good|No|No Change|2|Satisfied|Weekly|Average|Oceania
+EMP5204|32|Non-binary|Full Stack Developer|IT|13|Hybrid|23|10|3|Medium|Bad|No|Decrease|2|Neutral|None|Good|North America
+EMP5205|40|M|IT Support Specialist|IT|11|Hybrid|43|5|2|Medium|Bad|Yes|Decrease|3|Unsatisfied|Weekly|Poor|South America
+EMP5206|24|F|QA Engineer|IT|3|Remote|32|2|4|Low|Good|Yes|Increase|2|Unsatisfied|Weekly|Good|North America
+EMP5207|33|Prefer not to say|Full Stack Developer|IT|10|Onsite|55|15|4|Low|Good|No|No Change||Neutral|None|Good|South America
+EMP5208|34|Non-binary|IT Support Specialist|IT|13|Remote|45|4|4|High|Good|No|No Change|3|Satisfied|None|Average|Oceania
+EMP5209|41|Prefer not to say|Cybersecurity Specialist|IT|21|Remote|44|2|5|High|Good|Yes|Decrease|2|Neutral|Daily|Average|Asia
+EMP5210|35|F|Frontend Developer|IT|15|Onsite|52|11|2|Medium|Good|Yes|Decrease|4|Unsatisfied|Weekly|Average|Africa
+EMP5211|31|Prefer not to say|Cybersecurity Specialist|IT|6|Onsite|44|13|4|Medium|Good|No|No Change|4|Unsatisfied|Weekly|Good|North America
+EMP5212|45|M|Data Scientist|IT|26|Hybrid|29|6|1|High|Bad|Yes|Decrease|4|Unsatisfied|Weekly|Average|Asia
+EMP5213|25|M|IT Support Specialist|IT|1|Onsite|49|3|2|Medium|Bad|Yes|No Change|3|Unsatisfied|Weekly|Good|South America
+EMP5214|34|F|Cybersecurity Specialist|IT|13|Remote|27|18|3|Medium|Good|No|No Change|4|Neutral|Weekly|Poor|North America
+EMP5215|23|M|Data Scientist|IT|4|Onsite|40|14|3|High|Good|Yes|No Change|4|Unsatisfied|Daily|Poor|North America
+EMP5216|26|M|Cloud Engineer|IT||Hybrid|54|5|1|High|Bad|Yes|No Change|5|Satisfied|Weekly|Poor|Asia
+EMP5217|55|Prefer not to say|Cloud Engineer|IT|18|Remote|36|12|4|High|Bad|Yes|Decrease|1|Unsatisfied|None|Poor|South America
+EMP5218|46| f |UI/UX Designer|IT|19|Hybrid|36|14|3|Medium|Good|Yes|No Change|4|Unsatisfied|Weekly|Average|Oceania
+EMP5219|25|Prefer not to say|IT Support Specialist|IT|6|Onsite|48|13|3|High|Bad|Yes|Decrease|2|Neutral|Daily|Poor|Europe
+EMP5220|60|Prefer not to say|Data Scientist|IT|20|Onsite|45|11|5|High|Good|Yes|No Change|1|Satisfied|Weekly|Average|Oceania
+EMP5221|48|F|Cybersecurity Specialist|IT|27|Onsite|32|11|3|Medium|Bad|Yes|No Change|3|Neutral|None|Average|Africa
+EMP5222|43|M|Data Scientist|IT|4|Remote|40|12|5|Medium|Bad|No|No Change|3|Neutral|Daily|Poor|Oceania
+EMP5223|42|Prefer not to say|UI/UX Designer|IT|7|Hybrid|32|6|4|High|Good|No|Decrease|2|Unsatisfied|Weekly|Poor|North America
+EMP5224|47|Prefer not to say|Frontend Developer|ITx|22|Hybrid|59|8|4|Low|Good|No|Increase|5|Unsatisfied|Daily|Good|North America
+EMP5225|25|Non-binary|Data Analyst|IT|5|Onsite|57|6|4|High|Bad|Yes|No Change|3|Unsatisfied|Weekly|Average|South America
+EMP5226|48|F|Cloud Engineer|IT|22|Remote|36|13|4|Medium|Good|No|Decrease|3|Satisfied|Weekly|Average|South America
+EMP5227|24|Prefer not to say|QA Engineer|IT|3|Remote|38|15|4|High|Bad|No|No Change|1|Neutral|None|Poor|South America
+EMP5228|48|F|UI/UX Designer|IT|4|Onsite|32|4|2|High|Bad|No|Decrease|4|Satisfied|None|Good|Asia
+EMP5229|59|Non-binary|IT Support Specialist|IT|3|Hybrid|47|6|2|Low|Good|No|No Change||Neutral|Weekly|Average|North America
+EMP5230|23|Prefer not to say|DevOps Engineer|IT|4|Hybrid|47|7|4|Low|Good|Yes|Increase|3|Neutrla|Weekly|Good|Asia
+EMP5231|57|Non-binary|Data Analyst|IT|13|Remote|39|17|3|High|Bad|No|Decrease|3|Unsatisfied|None|Poor|Oceania
+EMP5232|58|Prefer not to say|DevOps Engineer|IT|20|Onsite|40|0|5|Medium|Good|Yes|No Change|3|Unsatisfied|Weekly|Average|North America
+EMP5233|53|F|Frontend Developer|IT|13|Hybrid|42|14|3|Medium|Bad|No|No Change|1|Neutral|Weekly|Poor|Asia
+EMP5234|38|F|IT Support Specialist|IT||Remote|59|22|3|Medium|Good|Yes|Decrease|4|Satisfied|Weekly|Average|Africa
+EMP5235|47|F|Backend Developer|IT|27|Onsite|43|10|2|Medium|Good|No|Decrease|3|Satisfied|None|Average|South America
+EMP5236|30|F|Data Scientist|IT|3|Onsite|32|9|2|High|Good|Yse|No Change|3|Neutral|Daily|Average|Africa
+EMP5237|39|Prefer not to say|Data Analyst|IT|14|Remote|49|4|3|High|Bad|Yes|Increase|5|Neutral|Daily|Poor|North America
+EMP5238|30|Non-binary|Frontend Developer|IT|10|Onsite|46|2|3|High|Bad|No|Increase|3|Neutral|None|Average|Oceania
+EMP5239|45|F|Cloud Engineer|IT|26|Remote|48|9|1|Medium|Bad|Yse|Decrease|5|Satisfied|Daily|Average|Asia
+EMP5240|57|F|Data Scientist|IT|19|Hybrid|31|16|5|Low|Good|No|Decrease|3|Neutral|Weekly|Average|Asia
+EMP5241|55|Non-binary|Data Analyst|IT|23|Hybrid|33|6|5|Medium|Good|Yes|Increase|1|Neutral|Daily|Average|Asia
+EMP5242|30|Prefer not to say|Frontend Developer|IT|6|Remote|34|5|2|High|Bad|No|Decrease|4|Unsatisfied|None|Average|Europe
+EMP5243|24|F|Software Engineer|IT|3|Remote|43|0|4|Low|Good|Yes|Increase|3|Unsatisfied|Weekly||Europe
+EMP5244|36|Non-binary|DevOps Engineer|IT|15|Onsite|46|7|4|Low|Good|Yes|Decrease|2|Unsatisfied|Daily|Good|Oceania
+EMP5245|37|Non-binary|Data Scientist|IT|6|Remote|29|4|4|Medium|Good|Yes|No Change|3|Satisfied|Daily|Poor|North America
+EMP5246|47|Prefer not to say|Data Scientist|IT|17|Hybrid|32|16|5|High|Good|Yes|Decrease|4|Neutral|Weekly|Average|North America
+EMP5247|52|M|Software Engineer|IT|17|Onsite|45|3|1|High|Bad|No|No Change|5|Unsatisfied|Weekly|Average|North America
+EMP5248|26|M|UI/UX Desinger|IT|3|Remote|43|7|3|Low|Good|Yes|Increase|2|Satisfied|Weekly|Average|Asia
+EMP5249|49|Non-binary|Frontend Developer|IT|31|Remote|32|1|3|Medium|Bad|Yes|No Change|2|Neutral|None|Good|Europe
+EMP5250|52|M|Cloud Engineer|IT|27|Hybrid|30|22|3|Medium|Bad|Yes|Increase|4|Satisfied|Weekly|Average|Africa
+EMP5251|38|Non-binary|Software Engineer|IT|16|Remote|39|16|4|Medium|Good|No|Increase|5|Satisfied|Weekly|Poor|Oceania
+EMP5252|41|M|Software Engineer|IT|8|Remote|36|5|3|Low|Good|Yes|No Change|2|Unsatisfied|Daily|Good|Oceania
+EMP5253|47|Prefer not to say|Backend Developer|IT|26|Hybrid|34|15|3|Medium|Good|No|Decrease|3|Unsatisfied|Weekly|Average|North America
+EMP5254|40|Non-binary|QA Engineer|IT|22|Hybrid|39|14|3|Medium|Good|No|Increase|2|Satisfied|Daily|Average|Europe
+EMP5255|23|Prefer not to say|QA Engineer|IT|4|Hybrid|49|11|3|High|Bad|No|No Change|1|Unsatisfied|None|Poor|North America
+EMP5256|28|Non-binary|Frontend Developer|IT|8|Remote|47|2|4|High|Bad|Yes|Decrease|3|Unsatisfied|Weekly|Poor|North America
+EMP5257|39|M|Backend Developer|IT|3|Onsite|39|5|3|Medium|Good|Yes|No Change|4|Satisfied|None|Good|Asia
+EMP5258|33|F|UI/UX Designer|IT|7|Remote|30|9|3|Low|Bad|Yes|Increase|1|Satisfied|Weekly|Average|Oceania
+EMP5259|45|Non-binary|Backend Developer|IT|17|Onsite|48|14|4|Low|Good|Yes|Increase|2|Unsatisfied|None|Average|Europe
+EMP5260|39|Prefer not to say|Cloud Engineer|IT|3|Hybrid|45|8|1|High|Bad|No|Increase|3|Unsatisfied|None|Poor|Europe
+EMP5261|52|Non-binary|Frontend Developer|IT|33|Hybrid|44|14|5|Medium|Good|Yes|Increase|4|Neutral|Weekly|Good|North America
+EMP5262|54|Prefer not to say|Cybersecurity Specialist|IT|5|Remote|45|3|2|Medium|Good|Yes|Increase|5|Neutral|Weekly|Good|South America
+EMP5263|34|M|Backend Developer|IT|5|Remote|25|1|4|Low|Good|Yes|Increase|1|Satisfied|None|Poor|Asia
+EMP5264|47|Prefer not to say|Frontend Developer|IT|21|Onsite|44|7|4|High|Bad|Yes|Decrease|2|Neutral|Daily|Poor|Europe
+EMP5265|36|Non-binary|Backend Developer|IT|1|Remote|39|9|4|Low|Good|No|No Change|3|Satisfied|Weekly|Average|Asia
+EMP5266|44|Prefer not to say|Data Analyst|IT|20|Hybrid|31|12|4|High|Good|No|Decrease|3|Neutral|Daily|Average|North America
+EMP5267|59|F|Backend Developer|IT|26| onsite |35|22|4|Low|Good|Yes|Decrease|2|Satisfied|Weekly|Good|Oceania
+EMP5268|54| prefer not to say |UI/UX Designer|IT|2|Hybrid|52|12|4|High|Good|No|No Change|3|Neutral|Daily|Average|Oceania
+EMP5269|34|Prefer not to say|Data Scientist|IT|11|Remote|51|16|5|Low|Good|No|Decrease|3|Neutral|Weekly|Good|Africa
+EMP5270|45|Prefer not to say|Cybersecurity Specialist|IT|2|Remote|38|12|4|High|Bad|Yes|Increase|5|Neutral|None|Poor|Africa
+EMP5271|40|Prefer not to say|UI/UX Designer|IT|8|Onsite|29|14|4|Medium|Bad|No|Decrease|2|Neutral|None|Poor|South America
+EMP5272|25|Non-binary|Full Stack Developer|IT|5|Onsite|30|3|1|Low|Good|No|Decrease|3|Neutral|Weekly|Average|Africa
+EMP5273|60|M|Cloud Engineer|IT|39|Onsite|27|9|4|High|Bad|No|Decrease|4|Unsatisfied|Weekly|Poor|Africa
+EMP5274|37|F|Frontend Developer|IT|9|Hybrid|53|11|3|High|Bad|Yes|No Change|1|Unsatisfied|Weekly|Poor|North America
+EMP5275|43|F|Cloud Engineer|IT|21|Remote|54|11|3|High|Bad|Yes|Decrease|1|Satisfied|Weekly|Poor|Europe
+EMP5276|27|Non-binary|Cybersecurity Specialist|IT|4|Onsite|40|10|3|Medium|Good|No|No Change|4|Neutral|Weekly|Average|North America
+EMP5277|29|Prefer not to say|IT Support Specialist|IT|4|Remote|37|10|5|Medium|Good|No|Increase|3|Unsatisfied|Weekly|Poor|Africa
+EMP5278|52|Non-binary|UI/UX Designer|IT|16|Remote|32|4|3|High|Bad|No|No Change|1|Unsatisfied|None|Average|Asia
+EMP5279|53|F|QA Engineer|IT|9|Remote|38|8|3|Low|Good|Yes|Increase|4|Satisfied|Weekly|Good|Asia
+EMP5280|42|F|Data Analyst|IT|14|Remote|51|14|3|High|Good|No|No Change|1|Satisfied|Weekly|Poor|South America
+EMP5281|58|Non-binary|Backend Developer|IT|6|Hybrid|38|19|4|Low|Good|Yes|No Change|3|Satisfied|Weekly|Good|Africa
+EMP5282|35|Non-binary|Cloud Engineer|IT|8|Hybrid|47|17|4|High|Bad|No|Decrease|4|Neutral|Weekly|Average|North America
+EMP5283|57|F|Data Analyst|IT|23|Remote|42|4|3|Low|Good|Yes|No Change|4|Neutral|None|Good|Africa
+EMP5284||M|Full Stack Developer|IT|25|Onsite|26|5|4|Medium|Good|No|No Change|2|Satisfied|None|Average|North America
+EMP5285|36|Non-binary|IT Support Specialist|IT|16|Onsite|34|0|3|Low|Good|No|Increase|2|Satisfied|Daily|Average|Africa
+EMP5286|34|F|QA Engineer|IT|15|Remote|49|14|4|High|Good|No|No Change|4|Neutral|None|Average|Africa
+EMP5287|38|F|Software Engineer|IT|12|Hybrid|26|13|5|Low|Good|Yes|No Change|3|Unsatisfied|Weekly|Good|Asia
+EMP5288|24|F|Data Scientist|IT|2|Onsite|52|19|2|Medium|Good|No|No Change|4|Satisfied|None|Average|Asia
+EMP5289|23|F|Cloud Engineer|IT|4|Remote|41|5|4|Low|Good|No|Decrease|2|Neutral|Weekly|Good|North America
+EMP5290|48|M|DevOps Engineer|IT|19|Hybrid|35|10|1|High|Good|Yes|Decrease|2|Neutral|Weekly|Average|Oceania
+EMP5291|36|Non-binary|Software Engineer|IT|1|Onsite|31|10|3|Medium|Good|Yes|Decrease|4|Satisfied|Weekly|Average|Oceania
+EMP5292|43|F|Data Analyst|IT|25|Remote|21|14|1|High|Good|Yes|Decrease|3|Neutral|Weekly|Average|Oceania
+EMP5293|50|M|Data Analyst|IT|25|Onsite|65|12|5|High|Bad|No|Decrease|4|Unsatisfied|None|Poor|Africa
+EMP5294|35|F|Full Stack Developer|IT|17|Remote|25|4|4|Low|Good|No|Decrease|3|Neutral|None|Good|Oceania
+EMP5295|45|M|Cybersecurity Specialist|IT|21|Onsite|51|6|5|High|Good|No|Increase|3|Unsatisfied|None|Poor|Africa
+EMP5296|43|F|Cloud Engineer|IT|16|Hybrid|53|8|3|High|Bad|Yes|Increase|2|Neutral|Weekly|Poro|North America
+EMP5297|23|M|QA Engineer|IT|3|Hybrid|50|8|1|Medium|Bad|Yes|No Change|4|Unsatisfied|Daily|Good|Asia
+EMP5298|50|M|Cloud Engineer|IT|23|Hybrid|51|0|3|Low|Good|No|Decrease|2|Unsatisfied|None|Good|Asia
+EMP5299|60|M|Data Analyst|IT|5|Remote|39|14|3|Low|Good|Yes|No Change|3|Satisfied|Weekly|Average|Europe
+EMP5300|33|Prefer not to say|Frontend Developer|IT|11|Remote|40|7|4| low |Good|Yes|No Change|4|Unsatisfied|Weekly|Good|North America
+EMP5301|59|F|Cloud Engineer|IT|35|Remote|40|11|1|Medium|Bad|No|Decrease|2|Neutral|Daily|Average|Europe
+EMP5302|43|Prefer not to say|Full Stack Developer|IT|4|Remote|48|15|4| low |Good|No|Decrease|2|Satisfied|Daily|Good|Oceania
+EMP5303|43|Prefer not to say|Data Analyst|IT|18|Onsite|54|0|1|High|Good|No|Increase|3|Neutral|None|Average|North America
+EMP5304|56|Prefer not to say|Data Scientist|IT|29|Onsite||0|4|Medium|Bad|No|Increase|5|Neutral|Daily|Average|Africa
+EMP5305|45|Prefer not to say|Software Engineer|IT|16|Onsite|41|7|5|Hihg|Good|No|No Change|4|Satisfied|Daily|Average|Oceania
+EMP5306|57|F|Full Stack Developer|IT|20|Hybrid|39|3|3|High|Bad|No|Increase|2|Neutral|Daily|Poor|Asia
+EMP5307|41|Prefer not to say|IT Support Specialist|IT|9|Onsite|43|11|3|Low|Good|No|No Change|1|Unsatisfied|Daily|Average|Asia
+EMP5308|49|F|Cloud Engineer|IT|8|Onsite|34|11|3|High|Bad|Yes|Increase|2|Unsatisfied|None|Poor|Asia
+EMP5309|60|F|IT Support Specialist|IT|15|Hybrid|39|14|3|Low|Good|Yes|No Change|3|Satisfied|None|Poor|Europe
+EMP5310|55|Prefer not to say|Cloud Engineer|IT|17|Onsite|52|5|4|Low|Good|No|Increase|3|Neutral|Daily|Good|Asia
+EMP5311|26|M|Full Stack Developer|IT|1|Hybrid|31|10|2|Medium|Good|No|No Change|1|Satisfied|Weekly|Poor|Oceania
+EMP5312|22|Prefer not to say|IT Support Specialist|IT|4|Remote|36|11|3|Low|Good|Yes|No Change|4|Satisfied|Weekly|Good|South America
+EMP5313|50|Prefer not to say|Frontend Developer|IT|2|Remote|44|2|3|Low|Bad|No|No Change|3|Neutral|Weekly|Average|Asia
+EMP5314|33|F|Backend Developer|IT|5|Onsite|29|14|2|Medium|Good|No|No Change|1|Satisfied|Weekly|Average|Europe
+EMP5315|22|F|DevOps Engineer|IT|3|Hybrid|92|15|3|Medium|Good|No|Decrease|3|Neutral|Weekly|Poor|Africa
+EMP5316|46|M|Data Analyst|IT|21|Onsite|47|7|5|Medium|Good|Yes|Decrease|2|Satisfied|Daily|Average|Europe
+EMP5317|39|Non-binary|Cloud Engineer|IT|6|Hybrid|34|17|3|Low|Good|No|Decrease|3|Satisfied|Daily|Good|Africa
+EMP5318|36|M|Cybersecurity Specialist|IT|7|Hybrid|39|10|2|Medium|Good|Yes|No Change|1|Satisfied|Weekly|Average|Europe
+EMP5319|46|Prefer not to say|Full Stack Developer|IT|23|Onsite|37|13|2|High|Good|Yes|Decrease|2|Satisfied|Daily||South America
+EMP5320|51|M|Frontend Developer|IT|13|Remote|48|5|2|Medium|Good|Yes|Increase|4|Neutral|Daily|Good|Europe
+EMP5321|51|F|Frontend Developer|IT|18|Hybrid|31|15|4|Low|Good|Yes|Decrease|3|Unsatisfied|None|Good|Oceania
+EMP5322|45|M|Full Stack Developer|IT|8|Onsite|20|9|5|Low|Good|No|No Change|1|Satisfied|Daily|Poor|Asia
+EMP5323|37|F|Software Engineer|IT|9|Hybrid|26|5|5|Medium|Good|No|No Change|2|Satisfied|None|Poor|North America
+EMP5324|54|Non-binary|Full Stack Developer|IT|32|Remote|30|0|3|Low|Bad|No|No Change|3|Unsatisfied|Weekly|Average|North America
+EMP5325|26|Non-binary|Cybersecurity Specialist|IT|6|Remote|28|11|3|Low|Good|No|No Change|4|Neutral|Daily|Average|Africa
+EMP5326|41|Non-binary|Backend Developer|IT|12|Hybrid|58|15|5|High|Bad|No|No Change|5|Neutral|Daily|Good|North America
+EMP5327|27|Prefer not to say|Frontend Developer|IT|1|Onsite|36|3|3|Low|Good|Yes|No Change|4|Neutral|None|Average|South America
+EMP5328|60|Prefer not to say|IT Support Specialist|IT|35|Remote|28|14|2|Medium|Good|Yes|Increase|4|Satisfied|None|Average|Oceania
+EMP5329|30|Non-binary|Data Scientist|IT|4|Hybrid|48|8|3|Medium|Bad|No|Increase|4|Neutral|Daily|Average|South America
+EMP5330|50|Prefer not to say|Cloud Engineer|IT|20|Onsite|40|16|4|Low|Good|Yes|Decrease|1|Neutral|None|Good|Asia
+EMP5331|28|M|QA Engineer|IT|6| remote |31|9|3|Medium|Bad|Yes|Decrease|5|Neutral|Weekly|Poor|Oceania
+EMP5332|29|Non-binary|Cybersecurity Specialist|IT|11|Remote|54|8|3|Low|Good|Yes|No Change|3|Satisfied|None|Good|South America
+EMP5333|53|Prefer not to say|Cybersecurity Specialist|IT|6|Remote|52|11|3|High|Bad|No|Increase|5|Neutral|None|Average|Africa
+EMP5334|37|M|Software Engineer|IT|14|Onsite|52|3|5|Medium|Good|No|No Change|1|Neutral|None|Good|Asia
+EMP5335|31|F|Software Engineer|IT|2|Hybrid|52|14|1|High|Good|No|No Change|3|Unsatisfied|Weekly|Poor|Europe
+EMP5336|57|F|Data Analyst|IT|3|Hybrid|34|22|5|High|Bad|Yes|No Change|2|Unsatisfied|Daily|Good|North America
+EMP5337|60|F|QA Engineer|IT|20|Hybrid|44|13|4|High|Good|Yes|No Change|3|Neutral|None|Average|Asia
+EMP5338|34|M|Data Scientist|IT|7|Hybrid|26|11|2|High|Bad|No|Decrease|4|Neutral|Daily|Poor|Asia
+EMP5339|49|Prefer not to say|Software Engineer|IT|29|Remote|48|4|3|Low|Bad|No|Increase|1|Satisfied|Weekly|Poor|Africa
+EMP5340|59|M|Frontend Developer|IT|38|Remote|42|13|5|Low|Good|No|Decrease|4|Satisfied|Daily|Poor|Africa
+EMP5341|39|Non-binary|Frontend Developer|IT|9|Onsite|57|8|3|Low|Good|Yes|No Change|4|Neutral|Weekly|Poor|Oceania
+EMP5342|30|Non-binary|Frontend Developer|IT|1|Hybrid|39|16|5|Low|Good|No|No Change|2|Unsatisfied|Daily|Good|Europe
+EMP5343|43|Non-binary|Cybersecurity Specialist|IT|12|Onsite|43|0|3|Medium|Good|No|No Change|1|Satisfied|None|Avergae|North America
+EMP5344|25|Non-binary|Backend Developer|IT|2|Remote|46|14|5|Medium|Good|No|Decrease|1|Unsatisfied|Daily|Poor|Oceania
+EMP5345|49|F|Backend Developer|IT|27|Hybrid|46|3|2|Medium|Good|Yes|Increase|3|Satisfied|None|Good|Oceania
+EMP5346|45|M|Frontend Developer|IT|13|Hybrid|36|4|2|High|Bad|No|No Change|2|Satisfied|Weekly|Poor|Africa
+EMP5347|35|Prefer not to say|QA Engineer|IT|10|Remote|24|13|5|Low|Good|No|No Change|5|Satisfied|Weekly|Average|North America
+EMP5348|53|Prefer not to say|Full Stack Developer|IT|26|Hybrid|45|8|4|Low|Good|Yes|Increase|4|Unsatisfied|Weekly|Average|Asia
+EMP5349|49|M|DevOps Engineer|IT|1|Hybrid|53|5|3|Medium|Bad|Yes|Decrease|3|Unsatisfied|Weekly|Poor|Africa
+EMP5350|45|M|IT Support Specialist|IT|12|Hybrid|54|10|2|Medium|Bad|No|Decrease|2|Unsatisfied|Weekly|Average|Africa
+EMP5351|58|M|IT Support Specialist|IT|23|Remote|36|7|5|Low|Good|Yes|Increase|2|Neutral|Weekly|Average|Oceania
+EMP5352|50|Non-binary|UI/UX Designer|IT|14|Hybrid|43|13|3|Low|Bad|No|Decrease|2|Unsatisfied|None|Average|Europe
+EMP5353|45|F|UI/UX Designer|IT|21|Onsite|55|3|4|Medium|Bad|No|Decrease|3|Satisfied|Weekly| poor |North America
+EMP5354|50|M|Data Analyst|IT|23|Onsite|44|4|3|Medium|Bad|Yes|Decrease|1|Neutral|Daily|Average|Oceania
+EMP5355|45|F|Cloud Engineer|IT|24|Remote|27|19|4|Low|Good|No|Increase|3|Satisfied|Weekly|Average|South America
+EMP5356|45|M|Software Engineer|IT|7|Hybrid|37|19|4|Low|Good|Yes|No Change|3|Satisfied|None|Good|Europe
+EMP5357|59|Non-binary|Full Stack Developer|IT|30|Remote|33|10|3| medium |Good|No|No Change|4|Satisfied|Weekly|Average|Asia
+EMP5358|29|Prefer not to say|Full Stack Developer|IT|3|Hybrid|39|12|1|High|Bad|Yes|Increase|2|Satisfied|Weekly|Poor|Europe
+EMP5359|45|Non-binary|Software Engineer|IT|13|Hybrid|48|13|5|High|Bad|Yes|No Change|1|Neutral|None|Average|Europe
+EMP5360|31|M|Software Engineer|IT|1|Onsite|32|17|5|Medium|Good|No|No Change|1|Neutral|Weekly|Average|North America
+EMP5361|32|M|Backend Developer|IT|14|Hybrid|40|15|2|High|Bad|No|Increase|4|Satisfied|Daily|Average|Asia
+EMP5362|35|Prefer not to say|Cybersecurity Specialist|IT|6|Remote|48|7|3|Medium|Good|Yes|No Change|3|Satisfied|None|Poor|Asia
+EMP5363|31|Prefer not to say|Software Engineer|IT|1|Onsite|25|6|3|Medium|Good|Yes|No Change|3|Unsatisfied|Daily|Average|Africa
+EMP5364|53|Non-binary|DevOps Engineer|it|16|Onsite|50|10|4|Medium|Good|No|Increase|3|Satisfied|None|Average|Asia
+EMP5365|55|Non-binary|Software Engineer|IT|1|Remote|39|10|4|Medium|Good|Yes|Decrease|4|Unsatisfied|None|Good|Asia
+EMP5366|34|F|Full Stack Developer|IT|6|Remote|40|17|2|Medium|Good|No|Decrease|4|Neutral|Daily|Average|Europe
+EMP5367|50|F|Frontend Developer|IT|21|Remote|44|10|3|High|Good|No|Decrease|3|Neutral|Weekly|Poor|Oceania
+EMP5368|59|Non-binary|Data Scientist|IT|14|Remote|46|11|4|High|Good|No|Increase|5|Neutral|Weekly|Poor|North America
+EMP5369|39|F|Backend Developer|IT|18|Hybrid|25|8|3|Medium|Bad|No|No Change|4|Unsatisfied|Weekly|Poor|South America
+EMP5370|58|Non-binary|Cloud Engineer|IT|16|Hybrid|26|6|2|Medium|Good|Yes|Increase|3|Neutral|None|Poor|South America
+EMP5371|55|Prefer not to say|Data Analyst|IT|1|Remote|43|6|2|Medium|Good|No|Decrease|4|Neutral|Daily|Average|Oceania
+EMP5372|22|Prefer not to say|Full Stack Developer|IT|2|Hybrid|42|8|3|Medium|Good|Yes|Decrease|4|Neutral|Weekly|Average|Oceania
+EMP5373|42|Non-binary|Cloud Engineer|IT|19|Onsite|51|6|4|Low|Good|No|Increase|4|Neutral|Daily|Average|Africa
+EMP5374|60|M|Cloud Engineer|IT|23|Hybrid|33|3|5|Low|Good|Yes|Increase|2|Neutral|Weekly|Average|North America
+EMP5375|38|Prefer not to say|Data Analyst|IT|1|Hybrid|35|4|5|Medium|Good|Yes|Increase|1|Neutral|Weekly|Good|Africa
+EMP5376|46|Prefer not to say|Frontend Developer|IT|8|Remote|35|7|4|Medium|Good|Yes|Increase|2|Unsatisfied|None|Poor|South America
+EMP5377|39|F|QA Engineer|IT|15|Onsite|50|10|3|Low|Good|Yes|Decrease|1|Neutral|Weekly|Average|North America
+EMP5378|35|M|UI/UX Designer|IT|15|Remote|53||2|Medium|Bad|No|Decrease|5|Unsatisfied|None|Average|Oceania
+EMP5379|60|F|UI/UX Desinger|IT|25|Onsite|37|8|4|Medium|Good|No|No Change|4|Satisfied|Weekly|Poor|Asia
+EMP5380|55|Non-binary|UI/UX Designer|IT|16|Remote|42|17|5|Medium|Bad|Yes|Decrease|4|Unsatisfied|Daily|Good|Africa
+EMP5381|52| non-binary |Frontend Developer|IT|10|Remote|55|16|4|Medium|Bad|No|Decrease|1|Satisfied|Weekly|Poor|Europe
+EMP5382|33|Non-binary|Data Scientist|IT|15|Remote|47|9|5|Low|Good|Yes|Increase|1|Satisfied|None|Average|Oceania
+EMP5383|40|Prefer not to say|Cybersecurity Specialist|IT|2|Onsite|45|12|1|High|Bad|Yes|Increase|3|Unsatisfied|None|Good|North America
+EMP5384|22|Prefer not to say|DevOps Engineer|IT|3|Hybrid|50|18|2|Low|Good|No|No Change|1|Neutral|Weekly|Average|Asia
+EMP5385|31|M|Cybersecurity Specialist|IT|1|Hybrid|35|2|5|Medium|Good|Yes|Increase|5|Neutral|Weekly|Good|Oceania
+EMP5386|25|Prefer not to say|QA Engineer|IT|4|Remote|52|10|3|Medium|Bad|No|No Change|4|Unsatisfied|Daily|Average|Africa
+EMP5387|50|M|Frontend Developer|IT|2|Hybrid|39|13|3|High|Bad|Yes|No Change|4|Unsatisfied|None|Poor|Europe
+EMP5388|47|F|Cloud Engineer|it|4|Onsite|38|16|4|High|Good|No|Increase|4|Satisfied|Weekly|Average|South America
+EMP5389|25|Non-binary|IT Support Specialist|IT|5|Remote|39|13|4|Medium|Bad|Yes|Increase|5|Unsatisfied|Weekly|Average|Asia
+EMP5390|47|Non-binary|UI/UX Designer|IT|6|Hybrid|42|3|2|Medium|Bad|Yes|Decrease|3|Unsatisfied|Daily|Good|Oceania
+EMP5391|44|F|Frontend Developer|IT|3|Hybrid|46|1|4|Low|Good|No|No Change|2|Satisfied|Weekly|Good|South America
+EMP5392|49|F|IT Support Specialist|IT|23|Remote|43|13|3|High|Good|Yes|Decrease|4|Neutral|None|Poor|North America
+EMP5393|32|M|Data Scientist|IT|13|Hybrid|62|0|4|Medium|Bad|No|Decrease|4|Satisfied|None|Average|Oceania
+EMP5394|40|Non-binary|Frontend Developer|IT|6|Remote|35|12|2|Medium|Bad|Yes|Increase|3|Neutral|Daily|Average|Asia
+EMP5395|33|Non-binary|DevOps Engineer|IT|15|Remote|47|10|5|High|Bad|Nox|No Change|3|Neutral|None|Poor|Africa
+EMP5396|47|Prefer not to say|Frontend Developer|IT|28|Onsite|33|16|4|Low|Good|No|Increase|4|Satisfied|None|Good|Europe
+EMP5397|59|Prefer not to say|Full Stack Developer|IT|15|Onsite|23|4|4|Low|Good|No|Decrease|1|Neutral|Daily|Average|Oceania
+EMP5398|41|F|Data Analyst|IT|22|Onsite|36|13|4|Low|Good|Yes|Increase|3|Satisfied|Weekly|Poor|North America
+EMP5399|48|F|Cloud Engineer|IT|14|Hybrid|34|13|4|Medium|Bad|Yes|Decrease|2|Unsatisfied|None|Good|South America
+EMP5400|57|M|Frontend Developer|IT|35|Remote|30|1|5|Low|Good|Yes|Increase|4|Unsatisfied|Weekly|Average|Europe
+EMP5401|48|M|Frontend Developer|IT|8|Onsite|34|14|4|Medium|Bad|Yes|Decrease|3|Neutral|None|Average|Asia
+EMP5402|43|Prefer not to say|UI/UX Designer|IT|23|Remote|51|0|5|High|Good|No|Decrease|3|Satisfied|Daily|Poor|Africa
+EMP5403|45|F|Backend Developer|IT|15|Hybrid|53|10|2|High|Good|No|No Change|4|Satisfied|None|Poor|North America
+EMP5404|45|F|Backend Developer|IT|12|Remote|29|6|2|Medium|Good|No|No Change|3|Unsatisfied|Weekly|Poor|North America
+EMP5405|22|M|Frontend Developer|IT|3|Remote|55|3|3|High|Bad|No|No Change|1|Unsatisfied|Weekly|Poor|Asia
+EMP5406|60|F|Software Engineer|IT|18|Remote|36|0|3|High|Good|No|No Change|3|Neutral|Daily|Poor|South America
+EMP5407|38|Non-binary|QA Engineer|IT|13|Remote|36|10|5|Medium|Good|Yes|No Change|4|Unsatisfied|None|Average|Oceania
+EMP5408|58|F|IT Support Specialist|IT|39|Hybrid|39|12|3|Low|Good|Yes|Decrease|2|Neutral|Weekly|Good|Asia
+EMP5409|48|Prefer not to say|Frontend Developer|IT|6|Onsite|36|12|3|Medium|Bad|No|Increase|5|Satisfied|Weekly|Poor|Asia
+EMP5410|54|Non-binary|UI/UX Designer|IT|19|Onsite|47|9|4|Medium|Good|Yes|No Change|4|Neutral|Weekly|Average|South America
+EMP5411|30|Prefer not to say|Cybersecurity Specialist|IT|5|Onsite|20|15|3|Medium|Bad|Yes|Decrease|3|Unsatisfied|None|Average|North America
+EMP5412|50|M|Data Scientist|IT|29|Remote|31|9|3|High|Good|Yes|No Change|5|Neutral|Daily|Good|Europe
+EMP5413|41|Non-binary|DevOps Engineer|IT|19|Remote|57|6|3|Medium|Good|No|Increase|5|Satisfied|None|Poor|North America
+EMP5414|38|F|Frontend Developer|IT|3|Hybrid|53|14|3|Medium|Bad|No|Decrease|2|Unsatisfied|Weekly|Average|Europe
+EMP5415|37|M|Software Engineer|IT|1|Onsite|35|5|4|Low|Good|Yes|No Change|4|Neutral|Weekly|Average|North America
+EMP5416|37|Non-binary|Cybersecurity Specialist|IT|2|Onsite|29|4|3|Medium|Good|No|Increase|2|Satisfied|Weekly|Good|Asia
+EMP5417|51|Non-binary|Cloud Engineer|IT|10|Remote|32|7|3|High|Bad|Yes|Increase|3|Satisfied|Weekly| poor |Africa
+EMP5418|29|F|QA Engineer|IT|3|Onsite|49|15|2|High|Bad|Yes|No Change|3|Neutral|Weekly|Average|North America
+EMP5419|44|Non-binary|Data Scientist|IT|18|Remote|42|14|3|High|Bad|Yes|Decrease|2|Unsatisfied|Weekly|Average|South America
+EMP5420|59|Prefer not to say|Backend Developer|IT|37|Hybrid|9|11|3|Medium|Good|No|No Change|4|Neutral|None|Poor|Oceania
+EMP5421|32|F|Backend Developer|IT|7|Hybrid|46|4|1|High|Good|No|No Change|3|Neutral|Weekly|Average|Oceania
+EMP5422|50|Prefer not to say|Software Engineer|IT|32|Hybrid|31|10|4|Medium|Good|No|No Change|1|Unsatisfied|None|Poor|Europe
+EMP5423|26|Prefer not to say|Software Engineer|IT|6|Onsite|47|3|4|Low|Good|Yes|Decrease|2|Neutral|Weekly|Average|Europe
+EMP5424|40|F|IT Support Specialist|IT|20|Remote|46|-1|3|Low|Good|Yes|Increase|2|Satisfied|Weekly|Good|Africa
+EMP5425|22|F|Data Analyst|IT|1|Onsite|50|8|3|Low|Good|Yes| decrease |3|Satisfied|Daily|Average|Europe
+EMP5426|32|M|Backend Developer|IT|13|Remote|42|8|3|Low|Good|No|No Change|1|Unsatisfied|Daily|Average|Africa
+EMP5427|22|Non-binary|Data Analyst|IT|2|Onsite|55|9|4|Low|Good|No|Decrease|3|Neutral|Weekly|Average|Asia
+EMP5428|31|M|IT Support Specialist|IT|6|Remote|41|7|2|Medium|Good|No|Increase|3|Unsatisfied|Daily|Poor|Oceania
+EMP5429|33|M|Data Scientist|IT|2|Onsite|55|9|4|High|Bad|Yes|Decrease|4|Unsatisfied|Weekly|Poor|Oceania
+EMP5430|25|F|Cybersecurity Specialist|IT|7|Onsite|32|14|3|Low|Good|Yes|No Change|3|Satisfied|Weekly|Poor|Asia
+EMP5431|59|M|Cloud Engineer|IT|28|Remote|41|9|3|Medium|Good|No|Increase|3|Neutral|Weekly|Average|North America
+EMP5432|33|M|Backend Developer|IT|13|Remote|52|7|4|High|Bad|No|No Change|3|Neutral|Daily|Poor|South America
+EMP5433|31|Prefer not to say|Cloud Engineer|IT|11|Remote|53|8|2|High|Bad|Yes|No Change|4|Satisfied|None|Poor|South America
+EMP5434|27|Prefer not to say|Cybersecurity Specialist|IT|9|Onsite|46|9|2|Medium|Good|No|Increase|3|Unsatisfied|None|Poor|Africa
+EMP5435|55|M|DevOps Engineer|IT|34|Hybrid|32|9|3|Medium|Good|No|Increase|3|Neutral|None|Average|Asia
+EMP5436|44|Prefer not to say|QA Engineer|IT|20|Remote|39|5|4|Medium|Good|No|No Change|4|Satisfied|None|Good|Asia
+EMP5437|22|Prefer not to say|DevOps Engineer|IT|4|Remote|47|9|3|High|Good|No|No Change|2|Satisfied|Daily|Poor|Africa
+EMP5438|27|Prefer not to say|Software Engineer|IT|9|Hybrid|58|7|3|High|Good|No|Increase|3|Unsatisfied|Daily|Average|Asia
+EMP5439|38|Prefer not to say|Backend Developer|IT|18|Remote|60|7|4|High|Bad|No|No Change|2|Unsatisfied|None|Average|North America
+EMP5440|24|Non-binary|IT Support Specialist|IT|4|Hybrid|49|17|4|Medium|Bad|Yes|No Change|2|Unsatisfied|None|Good|Africa
+EMP5441|57|Non-binary|Data Analyst|IT|25|Remote|44|6|3|Low|Good|Yes|Decrease|3|Neutral|Weekly|Average|North America
+EMP5442|59|M|IT Support Specialist|IT|3|Hyrbid|34|2|4|Low|Good|No|Decrease|3|Unsatisfied|Weekly|Average|Europe
+EMP5443|60|Non-binary|Frontend Developer|IT|9|Hybrid|36|12|5|Low|Good|Yes|Decrease|2|Neutral|Weekly|Good|Europe
+EMP5444|50|F|Software Engineer|IT|9|Hybrid|31|10|4|Low|Good|No|No Change|1|Satisfied|Daily|Good|North America
+EMP5445|58|Non-binary|QA Engineer|IT|16|Remote|38|7|4|Low|Good|No|Increase|4|Unsatisfied|Weekly|Good|Europe
+EMP5446|39|Non-binary|Frontend Developer|IT|2|Hybrid|15|15|3|High|Bad|Yes|Decrease|3|Unsatisfied|Daily|Average|South America
+EMP5447|35|Prefer not to say|Backend Developer|IT|16|Remote|33|3|3|Medium|Bad|Yes|Decrease|4|Unsatisfied|Weekly|Poor|Europe
+EMP5448|42|M|DevOps Engineer|IT|24|Onsite|38|3|1|Medium|Good|Yes|Increase|2|Satisfied|Weekly|Average|Asia
+EMP5449|24|Prefer not to say|QA Engineer|IT|5|Remote|38|5|3|Medium|Good|Yes|No Change|1|Satisfied|None|Average|North America
+EMP5450|31|M|Full Stack Developer|IT|11|Remote|22|10|4|Low|Good|No|No Change|4|Unsatisfied|None|Good|Asia
+EMP5451|40|M|IT Support Specialist|IT|6|Hybrid|42|13|5|Medium|Good|No|Increase|2|Neutral|None|Average|Asia
+EMP5452|33|F|Cybersecurity Specialist|IT|9|Remote|43|6|2|High|Good|No|No Change|2|Satisfied|Weekly|Average|Europe
+EMP5453|58|Non-binary|QA Engineer|IT|27|Onsite|33|0|3|Medium|Good|Yes|Increase|4|Unsatisfied|Weekly|Average|Africa
+EMP5454|31|Prefer not to say|Data Analyst|IT|5|Onsite|39|5|3|Medium|Bad|Yes|Decrease|1|Satisfied|Weekly|Good|North America
+EMP5455|27|F|DevOps Engineer|IT|3|Remote|42|5|4|Low|Good|Yes|Increase|2|Satisfied|Weekly|Average|Oceania
+EMP5456|57|M|UI/UX Designer|IT|3|Remote|37|8|3|Medium|Good|Yes|No Change|3|Neutral|Weekly|Good|North America
+EMP5457|26|Non-binary|Cloud Engineer|IT|2|Hybrid|41|8|4|Low|Good|Yes|No Change|4|Satisfied|Weekly|Average|North America
+EMP5458|48|Non-binary|Full Stack Developer|IT|8|Remote|42|12|3|Medium|Bad|No|Decrease|2|Neutral|Weekly|Average|Asia
+EMP5459|22|F|Full Stack Developer|IT|3|Remote|56|3|3|High|Bad|No|Decrease|4|Unsatisfied|Weekly|Poor|Africa
+EMP5460|22|F|QA Engineer|IT|1|Remote|26|7|3|Medium|Good|Yes|No Change|3|Neutral|None|Poor|North America
+EMP5461|26|M|Data Scientist|IT|1|Onsite|47|6|3|Low|Bad|No|No Change|1|Unsatisfied|Weekly|Average|Asia
+EMP5462|23|Non-binary|Data Scientist|IT|4|Hybrid|40|13|2|High|Bad|Yes|Decrease|3|Neutral|Daily|Poor|North America
+EMP5463|25|F|Software Engineer|IT|3|Hybrid|45|7|2|Medium|Bad|Yes|Increase|4|Neutral|Weekly|Good|Oceania
+EMP5464|26|M|Frontend Developer|IT|5|Remote|34|2|4|Medium|Good|Yes|Increase|1|Satisfied|Weekly|Poor|Asia
+EMP5465|40|Prefer not to say|Backend Developer|IT|14|Remote|39|11|5|Low|Good|Yes|Increase|5|Neutral|None|Good|North America
+EMP5466|49|M|Softwere Engineer|IT|24|Hybrid|35|14|4|Medium|Good|No|No Change|3|Neutral|Weekly|Average|Asia
+EMP5467|24|Non-binary|QA Engineer|IT|2|Hybrid|50|11|3|Medium|Good|No|No Change|2|Satisfied|None|Good|North America
+EMP5468|60|Prefer not to say|Full Stack Developer|IT|8|Remote|40|13|4|Low|Good|Yes|Decrease|4|Satisfied|Weekly|Average|Asia
+EMP5469|59|F|Software Engineer|IT|41|Hybrid|37|7|3|Medium|Good|No|No Change|2|Satisfied|Weekly|Poor|Asia
+EMP5470|30|Prefer not to say|Cybersecurity Specialist|IT|2|Remote|49|4|3|Low|Good|No|No Change|3|Unsatisfied|Weekly|Average|Asia
+EMP5471|43|Non-binary|UI/UX Designer|IT|24|Remote|40|6|2|Low|Good|No|No Change|3|Unsatisfied|None|Good|Asia
+EMP5472|44|M|Software Engineer|IT|3|Hybrid|31|4|3|High|Bad|Yes|Decrease|2|Neutral|Weekly|Poor|South America
+EMP5473|54|F|Frontend Developer|IT|34|Hybrid|59|10|4|Medium|Good|No|No Change|3|Unsatisfied|Weekly|Poor|South America
+EMP5474|60|Non-binary|Data Scientist|IT|17|Hybrid|33|13|3|Medium|Bad|No|Decrease|2|Satisfied|None|Average|South America
+EMP5475|26|Non-binary|QA Engineer|IT|6|Remote|45|12|4|Low|Good|No|Decrease|3|Satisfied|Daily|Average|North America
+EMP5476|59|Prefer not to say|Software Engineer|IT|12|Hybrid|49|9|5|Medium|Good|Yes|No Change|2|Neutral|Daily|Average|North America
+EMP5477|22|Non-binary|IT Support Specialist|IT|4|Hybrid|38|6|3|Medium|Good|No|No Change|3|Neutral|Weekly|Poor|North America
+EMP5478|56|Non-binary|Full Stack Developer|IT|35|Remote|37|11|4|Low|Good|Yes|Increase|2|Satisfied|Weekly|Average|Europe
+EMP5479|48|Non-binary|DevOps Engineer|IT|1|Hybrid|41|3|2|High|Bad|Yes|No Change|3|Neutral|None|Good|Asia
+EMP5480|53|M|Cloud Engineer|IT|15|Onsite|19|9|2|High|Good|No|Increase|4|Satisfied|Daily|Average|Africa
+EMP5481|51|Non-binary|UI/UX Designer|IT|29|Hybrid|57|7|3|High|Good|Yes|No Change|3|Neutral|Daily|Average|South America
+EMP5482|30|F|Full Stack Developer|IT|7|Remote|57|19|3|High|Bad|Yes|No Change|3|Unsatisfied|Weekly|Good|Africa
+EMP5483|45|Non-binary|Backend Developer|IT|23|Onsite|28|1|2|High|Bad|No|No Change|4|Unsatisfied|None|Poor|North America
+EMP5484|53|M|Full Stack Developer|IT|2|Remote|40|11|3|Low|Good|No|Increase|3|Unsatisfied|Weekly|Good|South America
+EMP5485|32|F|UI/UX Designer|IT|12|Onsite|51|4|4|Medium|Bad|No|No Change|4|Unsatisfied|Weekly|Average|Europe
+EMP5486|26|Non-binary|Data Analyst|IT|7|Hybrid|46|4|4|High|Bad|No|Decrease|1|Unsatisfied|Weekly|Good|North America
+EMP5487|48|Prefer not to say|Full Stack Developer|IT|7|Remote|39|13|3|Medium|Good|Yes|Increase|4|Satisfied|Weekly|Average|North America
+EMP5488|47|F|IT Support Specialist|IT|25|Onsite|45|0|4|Medium|Bad|No|Decrease|3|Unsatisfied|Weekly|Poor|North America
+EMP5489|47|Non-binary|UI/UX Designer|IT|9|Remote|37|5|3|High|Good|Yes|Increase|3|Satisfied|Daily|Poor|Asia
+EMP5490|31|F|Data Analyst|IT|3|Remote|15|5|4|Medium|Good|No|Decrease|4|Neutral|None|Average|South America
+EMP5491|29|F|Cloud Engineer|IT|11|Hybrid|27|11|3|High|Good|No|No Change|3|Satisfied|None|Poor|Asia
+EMP5492|58|M|Cloud Engineer|IT|34|Remote|44|9|4|Medium|Good|No|No Change|5|Neutral|Weekly|Good|Africa
+EMP5493|40|Non-binary|Cybersecurity Specialist|IT|2|Remote|35|15|1|Medium|Good|Yes|No Change|4|Unsatisfied|Weekly|Poor|Oceania
+EMP5494|34|Non-binary|UI/UX Designer|IT|9|Onsite|37|12|5|Low|Good|Yes|Increase|5|Satisfied|Weekly|Avergae|South America
+EMP5495|59|M|Cybersecurity Specialist|IT|11|Onsite|38|8|3|Low|Bad|Yes|No Change|5|Neutral|Daily|Average|Asia
+EMP5496|55|Prefer not to say|Data Analyst|IT|23|Hybrid|34|13|5|High|Good|No|No Change|5|Unsatisfied|Weekly|Average|Africa
+EMP5497|50|Prefer not to say|Full Stack Developer|IT|29|Onsite|42|8|2|Medium|Good|No|Increase|4|Satisfied|Weekly|Poor|Asia
+EMP5498|28|Prefer not to say|Full Stack Developer|IT|6|Remote|38|9|4|Low|Good|Yes|Increase|2|Unsatisfied|None|Average|Aisa
+EMP5499|25|Prefer not to say|Data Analyst|IT|6|Hybrid|33|9|4|Low|Good|No|Increase|4|Unsatisfied|Daily|Average|Oceania
+EMP5500|60|Prefer not to say|Data Analyst|IT|19|Remote|44|13|3|Medium|Good|No|No Change|3|Unsatisfied|Weekly|Poor|North America
+EMP5501|52|M|Full Stack Developer|IT|19|Remote|18|12|4|Medium|Good|No|Increase|4|Satisfied|Daily|Good|North America
+EMP5502|22|M|Full Stack Developer|IT|2|Onsite|37|15|0|Low|Good|Yes|No Change|3|Satisfied|Weekly|Good|South America
+EMP5503|53|Prefer not to say|UI/UX Designer|IT|1|Onsite|54|6|3|High|Good|Yes|Increase|2|Neutral|Daily|Poor|Asia
+EMP5504|40|M|Data Analyst|IT|8|Hybrid|55|12|2|Medium|Bad|No|No Change|4|Unsatisfied|Weekly|Average|South America
+EMP5505|24|Non-binary|QA Engineer|IT|3|Remote|43|19|5|Medium|Good|No|Decrease|3|Satisfied|Weekly|Good|Europe
+EMP5506|34|Prefer not to say|Full Stack Developer|IT|12|Onsite|43|11|2|Medium|Good|Yes|Decrease|5|Unsatisfied|Weekly|Good|North America
+EMP5507|57|Non-binary|Data Scientist|IT|14|Onsite|49|8|5|High|Good|Yes|Decrease|4|Neutral|Daily|Average|Africa
+EMP5508|58|Prefer not to say|Data Scientist|IT|34|Remote|36|13|2|Low|Good|No|Increase|3|Neutral|Weekly|Good|Europe
+EMP5509|31|M|Backend Developer|IT|13|Hybrid|50|3|3|Medium|Good|No|No Change|5|Neutral|Daily|Good|South America
+EMP5510|46|F|Cybersecurity Specialist|IT|9|Onsite|45|5|2|Medium|Bad|No|Decrease|5|Neutral|None|Average|Asia
+EMP5511|34|F|Data Scientist|IT|2|Onsite|42|14|2|Low|Good|Yes|Decrease|3|Saitsfied|Daily|Good|Oceania
+EMP5512|40|Prefer not to say|Data Scientist|IT|14|Onsite|40|11|3|Low|Good|Yes|No Change|2|Neutral|None|Poor|South America
+EMP5513|59|Non-binary|Software Engineer|IT|16|Remote|36|15|4|Medium|Good|Yse|No Change|2|Satisfied|None|Good|North America
+EMP5514|29|Prefer not to say|Backend Developer|IT|10|Hybrid|35|16|1|High|Bad|No|Decrease|3|Satisfied|Weekly|Poor|Africa
+EMP5515|31|Non-binary|Data Scientist|IT|3|Hybrid|55|8|2|Medium|Good|No|Increase|3|Satisfied|Weekly|Average|Asia
+EMP5516||Prefer not to say|Cybersecurity Specialist|IT|34|Onsite|45|8|3|High|Good|No|No Change|4|Neutral|Weekly|Poor|Oceania
+EMP5517|22|M|Full Stack Developer|IT|3|Hybrid|52|17|3|Medium|Bad|No|No Change|4|Unsatisfied|Weekly|Average|Asia
+EMP5518|56|F|Data Scientist|IT|24|Remote|26|5|5|Low|Good|No|No Change|5|Unsatisfied|Weekly|Good|Europe
+EMP5519|33|F|UI/UX Desinger|IT|7|Hybrid|30|5|3|Medium|Good|No|No Change|5|Satisfied|Weekly|Poor|Africa
+EMP5520|29|Prefer not to say|Full Stack Developer|IT|11|Hybrid|51|13|2|High|Bad|Yes|No Change|4|Unsatisfied|None|Average|Africa
+EMP5521|58|Non-binary|Data Scientist|IT|9|Remote|50|10|3|High|Good|Yes|Increase|2|Satisfied|Weekly|Poor|Oceania
+EMP5522|50|M|DevOps Engineer|IT|15|Remote|43|12|3|Medium|Bad|Yes|Increase|4|Satisfied|Weekly|Average|North America
+EMP5523|40|Prefer not to say|Data Scientist|IT|10|Remote|45|0|4|Low|Good|Yes|Decrease|4|Neutral|None|Good|North America
+EMP5524|46|M|Backend Developer|IT|7|Remote|49|7|3|Medium|Good|Yes|No Change|3|Unsatisfied|Weekly|Average|North America
+EMP5525|43|Prefer not to say| qa engineer |IT|16|Hybrid|38|7|3|Low|Good|No|Decrease|2|Neutral|None|Average|North America
+EMP5526|29|M|IT Support Specialist|IT|6|Remote|33|3|4|Medium|Good|Yes|No Change|5|Neutral|Daily|Average|Africa
+EMP5527|50|Non-binary|QA Engineer|IT|31|Hybrid|40|3|5|Medium|Good|No|No Change|3|Satisfied|Weekly|Average|Africa
+EMP5528|27|Non-binary|UI/UX Designer|IT|9|Onsite|45|10|4|Medium|Good|Yes|No Change|4|Satisfied|None|Poor|Oceania
+EMP5529|35|F|Data Analyst|IT|11|Remote|42|6|3|High|Bad|Yes|Increase|3|Neutral|None|Average|Asia
+EMP5530|30|Non-binary|QA Engineer|IT|7|Remote|47|17|3|Low|Bad|Yes|Decrease|2|Unsatisfied|Weekly|Average|Europe
+EMP5531|51|Prefer not to say|Frontend Developer|IT|22|Hybrid|41|4|4|Low|Good|No|No Change|3|Satisfied|Weekly|Poor|Asia
+EMP5532|40|M|Backend Developer|IT|21|Remote|63|5|4|Low|Good|No|Increase|3|Neutral|Weekly|Poor|Oceania
+EMP5533|40|M|Cloud Engineer|IT|21|Remote|46|11|2|Low|Good|Yes|Decrease|2|Neutral|Weekly|Poor|Europe
+EMP5534|59|F|DevOps Engineer|IT|39|Onsite|38|11|5|Low|Good|No|Increase|2|Unsatisfied|Weekly|Average|Oceania
+EMP5535|28|Prefer not to say|QA Engineer|IT|9|Hybrid|23|6|5|High|Bad|Yes|No Change|3|Unsatisfied|None|Poor|Europe
+EMP5536|45|F|DevOps Engineer|IT|20|Hybrid|45|7|4|Low|Good|Yes|Increase|5|Satisfied|Daily|Good|South America
+EMP5537|43|M|Data Scientist|IT|11|Hybrid|32|11|4|Medium|Good|No|No Change|3|Neutral|None|Average|Europe
+EMP5538|31|Prefer not to say|Full Stack Developer|IT|2|Hybrid|49|16|2|Medium|Good|No|No Change|4|Satisfied|Weekly|Good|Asia
+EMP5539|45|Non-binary|IT Support Specialist|IT|9|Remote|45|15|3|Low|Good|Yes|Decrease|4|Unsatisfied|Weekly|Average|Oceania
+EMP5540|38|Prefer not to say|Backend Developer|IT|8|Remote|45|4|4|Medium|Good|No|Increase|5|Satisfied|Daily|Poor|South America
+EMP5541|24|F|Data Scientist|IT|6|Onsite|47|11|2|Medium|Good|Yes|No Change|4|Satisfied|Daily|Good|Asia
+EMP5542|50|M|Softwere Engineer|ITx|13|Hybrid|37|11|4|High|Bad|No|Decrease|2|Neutral|Weekly|Poor|Asia
+EMP5543|56|M|Cloud Engineer|IT|18|Onsite|55|5|3|Low|Good|Yes|Increase|5|Satisfied|Weekly|Average|Europe
+EMP5544|49|F|Backend Developer|IT|26|Remote|42|7|2|Medium|Good|Yes|No Change|3|Unsatisfied|Daily|Average|South America
+EMP5545|53|Prefer not to say|Data Scientist|IT|19|Onsite|30|17|2|Medium|Good|No|Decrease|2|Neutral|None|Average|Africa
+EMP5546|38|F|Backend Developer|IT|5|Remote|40|8|1|High|Bad|Yes|Increase|3|Satisfied|None|Average|Asia
+EMP5547|58|M|Data Analyst|IT|27|Remote|40|4|2|High|Good|No|No Change|2|Satisfied|Daily|Average|South America
+EMP5548|31|Non-binary|Cloud Engineer|IT|5|Onsite|34|8|5|Low|Good|No|No Change|3|Unsatisfied|Daily|Poor|Europe
+EMP5549|47|M|IT Support Specialist|IT|13|Hybrid|37|14|2|High|Good|No|Increase|4|Neutral|Daily|Average|Europe
+EMP5550|33|M|UI/UX Designer|IT|8|Hybrid|37|3|2|Medium|Good|Yes|No Change|1|Unsatisfied|Weekly|Poor|South America
+EMP5551|54|Non-binary|Data Scientist|IT|12|Onsite|30|0|2|Medium|Good|No|Increase|1|Satisfied|Weekly| poor |Oceania
+EMP5552|22|F|QA Engineer|IT|4|Hybrid|49|18|5|Medium|Good|Yes|Increase|5|Satisfied|Weekly|Good|South America
+EMP5553|49|Non-binary|UI/UX Designer|IT|19|Hybrid|52|10|4|Low|Good|Yes|Decerase|2|Neutral|None|Poor|Europe
+EMP5554|25|Non-binary|Data Analyst|IT|4|Remote|53|1|3|Medium|Bad|No|Decrease|4|Neutral|Daily|Average|Asia
+EMP5555|40|Prefer not to say|Data Analyst|IT|6|Hybrid|35|16|2|High|Bad|No|Increase|3|Unsatisfied|Weekly|Poor|North America
+EMP5556|39|Prefer not to say|IT Support Specialist|IT|20|Onsite|44|3|4|High|Bad|Yes|Decrease|3|Neutral|Weekly|Average|North America
+EMP5557|43|M|Cloud Engineer|IT|25|Hybrid|34|9|1|Medium|Good|Yes|No Change|3|Satisfied|Weekly|Good|Africa
+EMP5558|60|F|Full Stack Developer|IT|32|Hybrid|34|6|2|Low|Bad|No|Decrease|3|Satisfied|Daily|Good|North America
+EMP5559|26|M|Software Engineer|IT|3|Hybrid|31|6|2|Medium|Bad|No|Increase|3|Satisfied|Weekly|Average|Europe
+EMP5560|38|M|IT Support Specialist|IT|4|Hybrid|32|7|2|Low|Good|No|No Change|1|Satisfied|Daily|Poor|Asia
+EMP5561|47|M|IT Support Specialist|IT|26|Onsite|41|4|2|High|Bad|Yes|Increase|3|Satisfied|Weekly|Average|Oceania
+EMP5562|53|F|Cloud Engineer|IT|4|Onsite|34|6|2|High|Bad|No|Decrease|4|Unsatisfied|Weekly|Poor|North America
+EMP5563|43|M|Full Stack Developer|IT|2|Remote|51|5|4|Medium|Good|No|No Change|1|Satisfied|Weekly|Average|Africa
+EMP5564|30|F|Full Stack Developer|IT|11|Onsite|19|5|3|High|Good|Yes|Increase|3|Neutral|Weekly|Good|Africa
+EMP5565|59|F|Frontend Developer|IT|38|Remote|23|5|4|Medium|Good|No|Increase|3|Neutral|Daily|Good|Europe
+EMP5566|51|Prefer not to say|Cybersecurity Specialist|IT|27|Hybrid|52|5|4|High|Good|Yes|Increase|4|Satisfied|Daily|Poor|Oceania
+EMP5567|60|Prefer not to say|Backend Developer|IT|7|Remote|44|11|3|Low|Good|No| decrease |1|Neutral|Weekly|Average|South America
+EMP5568|41|Prefer not to say|Full Stack Developer|IT|4|Remote|25|2|4|High|Bad|No|Increase|4|Satisfied|None|Poor|Africa
+EMP5569|30|Non-binary|IT Support Specialist|IT|10|Remote|64|10|2|Medium|Bad|No|Decrease|2|Unsatisfied|Daily|Poor| europe 
+EMP5570|55|F|Cloud Engineer|IT|21|Remote|31|12|3|Low|Good|Yes|Decrease|1|Satisfied|Weekly|Poor|Africa
+EMP5571|29|Non-binary|QA Engineer|IT|8|Onsite|25|5|3|Low|Good|No|Decrease|2|Neutral|Daily|Good|Asia
+EMP5572|38|F|Full Stack Developer|IT|18|Remote|38|8|4|Medium|Bad||Decrease|2|Satisfied|Weekly|Average|South America
+EMP5573|28|Non-binary|Software Engineer|IT|5|Onsite|64|7|3|Low|Bad|No|Increase|3|Neutral|Weekly|Poor|Oceania
+EMP5574|49|Non-binary|UI/UX Designer|IT|24|Hybrid|62|8|3|Low|Bad|No|Decrease|5|Satisfied|Weekly|Average|South America
+EMP5575|44|F|Full Stack Developer|IT|2|Hybrid|45|11|4|Medium|Good|No|Increase|4|Unsatisfied|Weekly|Average|Africa
+EMP5576|46|Prefer not to say|DevOps Engineer|IT|17|Remote|33|9|4|Low|Good|Yes|Decrease|4|Neutral|None|Good|Africa
+EMP5577|37|M|Software Engineer|IT|11|Hybrid|46|16|1|High|Good|Yes|Decrease|3|Neutral|Weekly|Good|South America
+EMP5578|26|F|Cybersecurity Specialist|IT|8|Onsite|41|17|2|Medium|Good|Yes|No Change|2|Neutral|Weekly|Poor|Asia
+EMP5579|51|F|DevOps Engineer|IT|25|Onsite|29|5|1|High|Good|Yes|Decrease|2|Satisfied|Daily|Poor|Europe
+EMP5580|44|Non-binary|Frontend Developer|IT|8|Onsite|70|14|3|Medium|Good|Yes|Decrease|5|Unsatisfied|Weekly|Average|Asia
+EMP5581|38|M|Backend Developer|IT|10|Remote|25|15|5|Medium|Good|No|No Change|4|Unsatisfied|Weekly|Average|Europe
+EMP5582|59|Non-binary|QA Engineer|IT|1|Hybrid|39|9|4|High|Good|Yes|No Change|3|Neutral|Daily|Good|Africa
+EMP5583|30|Non-binary|Full Stack Developer|IT|2|Hybrid|42|8|4|Low|Good|No|Increase|4|Neutral|Weekly|Good|South America
+EMP5584|32|M|Full Stack Developer|IT|8|Onsite|15|8|3|Medium|Bad|No|No Change|1|Satisfied|Weekly|Average|Africa
+EMP5585|27|Non-binary|Data Analyst|IT|8|Remote|42|23|2|High|Bad|No|Increase|2|Neutral|Weekly|Poor|Africa
+EMP5586|56|F|DevOps Engineer|IT|26|Remote|42|22|4|Medium|Bad|Yes|No Change|5|Neutral|Daily|Average|Asia
+EMP5587|46|F| it support specialist |IT|12|Onsite|45|5|4|Medium|Good|Yes|Increase|5|Satisfied|Daily|Good|Asia
+EMP5588|50|F|Cybersecurity Specialist|IT|25|Onsite|40|11|2|Medium|Bad|No|No Change|1|Satisfied|Weekly|Average|Oceania
+EMP5589|22|Prefer not to say|Cloud Engineer|IT|3|Onsite|43|4|4|Low|Good|Yes|Increase|4|Satisfied|Weekly|Average|Oceania
+EMP5590|31|M|Backend Developer|IT|9|Hybrid|39|8|3|Low|Good|Yes|Decrease|5|Unsatisfied|Weekly|Average|Africa
+EMP5591|55|Non-binary|Frontend Developer|IT|19|Hybrid|39|6|1|High|Bad|Yes|No Change|4|Neutral|Weekly|Poor|Asia
+EMP5592|52|M|Data Analyst|IT|33|Remote|47|11|4|Medium|Good| no |Decrease|4|Satisfied|Weekly|Poor|Oceania
+EMP5593|46|M|Data Analyst|IT|13|Hybrid|31|15|2|High|Bad|Yes|Increase|2|Unsatisfied|None|Poor|North America
+EMP5594|54|F|Cybersecurity Specialist|IT|5|Hybrid|35|10|4|Medium|Good|Yes|Increase|4|Satisfied|Weekly|Average|Asia
+EMP5595|34|Non-binary|DevOps Engineer|IT|10|Remote|49|13|4|Medium|Good|Yes|Decrease|4|Neutral|None|Average|Africa
+EMP5596|29|Non-binary|Data Scientist|IT|3|Hybrid|46|10|4|High|Bad|No|No Change|3|Neutral|Daily|Average|North America
+EMP5597|47|Prefer not to say|DevOps Engineer|IT|28|Remote|37|13|3|Medium|Good|Yes|Decrease|3|Satisfied|Weekly|Average|South America
+EMP5598|23|Non-binary|Frontend Developer|IT|1|Onsite|26|4|4|Low|Bad|Yes|Incerase|1|Unsatisfied|Weekly|Average|South America
+EMP5599|37|Prefer not to say||IT|18|Hybrid|35|8|5|Medium|Bad|Yes|Increase|4|Satisfied|None|Average|Africa
+EMP5600|25|M|Cybersecurity Specialist|IT|7|Onsite|43|6|3|Medium|Bad|No|No Change|2|Unsatisfied|None|Average|North America
+EMP5601|41|Non-binary|IT Support Specialist|IT|5|Remote|39|8|4|Low|Good|No|Decrease|3|Neutral|Daily|Good|Asia
+EMP5602|41|F|Cybersecurity Specialist|IT|16|Hybrid|31|9|2|Medium|Bad|No|Decrease|3|Neutral|None|Good|North America
+EMP5603|59|Non-binary|QA Engineer|IT|32|Onsite|33|11|4|Medium|Good|Yes|No Change|2|Neutral|Weekly|Average|Oceania
+EMP5604|22|Prefer not to say|Data Analyst|IT|1|Remote|34|8|3|Medium|Good|Yes|Increase|3|Unsatisfied|Weekly|Average|Africa
+EMP5605|35|Non-binary|Frontend Developer|IT|8|Hybrid|29|7|5|Low|Good|No|Increase|3|Satisfied|Weekly|Good|Europe
+EMP5606|50|M|QA Engineer|IT|32|Onsite|27|14|3|Low|Good|Yes|No Change|4|Unsatisfied|Daily|Good|Asia
+EMP5607|52|F|Data Scientist|IT|3|Remote|50|6|2|Low|Good|No|Increase|4|Satisfied|Weekly|Good|Africa
+EMP5608|46|Prefer not to say|QA Engineer|IT|26|Hybrid|34|9|2|Medium|Good|Yes|Increase|3|Satisfied|Weekly|Average|Africa
+EMP5609|46|F|IT Support Specialist|IT|28|Onsite|24|5|2|High|Good|No|Increase|3|Satisfied|Weekly|Average|Africa
+EMP5610|26|M|Backend Developer|IT|5|Remote|38|3|2|High|Bad|Yes|No Change|3|Unsatisfied|Daily|Average|Asia
+EMP5611|58|M|Data Analyst|IT|32|Onsite|43|11|3|Medium|Good|Yes|Increase|1|Satisfied|Weekly|Poor|Oceania
+EMP5612|32|Prefer not to say|Cybersecurity Specialist|IT|10|Remote|23|15|4|Medium|Good|No|No Change|4|Saitsfied|Weekly|Average|Africa
+EMP5613|31|F|Data Scientist|IT|10|Onsite|41||5|Low|Good|Yes|Increase|0|Satisfied|None|Average|Asia
+EMP5614|28|F|IT Support Specialist|IT|8|Remote|41|9|3|High|Bad|No|Decrease|1|Neutral|Weekly|Poor|Europe
+EMP5615|47|F|Cybersecurity Specialist|IT|2|Hybrid|34|6|2|Medium|Bad|Yes|no change|5|Neutral|Weekly|Average|Oceania
+EMP5616|37|M|Software Engineer|IT|6|Remote|39|5|4|Medium|Good|No|Increase|2|Neutral|Daily|Average|Europe
+EMP5617|28|Prefer not to say|QA Engineer|IT|1|Hybrid|37|16|3|Medium|Good|Yes|Increase|1|Unsatisfied|Weekly|Good|South America
+EMP5618|39|F|Cybersecurity Specialist|IT|14|Remote|53|11|3|High|Good|No|Increase|2|Satisfied|Weekly|Average|Africa
+EMP5619|57|Non-binary|Cloud Engineer|IT|2|Hybrid|33|9|3|Medium|Bad|Yes|No Change|3|Unsatisfied|None|Good|North America
+EMP5620|38|F|Software Engineer|IT|3|Onsite|21|11|3|Medium|Bad|No|Increase|4|Unsatisfied|Weekly|Average|Asia
+EMP5621|57|F|Data Scientist|IT|1|Hybrid|42|15|4|Low|Good|No|Decrease|4|Neutral|Weekly|Average|Africa
+EMP5622|42|Non-binary|Full Stack Developer|IT|6|Onsite|44|12|3|Low|Good|Yes|Increase|1|Unsatisfied|Daily|Good|Asia
+EMP5623|38|F|Software Engineer|IT|20|Hybrid|43|20|3|High|Good| yes |Decrease|4|Neutral|Weekly|Good|Africa
+EMP5624|33|F|QA Engineer|IT|14|Remote|36|16|1|Medium|Good|Yes|Increase|4|Unsatisfied|Weekly|Average|Europe
+EMP5625|31|M|Backend Developer|IT|5|Remote|39|11|3|Medium|Good|No|Decrease|5|Unsatisfied|Weekly|Average|South America
+EMP5626|52|F|IT Support Specialist|IT|34|Onsite|40|5|4|Medium|Good|Yes|Increase|4|Satisfied|None|Poor|North America
+EMP5627|25|M|Cloud Engineer|IT|5|Onsite|53|18|2|High|Bad|Yes|Decrease|3|Unsatisfied|None|Average|North America
+EMP5628|43|Prefer not to say|Frontend Developer|IT|7|Onsite|47|9|4|High|Good|No|No Change|5|Neutral|None|Poor|Europe
+EMP5629|45|F|QA Engineer|IT|22|Hybrid|40|8|2|High|Bad|Yes|Decrease|5|Unsatisfied|Weekly|Poor|Asia
+EMP5630|47|M|Data Analyst|IT|11|Hybrid|31|14|4|High|Bad|Yes|Decrease|2|Unsatisfied|Weekly|Poor|South America
+EMP5631|28|Prefer not to say|Software Engineer|IT|3|Onsite|55|0|3|High|Bad|No|No Change|3|Unsatisfied|None|Poor|Asia
+EMP5632|37|F|Full Stack Developer|IT|12|Remote|47|8|5|High|Bad|No|Decrease|1|Unsatisfied|Daily|Poor|Europe
+EMP5633|36|Prefer not to say|Data Scientist|IT|3|Hybrid|40|7|2|Meduim|Good|Yes|Decrease|5|Satisfied|None|Average|Asia
+EMP5634|40|F|Full Stack Developer|IT|4|Remote|37|15|4|High|Good|Yes|No Change|2|Satisfied|Daily|Good|Asia
+EMP5635|60|Prefer not to say|Cybersecurity Specialist|IT|40|Hybrid|26|8|3|Medium|Bad|Yes|Increase|5|Satisfied|Daily|Average|Africa
+EMP5636|49|F|DevOps Engineer|IT|8|Remote|48|16|3|Low|Good|Yes|Increase|4|Unsatisfied|Daily|Good|Europe
+EMP5637|53|M|UI/UX Designer|IT|21|Hybrid|49|12|4|Low|Good|No|Increase|3|Satisfied|None|Good|Asia
+EMP5638|36|F|UI/UX Designer|IT|3|Hybrid|41|10|3|Medium|Good| yes |Decrease|4|Neutral|Weekly|Poor|Europe
+EMP5639|60|Non-binary|Data Scientist|IT|1|Hybrid|43|8|3|High|Good|No|Increase|1|Satisfied|Weekly|Average|Oceania
+EMP5640|56|F|Cybersecurity Specialist|IT|1|Hybrid|30|4|4|Medium|Bad|Yes|No Change|4|Neutral|None|Average|Oceania
+EMP5641|60|Non-binary|Full Stack Developer|IT|5|Hybrid|30|5|3|High|Good|Yes|No Change|1|Neutral|Weekly|Poor|Africa
+EMP5642|42|F|DevOps Engineer|IT|9|Onsite|46|6|4|Low|Good|Yes|No Change|2|Unsatisfied|Daily|Good|Africa
+EMP5643|60|F|UI/UX Designer|IT|4|Onsite|48|10|4|Low|Good|Yes|Increase|2|Satisfied|None|Average|North America
+EMP5644|37|M|QA Engineer|IT|4|Remote|47||4|High|Bad|Yes|Decerase|2|Unsatisfied|Weekly|Average|Oceania
+EMP5645|29|Non-binary|Data Scientist|IT|8|Remote|45|5|4|Low|Good|Yes|Decrease|4|Satisfied|Weekly|Good|North America
+EMP5646|43|Non-binary|QA Engineer|IT|16|Remote|42|6|5|High|Good|Yes|Decrease|1|Neutral|Weekly|Average|Africa
+EMP5647|40|Non-binary|UI/UX Designer|IT|11|Hybrid|33|9|5|Medium|Good|Yes|No Change|4|Satisfied|Daily|Poor|South America
+EMP5648|34|M|Software Engineer|IT|9|Remote|48|18|3|Low|Good|No|Decrease|4|Neutral|Weekly|Average|Africa
+EMP5649|23|M|QA Engineer|IT|4|Hybrid|33|5|3|High|Bad|Yes|Decrease|3|Satisfied|Weekly|Poor|Africa
+EMP5650|28|F|Backend Developer|IT|1|Hybrid|59|2|3|High|Bad|No|No Change|2|Unsatisfied|None|Poor|North America
+EMP5651|25|Non-binary|DevOps Engineer|IT|3|Onsite|42|9|3|Medium|Good|Yes|Increase|5|Neutral|Daily|Poor|North America
+EMP5652|31|M|Cybersecurity Specialist|IT|8|Hybrid|45|8|4|High|Good|Yes|No Change|4|Satisfied|Weekly|Poor|Oceania
+EMP5653|45|Prefer not to say|DevOps Engineer|IT|25|Remote|56|6|4|High|Good|Yes|Increase|2|Satisfied|Weekly|Good|Africa
+EMP5654|44|Non-binary|IT Support Specialist|IT|8|Hybrid|40|12|5|High|Bad|Yes|Decrease|4|Unsatisfied|Weekly|Poor|Oceania
+EMP5655|25|M|Cybersecurity Specialist|IT|3|Remote|51|8|3|Medium|Good|Yes|No Change|4|Unsatisfied|Weekly| good |Europe
+EMP5656|50|M|Full Stack Developer|IT|25|Remote|34|15|4|Medium|Bad|No|Decrease|5|Unsatisfied|Weekly|Average|South America
+EMP5657|26|F|Full Stack Developer|IT|5|Hybrid|22|5|3|Medium|Bad|No|No Change|2|Satisfied|Daily|Poor|South America
+EMP5658|27|Prefer not to say|DevOps Engineer|IT|1| hybrid |54|8|4|High|Good|Yes|No Change|3|Unsatisfied|Weekly|Good|Oceania
+EMP5659|43|M|Cloud Engineer|IT|16|Onsite|65|9|3|High|Good|No|Decrease|3|Unsatisfied|Weekly|Poor|Oceania
+EMP5660|48|F|Frontend Developer|IT|12|Hybrid|53|10|4|High|Bad|No|Decrease|2|Neutral|Weekly|Poor|South America
+EMP5661|24|Non-binary|Cloud Engineer|IT|6|Onsite|31|5|1|Medium|Bad|Yes|No Change|4|Neutral|Daily|Average|North America
+EMP5662|40|M|Backend Developer|IT|10|Onsite|40|7|4|Low|Good|No|No Change|2|Unsatisfied|Weekly|Poor|Africa
+EMP5663|29|Prefer not to say|Data Analyst|IT|9|Onsite|50|16|3|High|Good|Yes|Increase|3|Neutral|None|Good|Africa
+EMP5664|58|Non-binary|Full Stack Developer|IT|10|Remote|39|17|4|Medium|Bad|No|Increase|3|Unsatisfied|Daily|Poor|Africa
+EMP5665|34|M|DevOps Engineer|IT|15|Hybrid|40|8|5|Medium|Good|No|No Change|4|Satisfied|Daily|Good|Oceania
+EMP5666|32|Prefer not to say|Software Engineer|IT|13|Hybrid|38|9|3|Low|Good|No|No Change|2|Neutral|Daily|Average|Africa
+EMP5667|38|Prefer not to say|DevOps Engineer|IT|14|Remote|32|5|5|Low|Good|No|No Change|2|Satisfied|None|Average|North America
+EMP5668|44|Prefer not to say|Software Engineer|IT|17|Remote|25|1|3|High|Bad|Yes|No Change|3|Unsatisfied|Weekly|Average|North America
+EMP5669|44|F|DevOps Engineer|IT|14|Hybrid|20|12|1|Medium|Good|Yes|No Change|3|Unsatisfied|Weekly|Average| oceania 
+EMP5670|32|M|Cloud Engineer|IT|8|Hybrid|48|6|3|Medium|Bad|Yes|No Change|2|Neutral|Weekly|Average|Asia
+EMP5671|28|F|QA Engineer|IT|5|Remote|36|6|4|High|Bad|No|Decrease|2|Unsatisfied|Daily|Average|Asia
+EMP5672|47|F|Software Engineer|IT|23|Onsite|50|15|3|High|Bad|Yes|Decrease|3|Unsatisfied|Daily|Poor|Africa
+EMP5673|34|M|Frontend Developer|IT|12|Hybrid|43|7|3|Medium|Good|No|Increase|2|Satisfied|Weekly|Average|Oceania
+EMP5674|30|M|Software Engineer|IT|11|Hybrid|45|12|5|Medium|Bad|No|Decrease|3|Unsatisfied|Weekly|Poor|Europe
+EMP5675|56|Prefer not to say|Software Engineer|IT|14|Remote|48|11|3|Medium|Good|No|Increase|3|Unsatisfied|None|Good|Europe
+EMP5676|53|Non-binary|Cloud Engineer|IT|23|Remote|41|14|5|Low|Good|No|No Change|2|Neutral|Weekly|Good|Europe
+EMP5677|42|Prefer not to say|Backend Developer|IT|17|Hybrid|38|0|2|High|Good|Yes|Increase|3|Satisfied|Weekly|Average|Asia
+EMP5678|40|M|IT Support Specialist|IT|20|Remote|19|6|4|Low|Good|Yes|Decrease|3|Satisfied|None|Good|North America
+EMP5679|51|Non-binary|Cloud Engineer|IT|26|Remote|40|0|3|Low|Good|No|Decrease|3|Unsatisfied|None|Good|North America
+EMP5680|50|M|QA Engineer|IT|10|Onsite|35|0|4|Low|Good|No|Decrease|3|Satisfied|Daily|Poor|Asia
+EMP5681|26|F|Data Analyst|IT|1|Hybrid|41|7|4|Low|Good|Yes|Increase|2|Neutral|Daily|Average|Europe
+EMP5682|36|F|Cloud Engineer|IT|3|Hybrid|38|6|4|Low|Good|Yes|No Change|3|Satisfied|None|Good|North America
+EMP5683|50|F|DevOps Engineer|IT|3|Remote|31|10|4|Medium|Good|No|Increase|4|Neutral|Daily|Average|North America
+EMP5684|41|Prefer not to say|Software Engineer|IT|20|Onsite|51|15|3|Low|Bad|No|No Change|3|Unsatisfied|Weekly|Average|Africa
+EMP5685|41|F|Cybersecurity Specialist|IT|15|Hybrid|30|11|4|Low|Good|Yes|No Change|5|Satisfied|None|Good|Asia
+EMP5686|27|Non-binary|Full Stack Developer|IT|8|Remote|37|12|4|High|Bad|Yes|Decrease|4|Unsatisfied|Weekly|Poor|Asia
+EMP5687|31|Non-binary|Data Analyst|IT|9|Onsite|30|13|4|Low|Good|Yes|Increase|1|Satisfied|None|Average|North America
+EMP5688|53|Prefer not to say|QA Engineer|IT|11|Hybrid|39|17|2|Medium|Bad|No|Increase|3|Neutral|Daily|Poor|Oceania
+EMP5689|31|Prefer not to say|UI/UX Designer|IT|13|Hybrid|44|8|4|High|Bad|No|Decrease|3|Unsatisfied|Weekly|Average|Asia
+EMP5690|57|Prefer not to say|IT Support Specialist|IT|32|Remote|53|10|1|Low|Good|Yes|Increase|2|Unsatisfied|Weekly|Average|Oceania
+EMP5691|35|F|DevOps Engineer|IT|5|Remote|44|14|4|Low|Good|No|No Change|3|Neutral|Weekly|Poor|South America
+EMP5692|40|M|Software Engineer|IT|6|Remote|41|14|1|High|Bad|Yes|Decrease|2|Satisfied|Weekly|Poor|Africa
+EMP5693|58|F|Data Analyst|IT|29|Onsite|47|0|2|High|Bad|No|Increase|4|Neutral|Daily|Average|North America
+EMP5694|40|Non-binary|QA Engineer|it|3|Hybrid|26|9|4|High|Bad|Yes|No Change|3|Unsatisfied|Daily|Poor|North America
+EMP5695|54|Non-binary|Frontend Developer|IT|9|Hybrid|35|7|3|High|Bad|Yes|No Change|4|Neutral|Weekly|Poor|South America
+EMP5696|58|Non-binary|UI/UX Designer|IT|11|Onsite|60|9|3|Medium|Good|No|Decrease|1|Satisfied|None|Average|Europe
+EMP5697|30|Non-binary|Full Stack Developer|IT|10|Onsite|48|3|5|Medium|Good|Yes|No Change|3|Satisfied|Weekly|Average|Asia
+EMP5698|35|M|Data Analyst|IT|14|onsite|34|3|4|Low|Good|No|Increase|4|Satisfied|Weekly|Good|Aisa
+EMP5699|22|F|QA Engineer|IT|2|Remote|56|3|3|Medium|Good|No|Decrease|3|Unsatisfied|Weekly|Average|Asia
+EMP5700|24|F|QA Engineer|IT|4|Remote|51|10|4|High|Good|Yes|Decrease|1|Neutral|Weekly|Poor|Oceania
+EMP5701|59|M|IT Support Specialist|IT|38|Remote|49|3|4|Low|Good|No|Increase|2|Neutral|Weekly|Average|North America
+EMP5702|44|F|Full Stack Developer|IT|6|Remote|34|7|3|Lwo|Good|Yes|No Change|4|Satisfied|Daily|Good|Oceania
+EMP5703|34|F|Data Scientist|IT|1|Hybrid|53|0|4|Low|Good|Yes|No Change|4|Unsatisfied|None|Average|Asia
+EMP5704|57|Non-binary|Software Engineer|IT|1|Onsite|54|11|3|High|Bad|No|No Change|1|Unsatisfied|Daily|Poor|Africa
+EMP5705|50|M|IT Support Specialist|IT|31|Onsite|49|21|4|High|Bad|No|Decrease|4|Satisfied|None|Average|Oceania
+EMP5706|60|M|Backend Developer|IT|8|Remote|51|17|4|High|Bad|Yes|Decrease|4|Unsatisfied|Weekly|Good|Africa
+EMP5707|60|F|Full Stack Developer|IT|36|Hybrid|29|6|3|Low|Good|No|Decrease|2|Neutral|Daily|Good|South America
+EMP5708|45|M|Cybersecurity Specialist|IT|7|Onsite|47|9|3|Medium|Good|No|Decrease|3|Unsatisfied|Daily|Average|North America
+EMP5709|50|Prefer not to say|Cybersecurity Specialist|IT|26|Onsite|22|7|1|Medium|Bad|Yes|No Change|5|Neutral|Weekly|Average|Asia
+EMP5710|28|M|Data Scientist|IT|6|Remote|31|7|5|Low|Good|Yes|Decrease|5|Neutral|Weekly|Average|South America
+EMP5711|57|Prefer not to say|Software Engineer|IT|10|Onsite|29|12|3|Low|Good|No|Decrease|3|Satisfied|Weekly|Average|North America
+EMP5712|33|F|Full Stack Developer|IT|5|Remote|39|9|5|Low|Bad|Yes|Increase|4|Unsatisfied|Daily|Average|North America
+EMP5713|30|Non-binary|IT Support Specialist|IT|10|Onsite|40|10|4|High|Bad| no |Decrease|3|Unsatisfied|Weekly|Average|Europe
+EMP5714|35|Non-binary|Data Scientist|IT|13|Remote|50|7|4|High|Bad|Yes|No Change|1|Satisfied|Weekly|Poor|South America
+EMP5715|31|Prefer not to say|UI/UX Designer|IT|9|Remote|30|11|5|Low|Good|No|Decrease|4|Satisfied|Daily|Good|Oceania
+EMP5716|37|Prefer not to say|Data Analyst|IT|9|Hybrid|33|1|3|High|Bad|Yes|Increase|3|Unsatisfied|Daily|Average|North America
+EMP5717|41|Non-binary|Frontend Developer|IT|4|Rmeote|41|12|5|Low|Good|No|No Change|1|Neutral|Weekly|Good|North America
+EMP5718|29|M|UI/UX Designer|IT|1|Hybrid|45|14|3|Medium|Bad|Yes|Decrease|5|Unsatisfied|Daily|Good|Oceania
+EMP5719|36|M|Cybersecurity Specialist|IT|17|Remote|42|10|4|Low|Good|No|Decrease|3|Unsatisfied|None|Good|North America
+EMP5720|28|F|UI/UX Designer|IT|5|Hybrid|41|10|4|Low|Good|No|Decrease|1|Neutral|None|Good|North America
+EMP5721|44|Prefer not to say|Cybersecurity Specialist|IT|13|Hybrid|16|5|4|Low|Bad|Yes|No Change|4|Unsatisfied|Weekly|Average|Oceania
+EMP5722|39|Non-binary|UI/UX Designer|IT|4|Remote|45|4|3|Low|Good|Yes|Decrease|4|Satisfied|Weekly|Average|North America
+EMP5723|22|M|Data Scientist|IT|4|Hybrid|32|14|4|High|Good|Yes|No Change|4|Satisfied|Daily|Good|Europe
+EMP5724|58|F|UI/UX Designer|IT|27|Remote|29|7|2|Medium|Good|No|Increase|3|Neutral|None|Average|Africa
+EMP5725|40|M|UI/UX Designer|IT|13|Onsite|40|4|5|Low|Good| no |Increase|3|Satisfied|Weekly|Good|Asia
+EMP5726|52|F|UI/UX Designer|IT|18|Remote|31|5|3|Medium|Bad|Yes|No Change|4|Unsatisfied|Daily|Poor|Europe
+EMP5727|37|F|QA Engineer|IT|13|Hyrbid|49|2|4|Medium|Good|Yes|Increase|5|Neutral|Weekly|Average|South America
+EMP5728|48|F|Software Engineer|IT|3|Remote|32|11|3|High|Bad|No|No Change|2|Unsatisfied|None|Average|Europe
+EMP5729|28|Prefer not to say|DevOps Engineer|IT|9|Onsite|33|13|2|Medium|Bad|No|No Change|2|Satisfied|Weekly|Average|Asia
+EMP5730|50|F|Cybersecurity Specialist|IT|3|Onsite|30|10|1|Medium|Good|No|Increase|3|Neutral|Daily|Good|Europe
+EMP5731|35|Non-binary|Data Analyst|IT|4|Remote|31|10|1|High|Bad|Yes|No Change|1|Unsatisfied|Weekly|Poor|Asia
+EMP5732|66|F|IT Support Specialist|IT|2|Hybrid|34|7|3|High|Bad|Yes|Increase|4|Unsatisfied|None|Poor|Africa
+EMP5733|52|Non-binary|Frontend Developer|IT|27|Hybrid|27|21|5|Low|Good|Yes|Decrease|3|Neutral|None|Average|Afrcia
+EMP5734|50|M|IT Support Specialist|IT|3|Remote|42|7|4|Medium|Good|Yes|Increase|4|Neutral|None|Poor|Africa
+EMP5735|31|Non-binary|Full Stack Developer|IT|10|Hybrid|40|0|3|High|Good|Yes|No Change|4|Neutral|Weekly|Good|Asia
+EMP5736|45|F|Frontend Developer|IT|26|Remote|32|15|4|Low|Good|Yes|Decrease|3|Unsatisfied|None|Good|Oceania
+EMP5737|46|F|Cybersecurity Specialist|IT||Hybrid|42|14|3|Medium|Good|No|Decrease|3|Neutral|Weekly|Poor|South America
+EMP5738|36|M|Backend Developer|IT|8|Hybrid|38|11|4|Low|Good|Yes|No Change|3|Unsatisfied|Weekly|Average|Asia
+EMP5739|53|Non-binary|QA Engineer|IT|23|Onsite|40|9|3|Medium|Good|Yes|Increase|5|Satisfied|Weekly|Poor|Oceania
+EMP5740|47|F|Cybersecurity Specialist|IT|17|Remote|36|5|4|Medium|Bad|Yes|Decrease|2|Satisfied|None|Average|South America
+EMP5741|34|Prefer not to say|Data Scientist|IT|15|Onsite|36|11|3|Medium|Bad|No|No Change|4|Unsatisfied|None|Poro|South America
+EMP5742|51|M|Backend Developer|IT|25|Remote|54|12|2|Medium|Good|Yes|Decrease|3|Unsatisfied|Weekly|Good|North America
+EMP5743|28|Non-binary|Full Stack Developer|IT|1|Hybrid|49|10|3|Medium|Bad|No|Increase|4|Neutral|None|Poor|North America
+EMP5744|25|M|QA Engineer|IT|1|Hybrid|41|9|3|High|Bad|No|Increase|3|Unsatisfied|Daily|Average|Oceania
+EMP5745|56|M|Backend Developer|IT|30|Remote|33|15|2|High|Bad|Yes|Increase|4|Neutral|Weekly|Poor|Oceania
+EMP5746|23|Non-binary|Full Stack Developer|IT|1|Hybrid|36|12|4|Medium|Good|Yes|No Change|4|Unsatisfied|Weekly|Poor|Asia
+EMP5747|56|Non-binary|Frontend Developer|IT|33|Hybrid|45|13|3|Low|Good|No|Increase|5|Neutral|Weekly|Good|North America
+EMP5748|45|Prefer not to say|Data Analyst|IT|21|Onsite|42|11|1|Low|Good|No|Increase|4|Satisfied|Weekly|Average|Europe
+EMP5749|50|M| software engineer |IT|26|Onsite|37|8|3|Medium|Bad|No|Increase|3|Unsatisfied|Daily|Good|Asia
+EMP5750|36|M|Frontend Developer|IT|9|Hybrid|66|15|5|Low|Good|Yes|Decrease|3|Satisfied|Weekly|Good|Africa
+EMP5751|29|F|DevOps Engineer|IT|10|Onsite|45|18|3|Low|Bad|No|Increase|2|Neutral|Weekly|Poor|Europe
+EMP5752|53|Non-binary|IT Support Specialist|IT|15|Hybrid|25|3|4|Low|Good|Yes|Increase|3|Satisfied|None|Poor|Africa
+EMP5753|55|M||IT|4|Onsite|39|22|4|Low|Good|No|Decrease|1|Neutral|Daily|Poor|Europe
+EMP5754|47|F|Data Analyst|IT|29|Hybrid|47|10|4|High|Bad|No|Decrease|4|Neutral|Daily|Poor|Africa
+EMP5755|43|M|UI/UX Designer|IT|4|Onsite|36|10|4|Low|Good|Yes|Increase|5|Satisfied|Daily|Good|North America
+EMP5756|40|M|IT Support Specialist|IT|4|Remote|41|10|3|Medium|Bad|Yes|Decrease|5|Neutral|None|Average|Asia
+EMP5757|59|F|QA Engineer|IT|1|Remote|38|10|3|Medium|Good|Yes|Decrease|4|Satisfied|None|Poor|South America
+EMP5758|28|M|UI/UX Designer|IT|8|Hybrid|42|15|2|Low|Bad|Yes|Increase|4|Unsatisfied|Weekly|Poor|South America
+EMP5759|52|F|Backend Developer|IT|31|Onsite|48|7|4|Medium|Good|Yes|Increase|3|Unsatisfied|Weekly|Good|Oceania
+EMP5760|53|Prefer not to say|Cloud Engineer|IT|3|Remote|32|15|4|Low|Good|No|Decrease|4|Unsatisfied|Weekly|Average|Oceania
+EMP5761|41|Non-binary| ui/ux designer |IT|18|Onsite|43|5|5|High|Bad|No|No Change|5|Neutral|Weekly|Poor|Asia
+EMP5762|54|Non-binary|QA Engineer|IT|1|Onsite|56|13|3|High|Bad|No|No Change|3|Unsatisfied|Weekly|Poor|Asia
+EMP5763|49|Non-binary|QA Engineer|IT|5|Remote|67|16|3|High|Good|No|Increase|3|Satisfied|None|Average|Africa
+EMP5764|42|M|Data Analyst|IT|19|Onsite|32|12|4|Low|Bad|Yes|No Change|3|Unsatisfied|None|Average|North America
+EMP5765|25|Non-binary|Software Engineer|IT|4|Remote|37|9|3|High|Good|No|Decrease|4|Neutral|Daily|Poor|Africa
+EMP5766|46|Prefer not to say|Cybersecurity Specialist|IT|12|Remote|54|16|1|High|Good|Yes|Increase|4|Unsatisfied|Weekly|Average|South America
+EMP5767|49|M|IT Support Specialist|IT|10|Hybrid|40|8|5|Low|Good|Yes|Increase|3|Unsatisfied|None|Average|North America
+EMP5768|30|Prefer not to say|UI/UX Designer|IT|1|Onsite|44|3|4|Medium|Bad|No|Decrease|5|Unsatisfied|Weekly|Average|Europe
+EMP5769|28|Prefer not to say|Software Engineer|IT|8|Hybrid|43|13|3|Low|Good|No|Increase|3|Neutral|Weekly|Average|Oceania
+EMP5770|45|M|UI/UX Designer|IT|17|Remote|66|10|3|Medium|Bad|No|No Change|5|Satisfied|Weekly|Avergae|Oceania
+EMP5771|31|F|Data Scientist|IT|2|Remote|26|7|2|High|Good|Yes|Increase|3|Satisfied|Weekly|Good|North America
+EMP5772|33|M|Data Scientist|IT|7|Hybrid|24|13|4|Low|Bad|No|No Change|3|Unsatisfied|None|Good|Oceania
+EMP5773|32|Non-binary|QA Engineer|IT|14|Hybrid|28|4|4|Low|Good|Yes|Decrease|4|Unsatisfied|None|Average|Asia
+EMP5774|25|M|Frontend Developer|IT|5|Hybrid|41|4|3|High|Bad|Yes|No Change|4|Neutral|Weekly|Poor|Oceania
+EMP5775|46|M|Full Stack Developer|IT|14|Hybrid|53|18|3|High|Good|Yes|No Change|4|Satisfied|Weekly|Average|Asia
+EMP5776|49|M|Data Analyst|IT|8|Hybrid|44|10|4|High|Bad|Yes|Increase|3|Neutral|Daily|Poor|South America
+EMP5777|34|Prefer not to say|DevOps Engineer|IT|9|Rmeote|30|7|3|Medium|Good|Yes|Increase|2|Neutral|None|Good|Europe
+EMP5778|41|Prefer not to say|Data Anlyst|IT|8|Hybrid|41|5|4|Low|Good|No|Increase|5|Neutral|Weekly|Average|North America
+EMP5779|43|Non-binary|Cybersecurity Specialist|IT|23|Onsite|42|19|3|Medium|Bad|Yes|Decrease|5|Satisfied|None|Poor|Africa
+EMP5780|33|F|IT Support Specialist|IT|14|Hybrid|18|11|4|Low|Good|No|No Change|4|Unsatisfied|Weekly|Good|North America
+EMP5781|28|Prefer not to say|Data Analyst|IT|8|Remote|26|13|1|Low|Bad|Yes|Decrease|4|Unsatisfied|Daily|Poor|Africa
+EMP5782|53|M|Cybersecurity Specialist|IT|10|Onsite|62|15|1|Medium|Good|No|No Change|3|Satisfied|None|Average|South America
+EMP5783|52|F|Full Stack Developer|IT|4|Onsite|38|2|3|Medium|Good|No|Increase|1|Satisfied|None|Good|Oceania
+EMP5784|53|Prefer not to say|Data Analyst|IT|19|Remote|40|11|5|Low|Good|Yes|No Change|3|Satisfied|Daily|Good|Africa
+EMP5785|26|M|Backend Developer|IT|7|Remote|38|7|3|High|Bad|No|No Change|1|Unsatisfied|Weekly|Average|South America
+EMP5786|30|Prefer not to say|Software Engineer|IT|12|Remote|48|14|3|High|Bad|Yes|Incerase|2|Satisfied|Weekly|Average|Africa
+EMP5787|47|M|DevOps Engineer|IT|14|Hybrid|42|6|3|Low|Good|No|Decrease|4|Neutral|Weekly|Average|Oceania
+EMP5788|54|Prefer not to say|UI/UX Designer|IT|15|Onsite|48|13|5| high |Good|Yes|No Change|5|Satisfied|None|Poor|Europe
+EMP5789|35|F|Backend Developer|IT|11|Onsite|31|7|1|Medium|Bad|Yes|Increase|4|Satisfied|Weekly|Poor|Oceania
+EMP5790|53|M|Cybersecurity Specialist|IT|22|Onsite|44|14|2|Medium|Good|Yes|Increase|3|Neutral|Weekly|Poor|Asia
+EMP5791|25|F|Data Scientist|IT|7|Remote|32|8|2|Medium|Bad|No|Decrease|5|Neutral|Weekly|Average|Oceania
+EMP5792|53|Prefer not to say|Data Analyst|IT|23|Remote|46|0|4|Low|Good|No|No Change|2|Satisfied|Weekly|Good|North America
+EMP5793|33|Non-binary|Data Analyst|IT|13|Hybrid|23|0|3|Medium|Good|No|Increase|3|Satisfied|None|Average|South America
+EMP5794|33|Prefer not to say||IT|4|Remote|45|13|3|High|Bad|No|No Change|3|Neutral|Weekly|Poor|Europe
+EMP5795|58|M|Software Engineer|IT|21|Remote|49|9|4|Low|Good|Yes|No Change|1|Neutral|Daily|Good|Africa
+EMP5796|47|F|Cloud Engineer|IT|4|Remote|49|14|2|High|Bad|Yes|Decrease|3|Satisfied|None|Average|North America
+EMP5797|54|Non-binary|Cybersecurity Specialist|IT|21|Remote|30|4|3|Medium|Bad|Yes|Increase|4|Neutral|None|Average|Europe
+EMP5798|36|M|UI/UX Designer|IT|12|Remote|41|7|4|Medium|Bad|No|No Change|3|Unsatisfied|None|Average|North America
+EMP5799|48|Prefer not to say|Full Stack Developer|IT|9|Remote|41|2|3|Low|Good|Yes|No Change|5|Neutral|Daily|Average|Oceania
+EMP5800|32|F|Frontend Developer|IT|6|Onsite|43|14|5|High|Good|No|No Change|3|Satisfied|Weekly|Good|Asia
+EMP5801|25|M|Cybersecurity Specialist|IT|7|Remote|37|6|5|Medium|Bad|No|No Change|2|Neutral|Daily|Good|Africa
+EMP5802|45|F|Frontend Developer|IT|11|Onsite|39|1|4|Low|Good|Yes|Increase|1|Satisfied|Daily|Godo|North America
+EMP5803|46|Non-binary|QA Engineer|IT|27|Onsite|42|10|4|Medium|Good|Yes|No Change|3|Satisfied|Weekly|Average|South America
+EMP5804|31|Non-binary|Data Scientist|IT|3|Onsite|47|25|3|Medium|Good|No|No Change|4|Satisfied|Weekly|Poor|Oceania
+EMP5805|56|Prefer not to say|Data Analyst|IT|8|Remote|36|3|3|Medium|Bad|No|No Change|3|Neutral|Daily|Average|South America
+EMP5806|31|Prefer not to say|Cloud Engineer|IT|4|Hybrid|47|15|1|Medium|Good|Yes|No Change|2|Satisfied|Weekly|Poor|Africa
+EMP5807|26| f |Data Analyst|IT|4|Onsite|54|3|3|Low|Good|Yes|No Change|5|Satisfied|None|Good|Africa
+EMP5808|44|Prefer not to say|Data Scientist|IT|20|Onsite|47|18|5|Low|Bad|Yes|Decrease|5|Unsatisfied|Daily|Average|Europe
+EMP5809|42|Non-binary|Cloud Engineer|IT|1|Remote|41|10|1| medium |Bad|Yes|No Change|4|Unsatisfied|Daily|Good|Asia
+EMP5810|30|F|DevOps Engineer|IT|8|Hybrid|36|13|3|Medium|Good|No|Increase|4|Unsatisfied|Weekly|Poor|South America
+EMP5811|41|Non-binary|IT Support Specialist|IT|20|Onsite|41|7|3|Medium|Bad|No|No Change|2|Unsatisfied|Weekly|Poor|Oceania
+EMP5812|40|Non-binary|Cybersecurity Specialist|IT|12|Hybrid|24|18|3|High|Good|No|Increase|3|Neutral|None|Poor|Oceania
+EMP5813|29|F|UI/UX Designer|IT|3|Hybrid|33|8|4|Low|Good|Yes|No Change|4|Neutral|Weekly|Average|North America
+EMP5814|27|Prefer not to say|Data Scientist|IT|8|Remote|50|14|5|Medium|Good|No|Increase|3|Satisfied|Weekly|Average|Oceania
+EMP5815|56|Prefer not to say|IT Support Specialist|IT|34|Hybrid|42|2|3|Medium|Bad|No|No Change|3|Neutral|Weekly|Poor|Europe
+EMP5816|34|Non-binary|IT Support Specialist|IT|10|Hybrid|44|15|3|High|Bad|No|No Change|3|Neutral|Weekly|Poor|Asia
+EMP5817|29|Non-binary|QA Engineer|IT|3|Hybrid|27|0|1|High|Bad|Yes|Increase|3|Neutral|Weekly|Poor|Oceania
+EMP5818|53|F|Cloud Engineer|IT|25|Hybrid|33|11|3|High|Good|Yes|Increase|1|Neutral|Weekly|Good|Oceania
+EMP5819|42|F|Frontend Developer|IT|12|Onsite|42|14|2|Low|Good|Yes|No Change|4|Unsatisfied|Weekly|Average|Asia
+EMP5820|34|M|Full Stack Developer|IT|4|Remote|31|1|3|Medium|Good|No|No Change|5|Unsatisfied|Weekly|Average|Europe
+EMP5821|29|M|Full Stack Developer|IT|3|Hybrid|53|10|3|Low|Good|Yes|Increase|2|Unsatisfied|None|Average|Asia
+EMP5822|32|Non-binary|UI/UX Designer|IT|14|Remote|31|3||Medium|Good|No|Decrease|2|Unsatisfied|Weekly|Average|Europe
+EMP5823|56|Non-binary|Full Stack Developer|IT|29|Hybrid|29|18|3|High|Good|No|No Change|5|Unsatisfied|Weekly|Poor|North America
+EMP5824|28|F|Full Stack Developer|IT|5|Hybrid|45|5|4|Low|Good|No|No Change|3|Neutral|Weekly|Average|South America
+EMP5825|45|M|Data Analyst|IT|26|Hybrid|36|13|4|Low|Good|No|No Change|4|Unsatisfied|Weekly|Average|Asia
+EMP5826|51|F|QA Engineer|IT|9|Onsite|44|12|2|Low|Good|No|No Change|3|Neutral|Weekly|Good|Europe
+EMP5827|27|F|QA Engineer|IT|8|Hybrid|44|7|5|Medium|Good|Yes|Increase|3|Satisfied|Weekly|Average|South America
+EMP5828|30|Prefer not to say|Full Stack Developer|IT|5|Remote|57|8|2|High|Good|Yes|No Change|2|Satisfied|None|Poor|Oceania
+EMP5829|33|Non-binary|Full Stack Developer|IT|10|Onsite|49|11|1|High|Bad|No|Decrease|4|Unsatisfied|Daily|Average|North America
+EMP5830|53|Prefer not to say|Cybersecurity Specialist|IT|26|Onsite|35|13|4|Medium|Good|No|No Change|3|Unsatifisied|Daily|Good|South America
+EMP5831|39|Prefer not to say|Software Engineer|IT|5|Onsite|40|11|4|Medium|Bad|No|Decrease|4|Satisfied|Daily|Average|North America
+EMP5832|50|Prefer not to say|Frontend Developer|IT|13|Remote|30|12|3|Medium|Bad|Yes|Increase|5|Neutral|None|Poor|Europe
+EMP5833|29|Non-binary|Cloud Engineer|IT|8|Remote|28|13|4|Low|Good|Yes|No Change|4|Neutral|Daily|Average|South America
+EMP5834|28|Non-binary|QA Engineer|IT|4|Remote|51|9|5|Medium|Bad|Yes|No Change|4|Neutral|None|Poor|South America
+EMP5835|53|M|Software Engineer|IT|19|Hybrid|31|6|4|High|Good|No|Decrease|5|Unsatisfied|Weekly|Poor|Africa
+EMP5836|32|Non-binary|DevOps Engineer|IT|3|Hybrid|30|13|3|High|Bad|No|Decrease|3|Unsatisfied|None|Average|Oceania
+EMP5837|23|M|UI/UX Designer|IT|1|Onsite|51|16|3|High|Bad|Yes|Decrease|3|Satisfied|Weekly|Good|Oceania
+EMP5838|31|M|DevOps Engineer|IT|11|Hyrbid|37|11|4|Low|Good|No|Decrease|4|Neutral|None|Average|North America
+EMP5839|46|Non-binary|Data Anlyst|IT|26|Onsite|43|9|4|High|Bad|Yes|Increase|3|Satisfied|None|Average|Asia
+EMP5840|41|Prefer not to say|QA Engineer|IT|4|Remote|52|15|3|High|Good|Yes|No Change|3|Neutral|Weekly|Good|South America
+EMP5841|60|Non-binary|UI/UX Designer|IT|13|Hybrid|34|10|2|High|Bad|Yes|Decrease|5|Neutral|Weekly|Average|South America
+EMP5842|33|Non-binary|DevOps Engineer|IT|10|Onsite|31|9|3|Medium|Good|No|No Change|3|Neutral|Daily|Good|Asia
+EMP5843|48|Non-binary|IT Support Specialist|IT|16|Remote|54|11|4|High|Good|No|No Change|5|Satisfied|Weekly|Poor|South America
+EMP5844|27|Non-binary|IT Support Specialist|IT|2|Hybrid|32|11|3|Low|Good|No|No Change|1|Unsatisfied|Weekly|Average|Europe
+EMP5845|35|Prefer not to say|Software Engineer|IT|50|Remote|45|3|2|Low|Bad|No|No Change|3|Neutral|Daily|Poor|South America
+EMP5846|55|M|Full Stack Developer|IT|27|Hybrid|58|21|2|High|Good|No|Decrease|5|Unsatisfied|Weekly|Average|North America
+EMP5847|22|M|UI/UX Designer|IT|4|Remote|35|10|3|Medium|Good|Yes|Increase|2|Unsatisfied|Weekly|Good|Africa
+EMP5848|37|F|IT Support Specialist|IT|15|Onsite|46|12|4|Low|Good|No|Decrease|5|Satisfied|Weekly|Good|Oceania
+EMP5849|29|F|DevOps Engineer|IT|4|Onsite|42|6|2|Medium|Good|No|Decrease|4|Neutral|Weekly|Poor|South America
+EMP5850|59|M|UI/UX Designer|IT|26|Hybrid|33|14|4|Low|Good|No|Decrease|3|Satisfied|None|Average|Europe
+EMP5851|53|M|Cloud Engineer|IT|22|Hybrid|42|16|3|High|Bad|Yes|No Change|4|Unsatisfied|Weekly|Average|Europe
+EMP5852|22|F|DevOps Engineer|IT|2|Hybrid|38|14|5|Low|Good|Yes|No Change|2|Neutral|Daily|Poor|Asia
+EMP5853|35|F|DevOps Engineer|IT|7|Remote|40|9|3|High|Bad|No|No Change|2|Satisfied|None|Poor|Europe
+EMP5854|48|M|Backend Developer|IT|12|Onsite|53|8|3|Low|Good|Yes|Decrease|4|Satisfied|Weekly|Average|South America
+EMP5855|39|Prefer not to say|IT Support Specialist|IT|15|Hybrid|40|3|3|Low|Good|Yes|Decrease|2|Unsatisfied|None|Good|South America
+EMP5856|46|Non-binary|Data Analyst|IT|24|Onsite|43|7|4|Medium|Bad|No|Decrease|3|Neutral|None|Poor|South America
+EMP5857|22|M|Full Stack Developer|IT|2|Hybrid|26|5|3|High|Bad|No|Decrease|2|Neutral|Weekly|Average|Europe
+EMP5858|59|Non-binary|IT Support Specialist|IT|23|Onsite|32|15|2|Medium|Good|No|Increase|1|Unsatisfied|Weekly|Good|South America
+EMP5859|59|Prefer not to say|Cybersecurity Specialist|IT|15|Hybrid|31|5|3|Medium|Bad|Yes|No Change|4|Neutral|Weekly|Poor|Africa
+EMP5860|27|F|DevOps Engineer|IT|1|Remote|50|10|4|Low|Good|No|No Change|3|Neutral|None|Poor|Asia
+EMP5861|30|Non-binary|Full Stack Developer|IT|12|Hybrid|39|3|2|Medium|Good|No|Increase|1|Satisfied|Weekly|Poor|North America
+EMP5862|38|Non-binary|Cloud Engineer|IT|2|Hybrid|25|12|4|Low|Good|Yes|Increase|4|Satisfied|Weekly|Good|Europe
+EMP5863|46|Non-binary|Cybersecurity Specialist|IT|18|Remote|45|20|2|High|Bad|Yes|Increase|5|Neutral|None|Average|Africa
+EMP5864|23|M|Backend Developer|IT|5|Remote|56|18|3|Medium|Good|No|Increase|3|Neutral|Weekly|Average|Asia
+EMP5865|30|F|DevOps Engineer|IT|12|Remote|35|12|3|Medium|Good|Yes|Decrease|1|Neutral|Weekly|Average|Europe
+EMP5866|54|Prefer not to say|Cybersecurity Specialist|IT|36|Hybrid|46|11|4|High|Bad|No|No Change|4|Satisfied|Weekly|Poor|Africa
+EMP5867|54|F|Frontend Developer|IT|25| remote |50|15|1|Low|Good|Yes|Decrease|5|Neutral|Weekly|Average|Asia
+EMP5868|45|Non-binary|UI/UX Designer|IT|22|Hybrid|43|4|3|Medium|Good|Yes|Decrease|2|Satisfied|None|Average|Oceania
+EMP5869|49|F|Data Analyst|IT|1|Onsite|38|8|4|High|Good|Yes|Decrease|1|Satisfied|Weekly|Average|Europe
+EMP5870|23|Prefer not to say|Software Engineer|IT|3|Onsite|33|3|4|Low|Good|No|No Change|2|Unsatisfied|Weekly|Poor|Europe
+EMP5871|41|Prefer not to say|UI/UX Designer|IT|5|Hybrid|40|1|2|Medium|Good|Yes|No Change|3|Satisfied|Daily|Average|South America
+EMP5872|52|Non-binary|Software Engineer|IT|15|Onsite|57|16|2|High|Bad|No|Decrease|1|Unsatisfied|None|Average|North America
+EMP5873|45|Non-binary|QA Engineer|IT|6|Hybrid|38|0|5|Medium|Good|No|No Change|4|Neutral|Weekly|Good|South America
+EMP5874|44|Prefer not to say|Data Scientist|IT|6|Hybrid|47|6|5|Medium|Good|Yes|Increase|4|Satisfied|None|Godo|Europe
+EMP5875|40|M|Cybersecurity Specialist|IT|1|Remote|27|7|2|High|Bad|No|Increase|2|Unsatisfied|None|Average|Oceania
+EMP5876|60|M|Data Scientist|IT|16|Onsite|34|6|5|Low|Good|No|No Change|3|Unsatifisied|Weekly|Average|North America
+EMP5877|33|M|Software Engineer|IT|2|Hybrid|45|18|4|High|Good|No|Decrease|5|Unsatisfied|Daily| poor |Asia
+EMP5878|40|Prefer not to say|UI/UX Designer|IT|1|Hybrid|44|14|5|Medium|Bad|No|No Change|3|Satisfied|Weekly|Average|North America
+EMP5879|38|F|Frontend Developer|IT|8|Hybrid|36|7|2|Low|Good|Yes|Decrease|2|Neutral|None|Average|Asia
+EMP5880|41|M|UI/UX Designer|IT|11|Remote|35|0|3|Medium|Good|Yes|No Change|4|Neutral|None|Average|Asia
+EMP5881|45|F|QA Engineer|IT|25|Onsite|42|8|5|Low|Good|Yes|No Change|4|Neutral|Weekly|Good|Asia
+EMP5882|27|M|Cloud Engineer|IT|5|Remote|41|12|3|Medium|Bad|No|Decrease|5|Unsatisfied|None|Poor|Europe
+EMP5883|37|F|DevOps Engineer|IT|17|Onsite|43|5|3|Low|Good|No|Increase|1|Unsatisfied|Weekly|Poor|Europe
+EMP5884|38|M|Backend Developer|IT|8|Onsite|44|1|3|Meduim|Good|Yes|No Change|4|Neutral|Daily|Poor|Afrcia
+EMP5885|57|Prefer not to say|Cloud Engineer|IT|6|Remote|31|13|5|Low|Good|Yes|Increase|4|Satisfied|Weekly|Good|North America
+EMP5886|23|M|Cloud Engineer|IT|2|onsite|57|10|2|High|Bad|Yes|No Change|4|Neutral|Weekly|Poor|Africa
+EMP5887|48|Prefer not to say|Frontend Developer|IT|11|Remote|40|8|3|Low|Bad|Yes|No Change|2|Unsatisfied|Weekly|Poor|North America
+EMP5888|26|M|Cybersecurity Specialist|IT|2|Onsite|41|9|3|Low|Good|Yes|Increase|2|Satisfied|Daily|Good|Asia
+EMP5889|23|Non-binary|Cybersecurity Specialist|IT|5|Remote|35|14|8|Medium|Bad|Yes|Decrease|3|Unsatisfied|Weekly|Average|North America
+EMP5890|34|M|Data Analyst|IT|11|Remote|34|8|3|Medium|Good|No|Increase|3|Satisfied|None|Average|Europe
+EMP5891|42|Non-binary|Full Stack Developer|IT|24|Hybrid|40|12|2|Medium|Good|No|Increase|3|Neutral|Weekly|Average|Europe
+EMP5892|32|M|Full Stack Developer|it|10|Onsite|53|16|1|Medium|Good|No|No Change|4|Satisfied|None|Average|North America
+EMP5893|27|F|Cloud Engineer|IT|8|Onsite|39|4|2|High|Bad|No|Decrease|4|Unsatisfied|None|Average|Oceania
+EMP5894|24|F|Frontend Developer|IT|2|Hybrid|28|16|3|Medium|Good|No|Increase|3|Neutral|Weekly|Average|Europe
+EMP5895|36|M|Data Anlyst|IT|1|Remote|35|0|4|Low|Good|Yes|Increase|2|Satisfied|None|Good|Asia
+EMP5896|56|Non-binary|QA Engineer|IT|23|Remote|43|17|1|High|Good|No|Decrease|4|Unsatisfied|Weekly|Poor|South America
+EMP5897|49|Prefer not to say|Cloud Engineer|IT|29|Hybrid|42|9|2|High|Good|Yes|Decrease|2|Satisfied|Weekly|Good|Africa
+EMP5898|59|Non-binary|Cloud Engineer|IT|4|Hybrid|56|4|2|High|Bad|No|Decrease|2|Neutral|Daily|Poor|Europe
+EMP5899|25|F|Cybersecurity Specialist|IT|6|Remote|25|9|4|Medium|Good|Yes|Increase|1|Neutral|Daily|Average|Asia
+EMP5900|53|Prefer not to say|Data Analyst|IT|10|Onsite|43|19|4|Medium|Good|No|Increase|4|Satisfied|Daily|Average|Europe
+EMP5901|27|Non-binary|IT Support Specialist|IT|2|Onsite|30|17|3|High|Bad|No|Increase|4|Unsatisfied|None|Good|Africa
+EMP5902|53|Prefer not to say|Software Engineer|IT|30|Hybrid|47|11|1|Medium|Bad|Yes|Incerase|1|Satisfied|Daily|Average|North America
+EMP5903|46|M|Data Scientist|IT|3|Remote|115|0|3|High|Bad|Yes|No Change|3|Unsatisfied|None|Poor|Africa
+EMP5904|55|M|DevOps Engineer|IT|21|Onsite|48|11|2|High|Good|Yes|No Change|2|Satisfied|None|Poor|Africa
+EMP5905|39|M|Software Engineer|IT|16|Remote|38|6|4|Low|Good|No|Increase|4|Neutral|Weekly|Good|North America
+EMP5906|22|F|Full Stack Developer|IT|3|Onsite|58|8|4|High|Bad|Yes|Decrease|3|Neutral|Daily|Poor|Asia
+EMP5907|59|M|Full Stack Developer|IT|3|Remote|42|0|2|High|Good|No|No Change|4|Satisfied|Daily|Good|Asia
+EMP5908|36|M|QA Engineer|IT|14|Onsite|57|16|5|Medium|Good|No|No Change|3|Satisfied|Daily|Average|Africa
+EMP5909|36|F|Frontend Developer|IT|13|Onsite|32|3|1|High|Bad|Yes|Decrease|3|Neutral|Daily|Poor|Asia
+EMP5910|57|F|DevOps Engineer|IT|26|Remote|47|10|1|Medium|Good|No|Increase|2|Unsatisfied|Weekly|Average|Asia
+EMP5911|23|Non-binary|Data Scientist|IT|3|Onsite|48|6|4|High|Good|No|Increase|5|Satisfied|Weekly|Average|Oceania
+EMP5912|56|Prefer not to say|Cybersecurity Specialist|IT|3|Remote|34|7|4|Medium|Good|No|Increase|2|Satisfied|Weekly|Average|Europe
+EMP5913|56|M|Software Engineer|IT|9|Hybrid|54|7|3|Low|Good|Yes|Decrease|3|Neutral|Daily|Poor|North America
+EMP5914|51|F|DevOps Engineer|IT|4|Hybrid|28|8|3|Low|Good|No|No Change|5|Unsatisfied|None|Average|Europe
+EMP5915|52|Non-binary|Data Analyst|IT|10|Remote|60|13|4|Medium|Good|Yes|Decrease|2|Neutral|None|Good|Oceania
+EMP5916|56|Non-binary|QA Engineer|IT|37|Onsite|24|7|2|Medium|Good|No|No Change|2|Neutral|Weekly|Good|Africa
+EMP5917|39|Prefer not to say|QA Engineer|IT|1|Onsite|38|5|4|Low|Good|No|No Change|3|Neutral|Weekly|Average|Oceania
+EMP5918|24|Non-binary|IT Support Specialist|IT|6|Remote|40|13|5|Low|Good|Yes|No Change|4|Satisfied|Daily|Good|Asia
+EMP5919|58|Non-binary|Cybersecurity Specialist|IT|19|Remote|36|7|4|Low|Good|No|No Change|2|Neutral|Weekly|Average|Europe
+EMP5920|34|F|Cloud Engineer|IT|4|Onsite|47|6|3|High|Bad|No|Decrease|4|Satisfied|None|Average|North America
+EMP5921|34|Non-binary|IT Support Specialist|IT|4|Onsite|50|9|5|Medium|Bad|No|Increase|3|Unsatisfied|Daily|Poor|Europe
+EMP5922|28|Prefer not to say|UI/UX Designer|IT|2|Hybrid|57|10|1|Medium|Bad|Yes|Increase|3|Satisfied|None|Poor|Oceania
+EMP5923|55|M|DevOps Engineer|IT|5|Hybrid|56|20|3|High|Good|No|No Change|5|Neutral|None|Good|Oceania
+EMP5924|55|M|Backend Developer|IT|36|Remote|32|15|1|High|Bad|Yes|No Change|2|Unsatisfied|None|Average|Oceania
+EMP5925|48|Prefer not to say|UI/UX Designer|IT|29|Hybrid|35|8|2|Medium|Good|No|Decrease|5|Neutral|Weekly|Poor|Africa
+EMP5926|50|F|IT Support Specialist|IT|26|Hybrid|40|12|3|Hihg|Bad|No|Increase|4|Unsatisfied|Weekly|Good|North America
+EMP5927|50|Prefer not to say|Full Stack Developer|IT|13|Remote|26|2|3|High|Bad|Yes|Decrease|1|Neutral|Weekly|Poor|South America
+EMP5928|38|Prefer not to say|QA Engineer|IT|14|Hybrid|34|3|4|Medium|Good|Yes|No Change|5|Unsatisfied|Daily|Average|Oceania
+EMP5929|43|F|Data Scientist|IT|23|Hybrid|58|13|1|Medium|Good|No|No Change|4|Satisfied|Daily|Average|Europe
+EMP5930|60|M|QA Engineer|IT|16|Onsite|46|3|3|Medium|Bad|Yes|Decrease|4|Unsatisfied|None|Average|South America
+EMP5931|40|F|Data Analyst|IT|14|Remote|46|14|5|Medium|Good|Yes|Increase|4|Unsatisfied|Daily|Average|North America
+EMP5932|55|M|Data Scientist|IT|3|Onsite|38|9|4|Medium|Good|Yes|Decrease|5|Neutral|Weekly|Average|Africa
+EMP5933|47|Prefer not to say|Full Stack Developer|IT|8|Onsite|22|0|1|High|Bad|Yes|Decrease|3|Unsatisfied|Weekly|Poor|Asia
+EMP5934|37|Prefer not to say|DevOps Engineer|IT|2|Onsite|32|11|4|Medium|Good|No|Decrease|3|Satisfied|None|Poor|Europe
+EMP5935|46|F|Cybersecurity Specialist|IT|13|Remote|19|9|5|Medium|Good|Yes|Decrease|4|Satisfied|None|Good|South America
+EMP5936|57|Non-binary|Data Analyst|IT|27|Remote|53|10|2|Low|Good|Yes|No Change|3|Satisfied|Weekly|Average|North America
+EMP5937||M|Full Stack Developer|IT|16|Remote|40|10|4|Low|Good|No|Decrease|1|Saitsfied|None|Good|North America
+EMP5938|50|Prefer not to say|Data Analyst|IT|26|Onsite|53|9|3|Medium|Good|No|Decrease|3|Satisfied|Weekly|Average|Asia
+EMP5939|37|F|QA Engineer|IT|14|Remote|47|6|4|Meduim|Good|Yes|Decrease|3|Unsatisfied|Weekly|Good|South America
+EMP5940|56|F|Data Scientist|IT|23|Remote|31|11|5|Low|Good|No|No Change|2|Neutral|Weekly|Good|South America
+EMP5941|44|Prefer not to say|UI/UX Designer|IT|3|Remote|25|6|5|High|Good|Yes|Increase|3|Neutral|Weekly|Godo|Africa
+EMP5942|40|M|IT Support Specialist|IT|3|Onsite|52|14|5|High|Good|No|Increase|2|Satisfied|Weekly|Poor|Oceania
+EMP5943|28|Prefer not to say|Backend Developer|IT|6|Hybrid|39|11|4|Low|Bad|Yes|No Change|2|Neutral|Weekly|Poor|Africa
+EMP5944|23|Non-binary|Backend Developer|IT|2|Hybrid|41|6|3|Low|Bad|No|No Change|2|Unsatisfied|Weekly|Poor|South America
+EMP5945|49|M|Cybersecurity Specialist|IT|24|Hybrid|48|5|2|High|Good|No|No Change|3|Neutral|Daily|Average|North America
+EMP5946|34|F|Backend Developer|IT|4|Remote|47|6|4|Medium|Good|Yes|Decrease|3|Unsatisfied|Daily|Good|North America
+EMP5947|31|F|Cybersecurity Specialist|IT|1|Hybrid|39|9|2|Medium|Good|No|No Change|2|Neutral|Weekly|Average|North America
+EMP5948|51|F|Frontend Developer|IT|22|Remote|47|13|4|Low|Good|No|Increase|3|Satisfied|None|Good|North America
+EMP5949|50|Non-binary|Full Stack Developer|IT|23|Hybrid|30|12|3|Medium|Bad|No|Increase|2|Unsatisfied|None|Poor|North America
+EMP5950|60|Prefer not to say|UI/UX Designer|IT|13|Remote|37|8|2|High|Bad|Yes|Decrease|5|Neutral|None|Poor|Asia
+EMP5951|59|M|Software Engineer|IT|36|Remote|37|5|2|Medium|Bad|No|Increase|4|Neutral|Weekly|Average|North America
+EMP5952|40|F|Data Analyst|IT|8| remote |36|14|4|Low|Good|Yes|Decrease|2|Neutral|None|Good|Oceania
+EMP5953|23|F|QA Engineer|IT|2|Remote|39|6|4|Low|Good|No|Decrease|2|Satisfied|None|Average|North America
+EMP5954|27|M|QA Engineer|IT|6|Onsite|44|11|3|Medium|Good|No|Increase|5|Satisfied|None|Average|Asia
+EMP5955|36|F|QA Engineer|IT|12|Hybrid|33|16|2|Medium|Good|No|No Change|3|Satisfied|Daily|Average|Africa
+EMP5956|50|Non-binary|Software Engineer|IT|32|Onsite|38|7|5|Medium|Good|Yes|Decrease|7|Satisfied|Weekly|Good|North America
+EMP5957|27|M|Backend Developer|IT|1|Hybrid|25|13|3|High|Bad|No|Decrease|4|Neutral|Daily|Poor|South America
+EMP5958|51|Non-binary|Data Analyst|IT|1|Onsite|30|2|5|Low|Good|No|Increase|4|Satisfied|Daily|Good|Asia
+EMP5959|59|Non-binary|DevOps Engineer|IT|29|Hybrid|64|13|4|High|Good|Yes|Increase|3|Satisfied|Daily|Poor|North America
+EMP5960|23| prefer not to say |IT Support Specialist|IT|2|Hybrid|37|11|1|High|Bad|Yes|Increase|4|Unsatisfied|Weekly|Poor|Africa
+EMP5961|39|F|IT Support Specialist|IT|2|Onsite|38|2|3|Medium|Good|No|Decrease|3|Neutral|Daily|Average|South America
+EMP5962|57|F|Software Engineer|IT|19|Remote|25|10|3|Medium|Good|No|Decrease|3|Neutral|None|Average|Asia
+EMP5963|56|Non-binary|UI/UX Designer|IT|25|Hybrid|50|10|3|Medium|Good|Yes|Increase|4|Neutral|Weekly|Good|Europe
+EMP5964|31|F|Full Stack Developer|IT|12|Hybrid|44|10|4|Medium|Bad|Yes|Decrease|3|Neutral|Daily|Average|Asia
+EMP5965|58|Prefer not to say|Data Scientist|IT|36|Remote|37|10|3|Medium|Good|No|No Change|5|Satisfied|Daily|Good|Oceania
+EMP5966|57|M|Backend Developer|IT|30|Hybrid|30|4|4|Medium|Bad|No|Decrease|3|Neutral|Daily|Average|South America
+EMP5967|31|Non-binary|Data Scientist|IT|10|Remote|49|11|4|Medium|Bad|Yes|Decrease|4|Unsatisfied|Weekly|Poor|North America
+EMP5968|24|Non-binary|QA Engineer|IT|3|Remote|41|31|2|Hihg|Good|Yes|Increase|2|Neutral|Weekly|Poor|Oceania
+EMP5969|43|M|Frontend Developer|IT|10|Onsite|20|13|3|High|Bad|Yes| no change |4|Neutral|None|Good|North America
+EMP5970|59|Prefer not to say|QA Engineer|IT|32|Remote|39|12|4|Low|Good|No|Decrease|2|Satisfied|Weekly|Average|Europe
+EMP5971|25|M|Full Stack Developer|IT|1|Onsite|37|9|3|High|Bad|Yes|Decrease|3|Unsatisfied|Daily|Average|Africa
+EMP5972|32|F|Data Scientist|IT|8|Onsite|31|15|5|Medium|Good|Yes|Increase|5|Satisfied|Daily|Poor|Asia
+EMP5973|53|F|Software Engineer|IT|28|Remote|39|8|3|Medium|Good|No|Decrease|1|Neutral|None|Average|North America
+EMP5974|34|Non-binary|Full Stack Developer|IT|9|Onsite|58|8|3|Low|Good|No|Increase|3|Satisfied|Weekly|Average|South America
+EMP5975|60|F|Frontend Developer|IT|14|Hybrid|53|7|2|High|Good|Yes|Decrease|3|Neutral|Weekly|Average|Oceanai
+EMP5976|27|Prefer not to say|Full Stack Developer|IT|8|Onsite|48|7|2|Medium|Good|No|Increase|3|Satisfied|Weekly|Good|Oceania
+EMP5977|45|F|Data Analyst|IT|10|Onsite|40|12|3|Low|Good|No|Increase|2|Satisfied|None|Average|South America
+EMP5978|37|Non-binary|QA Engineer|IT|8|Remote|37|8|4|Medium|Good|No|No Change|5|Satisfied|Weekly|Poor| europe 
+EMP5979|38|F|Data Analyst|IT|7|Remote|37|12|2|Medium|Bad|Yes|Decrease|4|Neutral|None|Average|Oceania
+EMP5980|58|Non-binary|Software Engineer|IT|29|Onsite|40|16|4|Medium|Good|Yes|No Change|2|Neutral|None|Good|Africa
+EMP5981|28|Non-binary|Data Scientist|IT|7|Hybrid|59|4|4|Medium|Good|No|Increase|3|Unsatisfied|Weekly|Poor|Oceania
+EMP5982|30|Prefer not to say|Cybersecurity Specialist|IT|12|Onsite|41|6|2|High|Bad|Yes|Decerase|3|Unsatisfied|Weekly|Average|South America
+EMP5983|44|Prefer not to say|Frontend Developer|IT|13|Remote|41|3|4|High|Good|No|Decrease|2|Satisfied|None|Average|Asia
+EMP5984|26|Non-binary|IT Support Specialist|IT|4|Remote|45|12|5|Medium|Good|Yes|Increase|3|Unsatisfied|Weekly|Good|Asia
+EMP5985|47|F|Data Analyst|IT|6|Hybrid|36|6|4|Low|Good|No|Increase|2|Satisfied|Weekly|Good|Europe
+EMP5986|43|M|Frontend Developer|IT|18|Onsite|29|22|3|High|Bad|Yes|No Change|3|Neutral|Weekly|Poor|Africa
+EMP5987|46|Non-binary| full stack developer |IT|2|Remote|34|15|2|High|Bad|Yes|Decrease|2|Unsatisfied|Weekly|Average|Oceania
+EMP5988|56|Non-binary|UI/UX Designer|IT|11|Onsite|28|8|4|Medium|Good|No|Increase|5|Satisfied|Weekly|Good|South America
+EMP5989|47|M|DevOps Engineer|IT|25|Onsite|48|12|4|Low|Good|No|Decrease|4|Satisfied|Weekly|Good|Oceania
+EMP5990|49|M|Frontend Developer|IT|7|Hybrid|30|15|5|Low|Good|Yes|No Change|2|Satisfied|Daily|Poor|Asia
+EMP5991|26|F|Full Stack Developer|IT|8|Remote|47|8|3|Medium|Bad|No|Decrease|3|Unsatisfied|Daily|Average|South America
+EMP5992|49|Non-binary|DevOps Engineer|IT|14|Onsite|38|8|3|Low|Good|Yes|Increase|4|Satisfied|Weekly|Good|North America
+EMP5993|57|Prefer not to say|IT Support Specialist|IT|29|Onsite|49|15|3|High|Good|No|No Change|4|Neutral|Daily|Poor|Afrcia
+EMP5994|42|F|UI/UX Designer|IT|6|Onsite|47|8|2|High|Bad|No|No Change|1|Satisfied|Weekly|Average|Africa
+EMP5995|33|F|Frontend Developer|IT|8|Hybrid|49|16|2|High|Good|Yes|No Change|3|Satisfied|Weekly|Average|Europe
+EMP5996|53|Prefer not to say|Frontend Developer|IT|11|Onsite||8|4|Medium|Good|No|Decrease|3|Unsatisfied|Weekly|Poor|Oceania
+EMP5997|22|M|IT Support Specialist|IT|1|Remote|50|1|2|Medium|Bad|No|No Change|1|Unsatisfied|None|Average|Europe
+EMP5998|26|Prefer not to say|IT Support Specialist|IT|5|Remote|42|15|4|Low|Good|No|Increase|3|Unsatisfied|Weekly|Good|North America
+EMP5999|59|F|Full Stack Developer|IT|27|onsite|39|0|4|Medium|Good|No|No Change|1|Satisfied|Daily|Average|Asia
+EMP6000|53|F|Software Engineer|IT|21|Remote|49|12|1|Medium|Bad|Yes|Increase|4|Unsatisfied|None|Average|Oceania

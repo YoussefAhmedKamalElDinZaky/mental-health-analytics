@@ -1,4 +1,4 @@
-﻿<?xml version="1.0"?>
+<?xml version="1.0"?>
 <SSIS:Parameters xmlns:SSIS="www.microsoft.com/SqlServer/SSIS">
   <SSIS:Parameter
     SSIS:Name="SourceFilePath">
@@ -16,7 +16,7 @@
       <SSIS:Property
         SSIS:Name="Sensitive">0</SSIS:Property>
       <SSIS:Property
-        SSIS:Name="Value">C:\Users\ranar\OneDrive\Desktop\MentalHealth_BI\Mental_Health_Final_.csv</SSIS:Property>
+        SSIS:Name="Value">D:\GitHub\Business Intelligence\workplace-mental-health-analytics\MentalHealth_ETL\Mental_Health_Final_.csv</SSIS:Property>
       <SSIS:Property
         SSIS:Name="DataType">18</SSIS:Property>
     </SSIS:Properties>
@@ -37,7 +37,7 @@
       <SSIS:Property
         SSIS:Name="Sensitive">0</SSIS:Property>
       <SSIS:Property
-        SSIS:Name="Value">C:\Users\ranar\OneDrive\Desktop\MentalHealth_BI</SSIS:Property>
+        SSIS:Name="Value">D:\GitHub\Business Intelligence\workplace-mental-health-analytics\MentalHealth_ETL\Output</SSIS:Property>
       <SSIS:Property
         SSIS:Name="DataType">18</SSIS:Property>
     </SSIS:Properties>

@@ -26,7 +26,7 @@
           <SSIS:Property SSIS:Name="CreatorComputerName">ASUS-RANA</SSIS:Property>
           <SSIS:Property SSIS:Name="Description">
           </SSIS:Property>
-          <SSIS:Property SSIS:Name="PasswordVerifier" SSIS:Sensitive="1">AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAAlHpgw0xB00iz+GpgdUhoMwAAAAACAAAAAAAQZgAAAAEAACAAAACiqzNVV7G7J5LZrRQwlCJJNu3pf0b40ESRvDY5JeN0cgAAAAAOgAAAAAIAACAAAAAme/wK+OgiWbVdPwvTVHOCbU6/HT5HGwbwF6+oQP9MYZAAAAD31IWW4UWL02VCq9tpbEkN8j/D93WHFnr7QVvhHcC2B+wnMXaRNieVCG5Wh1I0BMFtzco0kTjnYm+K3L0QBehbZ6xCf3qNaZMdF4l9+OYhgu0oCAmgKGuCp2zWGnONqTz97ZbqdwUjVUW6oIjpEvv/shom75895q/IdwnUVRcMSlu8uXDTM7eJpsFmDCKXC6VAAAAAL5qpZzMDbW2dPLYaIbHV/xJdmKlzukVWHDu3/eeq3kLGOkSkXVtiK6khBr7256j2e/XpE+EamV8RKfAiKpYHTQ==</SSIS:Property>
+          <SSIS:Property SSIS:Name="PasswordVerifier" SSIS:Sensitive="1">AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAAtLnENIjgjECBRM8a6mm5sAAAAAACAAAAAAAQZgAAAAEAACAAAAA0oasHatSiG4W1VRhcfU3VI8CaZanbpXQRX01AjhzIsAAAAAAOgAAAAAIAACAAAADWXysVdM4knGe3arctBjmIh02Fbs03NjYN7RroZguz1JAAAADDbCT+GjZGN/I0B5m/mA3xkX28lDeDBImIF90Dg7hDK4SXAP8kyCFZFtKQf8n5iz2vzRogtxaZ0FdPbyfSQsfHJuEYLXFePSo3K+qZItL2wMmbwt86HrRBsoRqsRK2KIBVYZ3smtRthbbI4O9ByESRH2OpnWe/0Jte7F+0Hyu/BpRA4xmO8Uez+KH8cCm/MQhAAAAANTZncLr2feswmP1PAcfe3cM0f/LKn2XMjCyt5cgy4fs0OtGfdRG6kd6LzfxQGfjJFcHtf2eIIvUR2juvqhkKeA==</SSIS:Property>
           <SSIS:Property SSIS:Name="FormatVersion">1</SSIS:Property>
         </SSIS:Properties>
         <SSIS:Packages>
@@ -42,10 +42,10 @@
                 <SSIS:Property SSIS:Name="Name">Package</SSIS:Property>
                 <SSIS:Property SSIS:Name="VersionMajor">1</SSIS:Property>
                 <SSIS:Property SSIS:Name="VersionMinor">0</SSIS:Property>
-                <SSIS:Property SSIS:Name="VersionBuild">67</SSIS:Property>
+                <SSIS:Property SSIS:Name="VersionBuild">70</SSIS:Property>
                 <SSIS:Property SSIS:Name="VersionComments">
                 </SSIS:Property>
-                <SSIS:Property SSIS:Name="VersionGUID">{42521573-6933-480E-9314-942F0882A0B7}</SSIS:Property>
+                <SSIS:Property SSIS:Name="VersionGUID">{6D9746FC-FC73-41C0-8206-DBE643141229}</SSIS:Property>
                 <SSIS:Property SSIS:Name="PackageFormatVersion">8</SSIS:Property>
                 <SSIS:Property SSIS:Name="Description">
                 </SSIS:Property>
@@ -611,6 +611,8 @@
                     <SSIS:Property SSIS:Name="IncludeInDebugDump">0</SSIS:Property>
                     <SSIS:Property SSIS:Name="Required">0</SSIS:Property>
                     <SSIS:Property SSIS:Name="Sensitive">0</SSIS:Property>
+                    <SSIS:Property SSIS:Name="Value">
+                    </SSIS:Property>
                     <SSIS:Property SSIS:Name="DataType">18</SSIS:Property>
                   </SSIS:Properties>
                 </SSIS:Parameter>
@@ -806,6 +808,8 @@
                     <SSIS:Property SSIS:Name="IncludeInDebugDump">0</SSIS:Property>
                     <SSIS:Property SSIS:Name="Required">0</SSIS:Property>
                     <SSIS:Property SSIS:Name="Sensitive">0</SSIS:Property>
+                    <SSIS:Property SSIS:Name="Value">
+                    </SSIS:Property>
                     <SSIS:Property SSIS:Name="DataType">18</SSIS:Property>
                   </SSIS:Properties>
                 </SSIS:Parameter>
@@ -857,7 +861,7 @@
         <ConnectionProviderMappings />
         <ConnectionSecurityMappings />
         <DatabaseStorageLocations />
-        <TargetServerVersion>SQLServer2025</TargetServerVersion>
+        <TargetServerVersion>SQLServer2022</TargetServerVersion>
         <AzureMode>false</AzureMode>
         <LinkedAzureTenantId />
         <LinkedAzureAccountId />

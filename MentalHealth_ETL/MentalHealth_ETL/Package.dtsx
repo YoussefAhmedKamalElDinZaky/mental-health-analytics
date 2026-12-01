@@ -1,4 +1,4 @@
-﻿<?xml version="1.0"?>
+<?xml version="1.0"?>
 <DTS:Executable xmlns:DTS="www.microsoft.com/SqlServer/Dts"
   DTS:refId="Package"
   DTS:CreationDate="11/26/2026 1:39:47 AM"
@@ -12,7 +12,7 @@
   DTS:ObjectName="Package"
   DTS:PackageType="5"
   DTS:VersionBuild="70"
-  DTS:VersionGUID="{B67E5FE5-7D95-4BC8-8833-82D2F27F63BB}">
+  DTS:VersionGUID="{6D9746FC-FC73-41C0-8206-DBE643141229}">
   <DTS:Property
     DTS:Name="PackageFormatVersion">8</DTS:Property>
   <DTS:ConnectionManagers>
@@ -6893,32 +6893,32 @@ where [refTable].[Normalized_Value] = ?</property>
               name="Data Conversion Output"
               startId="Package\Clean and Transform Data\Convert Final Text Lengths.Outputs[Data Conversion Output]" />
             <path
-              refId="Package\Clean and Transform Data.Paths[Derived Column Output1]"
+              refId="Package\Clean and Transform Data.Paths[Derived Column Output]"
               endId="Package\Clean and Transform Data\Impute Missing Experience.Inputs[Derived Column Input]"
               name="Derived Column Output"
               startId="Package\Clean and Transform Data\Impute Missing Age.Outputs[Derived Column Output]" />
             <path
-              refId="Package\Clean and Transform Data.Paths[Derived Column Output2]"
+              refId="Package\Clean and Transform Data.Paths[Derived Column Output1]"
               endId="Package\Clean and Transform Data\Impute Missing Age.Inputs[Derived Column Input]"
               name="Derived Column Output"
               startId="Package\Clean and Transform Data\Handle Cross-Column Inconsistencies.Outputs[Derived Column Output]" />
             <path
-              refId="Package\Clean and Transform Data.Paths[Derived Column Output3]"
+              refId="Package\Clean and Transform Data.Paths[Derived Column Output2]"
               endId="Package\Clean and Transform Data\Handle Cross-Column Inconsistencies.Inputs[Derived Column Input]"
               name="Derived Column Output"
               startId="Package\Clean and Transform Data\Handle Invalid Numerical Values.Outputs[Derived Column Output]" />
             <path
-              refId="Package\Clean and Transform Data.Paths[Derived Column Output4]"
+              refId="Package\Clean and Transform Data.Paths[Derived Column Output3]"
               endId="Package\Clean and Transform Data\Convert Numerical Data Types.Inputs[Data Conversion Input]"
               name="Derived Column Output"
               startId="Package\Clean and Transform Data\Handle Categorical Missing Values.Outputs[Derived Column Output]" />
             <path
-              refId="Package\Clean and Transform Data.Paths[Derived Column Output5]"
+              refId="Package\Clean and Transform Data.Paths[Derived Column Output4]"
               endId="Package\Clean and Transform Data\Impute Remaining Numerical Values.Inputs[Derived Column Input]"
               name="Derived Column Output"
               startId="Package\Clean and Transform Data\Impute Missing Experience.Outputs[Derived Column Output]" />
             <path
-              refId="Package\Clean and Transform Data.Paths[Derived Column Output]"
+              refId="Package\Clean and Transform Data.Paths[Derived Column Output5]"
               endId="Package\Clean and Transform Data\Correct Gender.Inputs[Lookup Input]"
               name="Derived Column Output"
               startId="Package\Clean and Transform Data\Standardize Text Values.Outputs[Derived Column Output]" />
@@ -6929,59 +6929,59 @@ where [refTable].[Normalized_Value] = ?</property>
               startId="Package\Clean and Transform Data\Impute Remaining Numerical Values.Outputs[Derived Column Output]" />
             <path
               refId="Package\Clean and Transform Data.Paths[Lookup Match Output10]"
-              endId="Package\Clean and Transform Data\Correct Satisfaction with Work.Inputs[Lookup Input]"
+              endId="Package\Clean and Transform Data\Correct Access to Mental Health Resources.Inputs[Lookup Input]"
               name="Lookup Match Output"
-              startId="Package\Clean and Transform Data\Correct Productivity Change.Outputs[Lookup Match Output]" />
+              startId="Package\Clean and Transform Data\Correct Stress Level.Outputs[Lookup Match Output]" />
             <path
               refId="Package\Clean and Transform Data.Paths[Lookup Match Output9]"
-              endId="Package\Clean and Transform Data\Correct Job Role.Inputs[Lookup Input]"
-              name="Lookup Match Output"
-              startId="Package\Clean and Transform Data\Correct Gender.Outputs[Lookup Match Output]" />
-            <path
-              refId="Package\Clean and Transform Data.Paths[Lookup Match Output8]"
-              endId="Package\Clean and Transform Data\Correct Industry.Inputs[Lookup Input]"
-              name="Lookup Match Output"
-              startId="Package\Clean and Transform Data\Correct Job Role.Outputs[Lookup Match Output]" />
-            <path
-              refId="Package\Clean and Transform Data.Paths[Lookup Match Output7]"
-              endId="Package\Clean and Transform Data\Correct Work Location.Inputs[Lookup Input]"
-              name="Lookup Match Output"
-              startId="Package\Clean and Transform Data\Correct Industry.Outputs[Lookup Match Output]" />
-            <path
-              refId="Package\Clean and Transform Data.Paths[Lookup Match Output6]"
-              endId="Package\Clean and Transform Data\Correct Stress Level.Inputs[Lookup Input]"
-              name="Lookup Match Output"
-              startId="Package\Clean and Transform Data\Correct Work Location.Outputs[Lookup Match Output]" />
-            <path
-              refId="Package\Clean and Transform Data.Paths[Lookup Match Output3]"
-              endId="Package\Clean and Transform Data\Correct Productivity Change.Inputs[Lookup Input]"
-              name="Lookup Match Output"
-              startId="Package\Clean and Transform Data\Correct Access to Mental Health Resources.Outputs[Lookup Match Output]" />
-            <path
-              refId="Package\Clean and Transform Data.Paths[Lookup Match Output2]"
-              endId="Package\Clean and Transform Data\Correct Region.Inputs[Lookup Input]"
-              name="Lookup Match Output"
-              startId="Package\Clean and Transform Data\Correct Sleep Quality.Outputs[Lookup Match Output]" />
-            <path
-              refId="Package\Clean and Transform Data.Paths[Lookup Match Output1]"
-              endId="Package\Clean and Transform Data\Correct Sleep Quality.Inputs[Lookup Input]"
-              name="Lookup Match Output"
-              startId="Package\Clean and Transform Data\Correct Physical Activity.Outputs[Lookup Match Output]" />
-            <path
-              refId="Package\Clean and Transform Data.Paths[Lookup Match Output]"
-              endId="Package\Clean and Transform Data\Correct Physical Activity.Inputs[Lookup Input]"
-              name="Lookup Match Output"
-              startId="Package\Clean and Transform Data\Correct Satisfaction with Work.Outputs[Lookup Match Output]" />
-            <path
-              refId="Package\Clean and Transform Data.Paths[Lookup Match Output4]"
               endId="Package\Clean and Transform Data\Validate Lookup Results.Inputs[Conditional Split Input]"
               name="Lookup Match Output"
               startId="Package\Clean and Transform Data\Correct Region.Outputs[Lookup Match Output]" />
             <path
-              refId="Package\Clean and Transform Data.Paths[Lookup Match Output5]"
-              endId="Package\Clean and Transform Data\Correct Access to Mental Health Resources.Inputs[Lookup Input]"
+              refId="Package\Clean and Transform Data.Paths[Lookup Match Output8]"
+              endId="Package\Clean and Transform Data\Correct Physical Activity.Inputs[Lookup Input]"
               name="Lookup Match Output"
-              startId="Package\Clean and Transform Data\Correct Stress Level.Outputs[Lookup Match Output]" />
+              startId="Package\Clean and Transform Data\Correct Satisfaction with Work.Outputs[Lookup Match Output]" />
+            <path
+              refId="Package\Clean and Transform Data.Paths[Lookup Match Output7]"
+              endId="Package\Clean and Transform Data\Correct Sleep Quality.Inputs[Lookup Input]"
+              name="Lookup Match Output"
+              startId="Package\Clean and Transform Data\Correct Physical Activity.Outputs[Lookup Match Output]" />
+            <path
+              refId="Package\Clean and Transform Data.Paths[Lookup Match Output6]"
+              endId="Package\Clean and Transform Data\Correct Region.Inputs[Lookup Input]"
+              name="Lookup Match Output"
+              startId="Package\Clean and Transform Data\Correct Sleep Quality.Outputs[Lookup Match Output]" />
+            <path
+              refId="Package\Clean and Transform Data.Paths[Lookup Match Output3]"
+              endId="Package\Clean and Transform Data\Correct Work Location.Inputs[Lookup Input]"
+              name="Lookup Match Output"
+              startId="Package\Clean and Transform Data\Correct Industry.Outputs[Lookup Match Output]" />
+            <path
+              refId="Package\Clean and Transform Data.Paths[Lookup Match Output4]"
+              endId="Package\Clean and Transform Data\Correct Stress Level.Inputs[Lookup Input]"
+              name="Lookup Match Output"
+              startId="Package\Clean and Transform Data\Correct Work Location.Outputs[Lookup Match Output]" />
+            <path
+              refId="Package\Clean and Transform Data.Paths[Lookup Match Output2]"
+              endId="Package\Clean and Transform Data\Correct Industry.Inputs[Lookup Input]"
+              name="Lookup Match Output"
+              startId="Package\Clean and Transform Data\Correct Job Role.Outputs[Lookup Match Output]" />
+            <path
+              refId="Package\Clean and Transform Data.Paths[Lookup Match Output1]"
+              endId="Package\Clean and Transform Data\Correct Job Role.Inputs[Lookup Input]"
+              name="Lookup Match Output"
+              startId="Package\Clean and Transform Data\Correct Gender.Outputs[Lookup Match Output]" />
+            <path
+              refId="Package\Clean and Transform Data.Paths[Lookup Match Output]"
+              endId="Package\Clean and Transform Data\Correct Satisfaction with Work.Inputs[Lookup Input]"
+              name="Lookup Match Output"
+              startId="Package\Clean and Transform Data\Correct Productivity Change.Outputs[Lookup Match Output]" />
+            <path
+              refId="Package\Clean and Transform Data.Paths[Lookup Match Output5]"
+              endId="Package\Clean and Transform Data\Correct Productivity Change.Inputs[Lookup Input]"
+              name="Lookup Match Output"
+              startId="Package\Clean and Transform Data\Correct Access to Mental Health Resources.Outputs[Lookup Match Output]" />
             <path
               refId="Package\Clean and Transform Data.Paths[OLE DB Source Output]"
               endId="Package\Clean and Transform Data\Remove Exact Duplicates.Inputs[Sort Input]"
@@ -8307,7 +8307,7 @@ where [refTable].[Normalized_Value] = ?</property>
           Id="Package\Clean and Transform Data\Load Cleaned Data"
           TopLeft="585.22221361211,1813.29628751922" />
         <EdgeLayout
-          Id="Package\Clean and Transform Data.Paths[Lookup Match Output1]"
+          Id="Package\Clean and Transform Data.Paths[Lookup Match Output7]"
           TopLeft="467.599994397163,877.99999281764">
           <EdgeLayout.Curve>
             <mssgle:Curve
@@ -8331,7 +8331,7 @@ where [refTable].[Normalized_Value] = ?</property>
           </EdgeLayout.Labels>
         </EdgeLayout>
         <EdgeLayout
-          Id="Package\Clean and Transform Data.Paths[Lookup Match Output]"
+          Id="Package\Clean and Transform Data.Paths[Lookup Match Output8]"
           TopLeft="466.799994561076,796.799992907047">
           <EdgeLayout.Curve>
             <mssgle:Curve
@@ -8355,7 +8355,7 @@ where [refTable].[Normalized_Value] = ?</property>
           </EdgeLayout.Labels>
         </EdgeLayout>
         <EdgeLayout
-          Id="Package\Clean and Transform Data.Paths[Derived Column Output5]"
+          Id="Package\Clean and Transform Data.Paths[Derived Column Output4]"
           TopLeft="668.849969607841,1637.84999554778">
           <EdgeLayout.Curve>
             <mssgle:Curve
@@ -8377,7 +8377,7 @@ where [refTable].[Normalized_Value] = ?</property>
           </EdgeLayout.Labels>
         </EdgeLayout>
         <EdgeLayout
-          Id="Package\Clean and Transform Data.Paths[Derived Column Output4]"
+          Id="Package\Clean and Transform Data.Paths[Derived Column Output3]"
           TopLeft="654.814785320635,1269.52592211572">
           <EdgeLayout.Curve>
             <mssgle:Curve
@@ -8399,7 +8399,7 @@ where [refTable].[Normalized_Value] = ?</property>
           </EdgeLayout.Labels>
         </EdgeLayout>
         <EdgeLayout
-          Id="Package\Clean and Transform Data.Paths[Derived Column Output3]"
+          Id="Package\Clean and Transform Data.Paths[Derived Column Output2]"
           TopLeft="659.6888594453,1415.00740354363">
           <EdgeLayout.Curve>
             <mssgle:Curve
@@ -8421,7 +8421,7 @@ where [refTable].[Normalized_Value] = ?</property>
           </EdgeLayout.Labels>
         </EdgeLayout>
         <EdgeLayout
-          Id="Package\Clean and Transform Data.Paths[Derived Column Output2]"
+          Id="Package\Clean and Transform Data.Paths[Derived Column Output1]"
           TopLeft="663.754599155262,1492.34073687696">
           <EdgeLayout.Curve>
             <mssgle:Curve
@@ -8443,7 +8443,7 @@ where [refTable].[Normalized_Value] = ?</property>
           </EdgeLayout.Labels>
         </EdgeLayout>
         <EdgeLayout
-          Id="Package\Clean and Transform Data.Paths[Derived Column Output1]"
+          Id="Package\Clean and Transform Data.Paths[Derived Column Output]"
           TopLeft="667.67913527851,1563.43332900918">
           <EdgeLayout.Curve>
             <mssgle:Curve
@@ -8465,7 +8465,7 @@ where [refTable].[Normalized_Value] = ?</property>
           </EdgeLayout.Labels>
         </EdgeLayout>
         <EdgeLayout
-          Id="Package\Clean and Transform Data.Paths[Derived Column Output]"
+          Id="Package\Clean and Transform Data.Paths[Derived Column Output5]"
           TopLeft="486.699994017184,198.599997660518">
           <EdgeLayout.Curve>
             <mssgle:Curve
@@ -8647,7 +8647,7 @@ where [refTable].[Normalized_Value] = ?</property>
           </EdgeLayout.Labels>
         </EdgeLayout>
         <EdgeLayout
-          Id="Package\Clean and Transform Data.Paths[Lookup Match Output10]"
+          Id="Package\Clean and Transform Data.Paths[Lookup Match Output]"
           TopLeft="466.899994628131,719.799992802739">
           <EdgeLayout.Curve>
             <mssgle:Curve
@@ -8671,7 +8671,7 @@ where [refTable].[Normalized_Value] = ?</property>
           </EdgeLayout.Labels>
         </EdgeLayout>
         <EdgeLayout
-          Id="Package\Clean and Transform Data.Paths[Lookup Match Output9]"
+          Id="Package\Clean and Transform Data.Paths[Lookup Match Output1]"
           TopLeft="485.399993905425,266.599996647239">
           <EdgeLayout.Curve>
             <mssgle:Curve
@@ -8695,7 +8695,7 @@ where [refTable].[Normalized_Value] = ?</property>
           </EdgeLayout.Labels>
         </EdgeLayout>
         <EdgeLayout
-          Id="Package\Clean and Transform Data.Paths[Lookup Match Output8]"
+          Id="Package\Clean and Transform Data.Paths[Lookup Match Output2]"
           TopLeft="479.999993994832,336.599995604158">
           <EdgeLayout.Curve>
             <mssgle:Curve
@@ -8719,7 +8719,7 @@ where [refTable].[Normalized_Value] = ?</property>
           </EdgeLayout.Labels>
         </EdgeLayout>
         <EdgeLayout
-          Id="Package\Clean and Transform Data.Paths[Lookup Match Output7]"
+          Id="Package\Clean and Transform Data.Paths[Lookup Match Output3]"
           TopLeft="475.899994151294,409.599994516373">
           <EdgeLayout.Curve>
             <mssgle:Curve
@@ -8743,7 +8743,7 @@ where [refTable].[Normalized_Value] = ?</property>
           </EdgeLayout.Labels>
         </EdgeLayout>
         <EdgeLayout
-          Id="Package\Clean and Transform Data.Paths[Lookup Match Output6]"
+          Id="Package\Clean and Transform Data.Paths[Lookup Match Output4]"
           TopLeft="474.599994248152,487.599993354082">
           <EdgeLayout.Curve>
             <mssgle:Curve
@@ -8767,7 +8767,7 @@ where [refTable].[Normalized_Value] = ?</property>
           </EdgeLayout.Labels>
         </EdgeLayout>
         <EdgeLayout
-          Id="Package\Clean and Transform Data.Paths[Lookup Match Output5]"
+          Id="Package\Clean and Transform Data.Paths[Lookup Match Output10]"
           TopLeft="474.69999461323,565.799992713332">
           <EdgeLayout.Curve>
             <mssgle:Curve
@@ -8791,7 +8791,7 @@ where [refTable].[Normalized_Value] = ?</property>
           </EdgeLayout.Labels>
         </EdgeLayout>
         <EdgeLayout
-          Id="Package\Clean and Transform Data.Paths[Lookup Match Output4]"
+          Id="Package\Clean and Transform Data.Paths[Lookup Match Output9]"
           TopLeft="459.081468689847,1020.39999293685">
           <EdgeLayout.Curve>
             <mssgle:Curve
@@ -8815,7 +8815,7 @@ where [refTable].[Normalized_Value] = ?</property>
           </EdgeLayout.Labels>
         </EdgeLayout>
         <EdgeLayout
-          Id="Package\Clean and Transform Data.Paths[Lookup Match Output3]"
+          Id="Package\Clean and Transform Data.Paths[Lookup Match Output5]"
           TopLeft="472.999994769692,637.799992951751">
           <EdgeLayout.Curve>
             <mssgle:Curve
@@ -8839,7 +8839,7 @@ where [refTable].[Normalized_Value] = ?</property>
           </EdgeLayout.Labels>
         </EdgeLayout>
         <EdgeLayout
-          Id="Package\Clean and Transform Data.Paths[Lookup Match Output2]"
+          Id="Package\Clean and Transform Data.Paths[Lookup Match Output6]"
           TopLeft="462.699994315207,947.799992981553">
           <EdgeLayout.Curve>
             <mssgle:Curve
