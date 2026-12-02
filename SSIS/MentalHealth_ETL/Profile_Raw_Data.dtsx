@@ -1,0 +1,218 @@
+﻿<?xml version="1.0"?>
+<DTS:Executable xmlns:DTS="www.microsoft.com/SqlServer/Dts"
+  DTS:refId="Package"
+  DTS:CreationDate="12/2/2026 11:44:07 PM"
+  DTS:CreationName="Microsoft.Package"
+  DTS:CreatorComputerName="JOE-DARKNESS"
+  DTS:CreatorName="JOE-DARKNESS\Youssef Ahmed"
+  DTS:DTSID="{2611FAE9-A0FD-4857-86C4-75AB3D414EAB}"
+  DTS:ExecutableType="Microsoft.Package"
+  DTS:LastModifiedProductVersion="17.0.1016.0"
+  DTS:LocaleID="1033"
+  DTS:ObjectName="Profile_Raw_Data"
+  DTS:PackageType="5"
+  DTS:VersionBuild="11"
+  DTS:VersionGUID="{7C6E007A-ECCB-49CD-B461-1F06469B1677}">
+  <DTS:Property
+    DTS:Name="PackageFormatVersion">8</DTS:Property>
+  <DTS:ConnectionManagers>
+    <DTS:ConnectionManager
+      DTS:refId="Package.ConnectionManagers[CM_ADONET_Profile]"
+      DTS:CreationName="ADO.NET:System.Data.SqlClient.SqlConnection, System.Data, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+      DTS:DTSID="{3A0F2C93-689C-4473-8223-2F5E8FB8DA5B}"
+      DTS:ObjectName="CM_ADONET_Profile">
+      <DTS:ObjectData>
+        <DTS:ConnectionManager
+          DTS:ConnectionString="Data Source=localhost;Initial Catalog=WorkplaceMentalHealthDW;Integrated Security=True;Application Name=SSIS-Profile_Raw_Data-{3A0F2C93-689C-4473-8223-2F5E8FB8DA5B}localhost.WorkplaceMentalHealthDW1;" />
+      </DTS:ObjectData>
+    </DTS:ConnectionManager>
+    <DTS:ConnectionManager
+      DTS:refId="Package.ConnectionManagers[CM_Profile_Output]"
+      DTS:CreationName="FILE"
+      DTS:DTSID="{79717D6C-368A-44C1-B1A0-C9509B827EE8}"
+      DTS:ObjectName="CM_Profile_Output">
+      <DTS:ObjectData>
+        <DTS:ConnectionManager
+          DTS:FileUsageType="1"
+          DTS:ConnectionString="D:\GitHub\Business Intelligence\workplace-mental-health-analytics\SSIS\Output\Raw_Data_Profile.xml" />
+      </DTS:ObjectData>
+    </DTS:ConnectionManager>
+  </DTS:ConnectionManagers>
+  <DTS:Variables />
+  <DTS:Executables>
+    <DTS:Executable
+      DTS:refId="Package\DPT_Profile_Raw_Data"
+      DTS:CreationName="Microsoft.DataProfilingTask"
+      DTS:Description="Data Profiling Task"
+      DTS:DTSID="{DC332ED8-1E6A-475F-908A-07507F316478}"
+      DTS:ExecutableType="Microsoft.DataProfilingTask"
+      DTS:LocaleID="-1"
+      DTS:ObjectName="DPT_Profile_Raw_Data"
+      DTS:ThreadHint="0">
+      <DTS:Variables />
+      <DTS:ObjectData>
+        <DataProfilingTaskData
+          Destination="CM_Profile_Output"
+          OverwriteDestination="True">
+          <ProfileInput><![CDATA[<?xml version="1.0" encoding="utf-16"?>
+<DataProfile xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://schemas.microsoft.com/sqlserver/2008/DataDebugger/">
+  <ProfileVersion>1.0</ProfileVersion>
+  <DataSources />
+  <DataProfileInput>
+    <ProfileMode>Exact</ProfileMode>
+    <Timeout>0</Timeout>
+    <Requests>
+      <ColumnNullRatioProfileRequest ID="NullRatioReq">
+        <DataSourceID>{3A0F2C93-689C-4473-8223-2F5E8FB8DA5B}</DataSourceID>
+        <Table Schema="stg" Table="Employee_Raw_Integrated" />
+        <Column IsWildCard="true" />
+      </ColumnNullRatioProfileRequest>
+      <ColumnValueDistributionProfileRequest ID="ValueDistReq">
+        <DataSourceID>{3A0F2C93-689C-4473-8223-2F5E8FB8DA5B}</DataSourceID>
+        <Table Schema="stg" Table="Employee_Raw_Integrated" />
+        <Column IsWildCard="false" ColumnName="Gender" />
+        <Option>FrequentValues</Option>
+        <FrequentValueThreshold>0.001</FrequentValueThreshold>
+      </ColumnValueDistributionProfileRequest>
+      <ColumnValueDistributionProfileRequest ID="ValueDistReq1">
+        <DataSourceID>{3A0F2C93-689C-4473-8223-2F5E8FB8DA5B}</DataSourceID>
+        <Table Schema="stg" Table="Employee_Raw_Integrated" />
+        <Column IsWildCard="false" ColumnName="Job_Role" />
+        <Option>FrequentValues</Option>
+        <FrequentValueThreshold>0.001</FrequentValueThreshold>
+      </ColumnValueDistributionProfileRequest>
+      <ColumnValueDistributionProfileRequest ID="ValueDistReq2">
+        <DataSourceID>{3A0F2C93-689C-4473-8223-2F5E8FB8DA5B}</DataSourceID>
+        <Table Schema="stg" Table="Employee_Raw_Integrated" />
+        <Column IsWildCard="false" ColumnName="Industry" />
+        <Option>FrequentValues</Option>
+        <FrequentValueThreshold>0.001</FrequentValueThreshold>
+      </ColumnValueDistributionProfileRequest>
+      <ColumnValueDistributionProfileRequest ID="ValueDistReq3">
+        <DataSourceID>{3A0F2C93-689C-4473-8223-2F5E8FB8DA5B}</DataSourceID>
+        <Table Schema="stg" Table="Employee_Raw_Integrated" />
+        <Column IsWildCard="false" ColumnName="Work_Location" />
+        <Option>FrequentValues</Option>
+        <FrequentValueThreshold>0.001</FrequentValueThreshold>
+      </ColumnValueDistributionProfileRequest>
+      <ColumnValueDistributionProfileRequest ID="ValueDistReq4">
+        <DataSourceID>{3A0F2C93-689C-4473-8223-2F5E8FB8DA5B}</DataSourceID>
+        <Table Schema="stg" Table="Employee_Raw_Integrated" />
+        <Column IsWildCard="false" ColumnName="Work_Location" />
+        <Option>FrequentValues</Option>
+        <FrequentValueThreshold>0.001</FrequentValueThreshold>
+      </ColumnValueDistributionProfileRequest>
+      <ColumnValueDistributionProfileRequest ID="ValueDistReq5">
+        <DataSourceID>{3A0F2C93-689C-4473-8223-2F5E8FB8DA5B}</DataSourceID>
+        <Table Schema="stg" Table="Employee_Raw_Integrated" />
+        <Column IsWildCard="false" ColumnName="Stress_Level" />
+        <Option>FrequentValues</Option>
+        <FrequentValueThreshold>0.001</FrequentValueThreshold>
+      </ColumnValueDistributionProfileRequest>
+      <ColumnValueDistributionProfileRequest ID="ValueDistReq6">
+        <DataSourceID>{3A0F2C93-689C-4473-8223-2F5E8FB8DA5B}</DataSourceID>
+        <Table Schema="stg" Table="Employee_Raw_Integrated" />
+        <Column IsWildCard="false" ColumnName="Mental_Health_Condition" />
+        <Option>FrequentValues</Option>
+        <FrequentValueThreshold>0.001</FrequentValueThreshold>
+      </ColumnValueDistributionProfileRequest>
+      <ColumnValueDistributionProfileRequest ID="ValueDistReq7">
+        <DataSourceID>{3A0F2C93-689C-4473-8223-2F5E8FB8DA5B}</DataSourceID>
+        <Table Schema="stg" Table="Employee_Raw_Integrated" />
+        <Column IsWildCard="false" ColumnName="Access_to_Mental_Health_Resources" />
+        <Option>FrequentValues</Option>
+        <FrequentValueThreshold>0.001</FrequentValueThreshold>
+      </ColumnValueDistributionProfileRequest>
+      <ColumnValueDistributionProfileRequest ID="ValueDistReq8">
+        <DataSourceID>{3A0F2C93-689C-4473-8223-2F5E8FB8DA5B}</DataSourceID>
+        <Table Schema="stg" Table="Employee_Raw_Integrated" />
+        <Column IsWildCard="false" ColumnName="Productivity_Change" />
+        <Option>FrequentValues</Option>
+        <FrequentValueThreshold>0.001</FrequentValueThreshold>
+      </ColumnValueDistributionProfileRequest>
+      <ColumnValueDistributionProfileRequest ID="ValueDistReq9">
+        <DataSourceID>{3A0F2C93-689C-4473-8223-2F5E8FB8DA5B}</DataSourceID>
+        <Table Schema="stg" Table="Employee_Raw_Integrated" />
+        <Column IsWildCard="false" ColumnName="Satisfaction_with_Work" />
+        <Option>FrequentValues</Option>
+        <FrequentValueThreshold>0.001</FrequentValueThreshold>
+      </ColumnValueDistributionProfileRequest>
+      <ColumnValueDistributionProfileRequest ID="ValueDistReq10">
+        <DataSourceID>{3A0F2C93-689C-4473-8223-2F5E8FB8DA5B}</DataSourceID>
+        <Table Schema="stg" Table="Employee_Raw_Integrated" />
+        <Column IsWildCard="false" ColumnName="Physical_Activity" />
+        <Option>FrequentValues</Option>
+        <FrequentValueThreshold>0.001</FrequentValueThreshold>
+      </ColumnValueDistributionProfileRequest>
+      <ColumnValueDistributionProfileRequest ID="ValueDistReq11">
+        <DataSourceID>{3A0F2C93-689C-4473-8223-2F5E8FB8DA5B}</DataSourceID>
+        <Table Schema="stg" Table="Employee_Raw_Integrated" />
+        <Column IsWildCard="false" ColumnName="Sleep_Quality" />
+        <Option>FrequentValues</Option>
+        <FrequentValueThreshold>0.001</FrequentValueThreshold>
+      </ColumnValueDistributionProfileRequest>
+      <ColumnValueDistributionProfileRequest ID="ValueDistReq12">
+        <DataSourceID>{3A0F2C93-689C-4473-8223-2F5E8FB8DA5B}</DataSourceID>
+        <Table Schema="stg" Table="Employee_Raw_Integrated" />
+        <Column IsWildCard="false" ColumnName="Region" />
+        <Option>FrequentValues</Option>
+        <FrequentValueThreshold>0.001</FrequentValueThreshold>
+      </ColumnValueDistributionProfileRequest>
+      <CandidateKeyProfileRequest ID="KeyReq">
+        <DataSourceID>{3A0F2C93-689C-4473-8223-2F5E8FB8DA5B}</DataSourceID>
+        <Table Schema="stg" Table="Employee_Raw_Integrated" />
+        <KeyColumns />
+        <ThresholdSetting>None</ThresholdSetting>
+        <KeyStrengthThreshold>0.95</KeyStrengthThreshold>
+        <VerifyOutputInFastMode>false</VerifyOutputInFastMode>
+        <MaxNumberOfViolations>100</MaxNumberOfViolations>
+      </CandidateKeyProfileRequest>
+      <ColumnLengthDistributionProfileRequest ID="LengthDistReq">
+        <DataSourceID>{3A0F2C93-689C-4473-8223-2F5E8FB8DA5B}</DataSourceID>
+        <Table Schema="stg" Table="Employee_Raw_Integrated" />
+        <Column IsWildCard="false" ColumnName="Employee_ID" />
+        <IgnoreLeadingSpace>false</IgnoreLeadingSpace>
+        <IgnoreTrailingSpace>true</IgnoreTrailingSpace>
+      </ColumnLengthDistributionProfileRequest>
+      <ColumnPatternProfileRequest ID="PatternReq">
+        <DataSourceID>{3A0F2C93-689C-4473-8223-2F5E8FB8DA5B}</DataSourceID>
+        <Table Schema="stg" Table="Employee_Raw_Integrated" />
+        <Column IsWildCard="false" ColumnName="Employee_ID" />
+        <MaxNumberOfPatterns>10</MaxNumberOfPatterns>
+        <PercentageDataCoverageDesired>95</PercentageDataCoverageDesired>
+        <CaseSensitive>false</CaseSensitive>
+        <Delimiters> \t\r\n</Delimiters>
+        <Symbols>,.;:-"'`~=&amp;/\\@!?()&lt;&gt;[]{}|#*^%</Symbols>
+        <TagTableName />
+      </ColumnPatternProfileRequest>
+    </Requests>
+  </DataProfileInput>
+  <DataProfileOutput>
+    <Profiles />
+  </DataProfileOutput>
+</DataProfile>]]></ProfileInput>
+        </DataProfilingTaskData>
+      </DTS:ObjectData>
+    </DTS:Executable>
+  </DTS:Executables>
+  <DTS:DesignTimeProperties><![CDATA[<?xml version="1.0"?>
+<!--This CDATA section contains the layout information of the package. The section includes information such as (x,y) coordinates, width, and height.-->
+<!--If you manually edit this section and make a mistake, you can delete it. -->
+<!--The package will still be able to load normally but the previous layout information will be lost and the designer will automatically re-arrange the elements on the design surface.-->
+<Objects
+  Version="8">
+  <!--Each node below will contain properties that do not affect runtime behavior.-->
+  <Package
+    design-time-name="Package">
+    <LayoutInfo>
+      <GraphLayout
+        Capacity="4" xmlns="clr-namespace:Microsoft.SqlServer.IntegrationServices.Designer.Model.Serialization;assembly=Microsoft.SqlServer.IntegrationServices.Graph">
+        <NodeLayout
+          Size="188.8,41.6"
+          Id="Package\DPT_Profile_Raw_Data"
+          TopLeft="257.499985930821,45.9333330139186" />
+      </GraphLayout>
+    </LayoutInfo>
+  </Package>
+</Objects>]]></DTS:DesignTimeProperties>
+</DTS:Executable>
