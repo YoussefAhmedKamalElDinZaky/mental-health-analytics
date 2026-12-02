@@ -11,8 +11,8 @@
   DTS:LocaleID="1033"
   DTS:ObjectName="Profile_Raw_Data"
   DTS:PackageType="5"
-  DTS:VersionBuild="11"
-  DTS:VersionGUID="{7C6E007A-ECCB-49CD-B461-1F06469B1677}">
+  DTS:VersionBuild="12"
+  DTS:VersionGUID="{4A4310CA-8481-40C7-911D-CF27BBBB2EF2}">
   <DTS:Property
     DTS:Name="PackageFormatVersion">8</DTS:Property>
   <DTS:ConnectionManagers>
@@ -161,7 +161,9 @@
       <CandidateKeyProfileRequest ID="KeyReq">
         <DataSourceID>{3A0F2C93-689C-4473-8223-2F5E8FB8DA5B}</DataSourceID>
         <Table Schema="stg" Table="Employee_Raw_Integrated" />
-        <KeyColumns />
+        <KeyColumns>
+          <Column IsWildCard="false" ColumnName="Employee_ID" />
+        </KeyColumns>
         <ThresholdSetting>None</ThresholdSetting>
         <KeyStrengthThreshold>0.95</KeyStrengthThreshold>
         <VerifyOutputInFastMode>false</VerifyOutputInFastMode>
