@@ -5,14 +5,14 @@
   DTS:CreationName="Microsoft.Package"
   DTS:CreatorComputerName="JOE-DARKNESS"
   DTS:CreatorName="JOE-DARKNESS\Youssef Ahmed"
-  DTS:DTSID="{321CA3B0-7263-4F1C-AC32-855C0354F947}"
+  DTS:DTSID="{E129B7B6-B3A3-44E9-86AE-54126840492A}"
   DTS:ExecutableType="Microsoft.Package"
   DTS:LastModifiedProductVersion="17.0.1016.0"
   DTS:LocaleID="1033"
-  DTS:ObjectName="Package"
+  DTS:ObjectName="Integrate_Employee_Sources"
   DTS:PackageType="5"
-  DTS:VersionBuild="44"
-  DTS:VersionGUID="{A5D90BF8-EC97-49B5-ADEF-337ABEB86126}">
+  DTS:VersionBuild="46"
+  DTS:VersionGUID="{97EB799E-B4E8-4E60-9849-5780FAF4D773}">
   <DTS:Property
     DTS:Name="PackageFormatVersion">8</DTS:Property>
   <DTS:ConnectionManagers>
@@ -6398,41 +6398,177 @@
           Id="Package\DFT_Integrate_Sources\DC_XML_Source"
           TopLeft="672.999989971519,133.999998003244" />
         <NodeLayout
-          Size="125.6,41.6"
-          Id="Package\DFT_Integrate_Sources\SRC_TXT"
-          TopLeft="455.999993205071,31.9999995231628" />
+          Size="127.2,41.6"
+          Id="Package\DFT_Integrate_Sources\SRC_XML"
+          TopLeft="691.999989688397,29.9999995529651" />
         <NodeLayout
           Size="181.6,41.6"
           Id="Package\DFT_Integrate_Sources\DC_CSV_Standardize"
           TopLeft="164.999997541308,240.99999640882" />
         <NodeLayout
-          Size="120,41.6"
-          Id="Package\DFT_Integrate_Sources\Union All"
-          TopLeft="464.99999307096,371.999994456768" />
+          Size="125.6,41.6"
+          Id="Package\DFT_Integrate_Sources\SRC_TXT"
+          TopLeft="455.999993205071,31.9999995231628" />
         <NodeLayout
           Size="157.6,41.6"
           Id="Package\DFT_Integrate_Sources\DC_TXT_Source"
-          TopLeft="438.99999345839,137.99999794364" />
+          TopLeft="442.571421834684,133.047617025697" />
         <NodeLayout
           Size="181.6,41.6"
           Id="Package\DFT_Integrate_Sources\DC_XML_Standardize"
           TopLeft="661.999990135431,239.999996423721" />
         <NodeLayout
-          Size="127.2,41.6"
-          Id="Package\DFT_Integrate_Sources\SRC_XML"
-          TopLeft="691.999989688397,29.9999995529651" />
+          Size="120,41.6"
+          Id="Package\DFT_Integrate_Sources\Union All"
+          TopLeft="464.99999307096,371.999994456768" />
         <NodeLayout
-          Size="127.2,41.6"
-          Id="Package\DFT_Integrate_Sources\SRC_CSV"
-          TopLeft="190.999997153878,31.9999995231628" />
+          Size="178.4,41.6"
+          Id="Package\DFT_Integrate_Sources\DST_Raw_Integrated"
+          TopLeft="629.291633485714,369.416664097789" />
         <NodeLayout
           Size="159.2,41.6"
           Id="Package\DFT_Integrate_Sources\DC_CSV_Source"
           TopLeft="172.999997422099,135.999997973442" />
         <NodeLayout
+          Size="127.2,41.6"
+          Id="Package\DFT_Integrate_Sources\SRC_CSV"
+          TopLeft="190.999997153878,31.9999995231628" />
+        <NodeLayout
           Size="180,41.6"
           Id="Package\DFT_Integrate_Sources\DC_TXT_Standardize"
           TopLeft="434.999993517995,239.999996423721" />
+        <EdgeLayout
+          Id="Package\DFT_Integrate_Sources.Paths[Union All Output 1]"
+          TopLeft="584.99999307096,391.508329277279">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="44.2916404147543,0"
+              Start="0,0"
+              End="36.7916404147543,0">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="36.7916404147543,0" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package\DFT_Integrate_Sources.Paths[Flat File Source Output1]"
+          TopLeft="520.085707519878,73.5999995231628">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="0,59.4476175025346"
+              Start="0,0"
+              End="0,51.9476175025346">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,51.9476175025346" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package\DFT_Integrate_Sources.Paths[Flat File Source Output]"
+          TopLeft="253.599997287989,73.5999995231628">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="0,62.3999984502793"
+              Start="0,0"
+              End="0,54.8999984502793">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,54.8999984502793" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package\DFT_Integrate_Sources.Paths[Employee]"
+          TopLeft="754.099989829958,71.5999995529651">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="0,62.3999984502793"
+              Start="0,0"
+              End="0,54.8999984502793">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,54.8999984502793" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package\DFT_Integrate_Sources.Paths[Derived Column Output2]"
+          TopLeft="752.699990053475,175.599998003244">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="0,64.399998420477"
+              Start="0,0"
+              End="0,56.899998420477">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,56.899998420477" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package\DFT_Integrate_Sources.Paths[Derived Column Output1]"
+          TopLeft="523.18570767634,174.647617025697">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="0,65.3523793980236"
+              Start="0,0"
+              End="0,57.8523793980236">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,57.8523793980236" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
         <EdgeLayout
           Id="Package\DFT_Integrate_Sources.Paths[Derived Column Output]"
           TopLeft="254.199997481704,177.599997973442">
@@ -6537,142 +6673,6 @@
                   Capacity="5">
                   <mssgle:LineSegment
                     End="0,82.8999980330467" />
-                </mssgle:SegmentCollection>
-              </mssgle:Curve.Segments>
-            </mssgle:Curve>
-          </EdgeLayout.Curve>
-          <EdgeLayout.Labels>
-            <EdgeLabelCollection />
-          </EdgeLayout.Labels>
-        </EdgeLayout>
-        <EdgeLayout
-          Id="Package\DFT_Integrate_Sources.Paths[Flat File Source Output1]"
-          TopLeft="518.29999333173,73.5999995231628">
-          <EdgeLayout.Curve>
-            <mssgle:Curve
-              StartConnector="{assembly:Null}"
-              EndConnector="0,64.3999984204769"
-              Start="0,0"
-              End="0,56.8999984204769">
-              <mssgle:Curve.Segments>
-                <mssgle:SegmentCollection
-                  Capacity="5">
-                  <mssgle:LineSegment
-                    End="0,56.8999984204769" />
-                </mssgle:SegmentCollection>
-              </mssgle:Curve.Segments>
-            </mssgle:Curve>
-          </EdgeLayout.Curve>
-          <EdgeLayout.Labels>
-            <EdgeLabelCollection />
-          </EdgeLayout.Labels>
-        </EdgeLayout>
-        <EdgeLayout
-          Id="Package\DFT_Integrate_Sources.Paths[Flat File Source Output]"
-          TopLeft="253.599997287989,73.5999995231628">
-          <EdgeLayout.Curve>
-            <mssgle:Curve
-              StartConnector="{assembly:Null}"
-              EndConnector="0,62.3999984502793"
-              Start="0,0"
-              End="0,54.8999984502793">
-              <mssgle:Curve.Segments>
-                <mssgle:SegmentCollection
-                  Capacity="5">
-                  <mssgle:LineSegment
-                    End="0,54.8999984502793" />
-                </mssgle:SegmentCollection>
-              </mssgle:Curve.Segments>
-            </mssgle:Curve>
-          </EdgeLayout.Curve>
-          <EdgeLayout.Labels>
-            <EdgeLabelCollection />
-          </EdgeLayout.Labels>
-        </EdgeLayout>
-        <EdgeLayout
-          Id="Package\DFT_Integrate_Sources.Paths[Employee]"
-          TopLeft="754.099989829958,71.5999995529651">
-          <EdgeLayout.Curve>
-            <mssgle:Curve
-              StartConnector="{assembly:Null}"
-              EndConnector="0,62.3999984502793"
-              Start="0,0"
-              End="0,54.8999984502793">
-              <mssgle:Curve.Segments>
-                <mssgle:SegmentCollection
-                  Capacity="5">
-                  <mssgle:LineSegment
-                    End="0,54.8999984502793" />
-                </mssgle:SegmentCollection>
-              </mssgle:Curve.Segments>
-            </mssgle:Curve>
-          </EdgeLayout.Curve>
-          <EdgeLayout.Labels>
-            <EdgeLabelCollection />
-          </EdgeLayout.Labels>
-        </EdgeLayout>
-        <EdgeLayout
-          Id="Package\DFT_Integrate_Sources.Paths[Derived Column Output2]"
-          TopLeft="752.699990053475,175.599998003244">
-          <EdgeLayout.Curve>
-            <mssgle:Curve
-              StartConnector="{assembly:Null}"
-              EndConnector="0,64.399998420477"
-              Start="0,0"
-              End="0,56.899998420477">
-              <mssgle:Curve.Segments>
-                <mssgle:SegmentCollection
-                  Capacity="5">
-                  <mssgle:LineSegment
-                    End="0,56.899998420477" />
-                </mssgle:SegmentCollection>
-              </mssgle:Curve.Segments>
-            </mssgle:Curve>
-          </EdgeLayout.Curve>
-          <EdgeLayout.Labels>
-            <EdgeLabelCollection />
-          </EdgeLayout.Labels>
-        </EdgeLayout>
-        <EdgeLayout
-          Id="Package\DFT_Integrate_Sources.Paths[Derived Column Output1]"
-          TopLeft="521.399993488193,179.59999794364">
-          <EdgeLayout.Curve>
-            <mssgle:Curve
-              StartConnector="{assembly:Null}"
-              EndConnector="0,60.3999984800816"
-              Start="0,0"
-              End="0,52.8999984800816">
-              <mssgle:Curve.Segments>
-                <mssgle:SegmentCollection
-                  Capacity="5">
-                  <mssgle:LineSegment
-                    End="0,52.8999984800816" />
-                </mssgle:SegmentCollection>
-              </mssgle:Curve.Segments>
-            </mssgle:Curve>
-          </EdgeLayout.Curve>
-          <EdgeLayout.Labels>
-            <EdgeLabelCollection />
-          </EdgeLayout.Labels>
-        </EdgeLayout>
-        <NodeLayout
-          Size="178.4,41.6"
-          Id="Package\DFT_Integrate_Sources\DST_Raw_Integrated"
-          TopLeft="629.291633485714,369.416664097789" />
-        <EdgeLayout
-          Id="Package\DFT_Integrate_Sources.Paths[Union All Output 1]"
-          TopLeft="584.99999307096,391.508329277279">
-          <EdgeLayout.Curve>
-            <mssgle:Curve
-              StartConnector="{assembly:Null}"
-              EndConnector="44.2916404147543,0"
-              Start="0,0"
-              End="36.7916404147543,0">
-              <mssgle:Curve.Segments>
-                <mssgle:SegmentCollection
-                  Capacity="5">
-                  <mssgle:LineSegment
-                    End="36.7916404147543,0" />
                 </mssgle:SegmentCollection>
               </mssgle:Curve.Segments>
             </mssgle:Curve>

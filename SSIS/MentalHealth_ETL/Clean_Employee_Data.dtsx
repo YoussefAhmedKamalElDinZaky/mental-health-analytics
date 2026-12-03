@@ -1,0 +1,1802 @@
+﻿<?xml version="1.0"?>
+<DTS:Executable xmlns:DTS="www.microsoft.com/SqlServer/Dts"
+  DTS:refId="Package"
+  DTS:CreationDate="12/3/2026 2:07:38 PM"
+  DTS:CreationName="Microsoft.Package"
+  DTS:CreatorComputerName="JOE-DARKNESS"
+  DTS:CreatorName="JOE-DARKNESS\Youssef Ahmed"
+  DTS:DTSID="{00CB718B-2AED-4840-BD80-1842C981E02E}"
+  DTS:ExecutableType="Microsoft.Package"
+  DTS:LastModifiedProductVersion="17.0.1016.0"
+  DTS:LocaleID="1033"
+  DTS:ObjectName="Clean_Employee_Data"
+  DTS:PackageType="5"
+  DTS:VersionBuild="15"
+  DTS:VersionGUID="{6FF32138-3FB9-43FF-B3F3-39CFD8E348D6}">
+  <DTS:Property
+    DTS:Name="PackageFormatVersion">8</DTS:Property>
+  <DTS:ConnectionManagers>
+    <DTS:ConnectionManager
+      DTS:refId="Package.ConnectionManagers[CM_OLEDB_WorkplaceMentalHealthDW]"
+      DTS:CreationName="OLEDB"
+      DTS:DTSID="{E09F86B5-7E6B-400B-A9B1-F23BD02C618C}"
+      DTS:ObjectName="CM_OLEDB_WorkplaceMentalHealthDW">
+      <DTS:ObjectData>
+        <DTS:ConnectionManager
+          DTS:ConnectRetryCount="1"
+          DTS:ConnectRetryInterval="5"
+          DTS:ConnectionString="Data Source=localhost;Initial Catalog=WorkplaceMentalHealthDW;Provider=MSOLEDBSQL19.1;Integrated Security=SSPI;Auto Translate=False;Application Name=SSIS-Clean_Employee_Data-{E09F86B5-7E6B-400B-A9B1-F23BD02C618C}localhost.WorkplaceMentalHealthDW;Trust Server Certificate=True;" />
+      </DTS:ObjectData>
+    </DTS:ConnectionManager>
+  </DTS:ConnectionManagers>
+  <DTS:Variables />
+  <DTS:Executables>
+    <DTS:Executable
+      DTS:refId="Package\DFT_Clean_Employee_Data"
+      DTS:CreationName="Microsoft.Pipeline"
+      DTS:Description="Data Flow Task"
+      DTS:DTSID="{09BA66F1-9A61-4A4C-A649-2C2EFACE28C0}"
+      DTS:ExecutableType="Microsoft.Pipeline"
+      DTS:LocaleID="-1"
+      DTS:ObjectName="DFT_Clean_Employee_Data">
+      <DTS:Variables />
+      <DTS:ObjectData>
+        <pipeline
+          version="1">
+          <components>
+            <component
+              refId="Package\DFT_Clean_Employee_Data\DC_Create_Mapping_Keys"
+              componentClassID="Microsoft.DerivedColumn"
+              contactInfo="Derived Column;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved; http://www.microsoft.com/sql/support;0"
+              description="Creates new column values by applying expressions to transformation input columns. Create new columns or overwrite existing ones. For example, concatenate the values from the 'first name' and 'last name' column to make a 'full name' column."
+              name="DC_Create_Mapping_Keys"
+              usesDispositions="true">
+              <inputs>
+                <input
+                  refId="Package\DFT_Clean_Employee_Data\DC_Create_Mapping_Keys.Inputs[Derived Column Input]"
+                  description="Input to the Derived Column Transformation"
+                  name="Derived Column Input">
+                  <inputColumns>
+                    <inputColumn
+                      refId="Package\DFT_Clean_Employee_Data\DC_Create_Mapping_Keys.Inputs[Derived Column Input].Columns[Gender_key]"
+                      cachedDataType="wstr"
+                      cachedLength="50"
+                      cachedName="Gender"
+                      errorOrTruncationOperation="Computation"
+                      errorRowDisposition="FailComponent"
+                      lineageId="Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Output].Columns[Gender]"
+                      name="Gender_key"
+                      truncationRowDisposition="FailComponent"
+                      usageType="readWrite">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Derived Column Expression"
+                          name="Expression">[LOWER](#{Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Output].Columns[Gender]})</property>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Derived Column Friendly Expression"
+                          expressionType="Notify"
+                          name="FriendlyExpression">LOWER(Gender_key)</property>
+                      </properties>
+                    </inputColumn>
+                    <inputColumn
+                      refId="Package\DFT_Clean_Employee_Data\DC_Create_Mapping_Keys.Inputs[Derived Column Input].Columns[Job_Role]"
+                      cachedDataType="wstr"
+                      cachedLength="50"
+                      cachedName="Job_Role"
+                      errorOrTruncationOperation="Computation"
+                      errorRowDisposition="FailComponent"
+                      lineageId="Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Output].Columns[Job_Role]"
+                      truncationRowDisposition="FailComponent"
+                      usageType="readWrite">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Derived Column Expression"
+                          name="Expression">[LOWER](#{Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Output].Columns[Job_Role]})</property>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Derived Column Friendly Expression"
+                          expressionType="Notify"
+                          name="FriendlyExpression">LOWER(Job_Role)</property>
+                      </properties>
+                    </inputColumn>
+                    <inputColumn
+                      refId="Package\DFT_Clean_Employee_Data\DC_Create_Mapping_Keys.Inputs[Derived Column Input].Columns[Industry]"
+                      cachedDataType="wstr"
+                      cachedLength="50"
+                      cachedName="Industry"
+                      errorOrTruncationOperation="Computation"
+                      errorRowDisposition="FailComponent"
+                      lineageId="Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Output].Columns[Industry]"
+                      truncationRowDisposition="FailComponent"
+                      usageType="readWrite">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Derived Column Expression"
+                          name="Expression">[LOWER](#{Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Output].Columns[Industry]})</property>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Derived Column Friendly Expression"
+                          expressionType="Notify"
+                          name="FriendlyExpression">LOWER(Industry)</property>
+                      </properties>
+                    </inputColumn>
+                    <inputColumn
+                      refId="Package\DFT_Clean_Employee_Data\DC_Create_Mapping_Keys.Inputs[Derived Column Input].Columns[Work_Location]"
+                      cachedDataType="wstr"
+                      cachedLength="50"
+                      cachedName="Work_Location"
+                      errorOrTruncationOperation="Computation"
+                      errorRowDisposition="FailComponent"
+                      lineageId="Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Output].Columns[Work_Location]"
+                      truncationRowDisposition="FailComponent"
+                      usageType="readWrite">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Derived Column Expression"
+                          name="Expression">[LOWER](#{Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Output].Columns[Work_Location]})</property>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Derived Column Friendly Expression"
+                          expressionType="Notify"
+                          name="FriendlyExpression">LOWER(Work_Location)</property>
+                      </properties>
+                    </inputColumn>
+                    <inputColumn
+                      refId="Package\DFT_Clean_Employee_Data\DC_Create_Mapping_Keys.Inputs[Derived Column Input].Columns[Stress_Level]"
+                      cachedDataType="wstr"
+                      cachedLength="50"
+                      cachedName="Stress_Level"
+                      errorOrTruncationOperation="Computation"
+                      errorRowDisposition="FailComponent"
+                      lineageId="Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Output].Columns[Stress_Level]"
+                      truncationRowDisposition="FailComponent"
+                      usageType="readWrite">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Derived Column Expression"
+                          name="Expression">[LOWER](#{Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Output].Columns[Stress_Level]})</property>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Derived Column Friendly Expression"
+                          expressionType="Notify"
+                          name="FriendlyExpression">LOWER(Stress_Level)</property>
+                      </properties>
+                    </inputColumn>
+                    <inputColumn
+                      refId="Package\DFT_Clean_Employee_Data\DC_Create_Mapping_Keys.Inputs[Derived Column Input].Columns[Mental_Health_Condition]"
+                      cachedDataType="wstr"
+                      cachedLength="50"
+                      cachedName="Mental_Health_Condition"
+                      errorOrTruncationOperation="Computation"
+                      errorRowDisposition="FailComponent"
+                      lineageId="Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Output].Columns[Mental_Health_Condition]"
+                      truncationRowDisposition="FailComponent"
+                      usageType="readWrite">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Derived Column Expression"
+                          name="Expression">[LOWER](#{Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Output].Columns[Mental_Health_Condition]})</property>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Derived Column Friendly Expression"
+                          expressionType="Notify"
+                          name="FriendlyExpression">LOWER(Mental_Health_Condition)</property>
+                      </properties>
+                    </inputColumn>
+                    <inputColumn
+                      refId="Package\DFT_Clean_Employee_Data\DC_Create_Mapping_Keys.Inputs[Derived Column Input].Columns[Access_to_Mental_Health_Resources]"
+                      cachedDataType="wstr"
+                      cachedLength="50"
+                      cachedName="Access_to_Mental_Health_Resources"
+                      errorOrTruncationOperation="Computation"
+                      errorRowDisposition="FailComponent"
+                      lineageId="Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Output].Columns[Access_to_Mental_Health_Resources]"
+                      truncationRowDisposition="FailComponent"
+                      usageType="readWrite">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Derived Column Expression"
+                          name="Expression">[LOWER](#{Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Output].Columns[Access_to_Mental_Health_Resources]})</property>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Derived Column Friendly Expression"
+                          expressionType="Notify"
+                          name="FriendlyExpression">LOWER(Access_to_Mental_Health_Resources)</property>
+                      </properties>
+                    </inputColumn>
+                    <inputColumn
+                      refId="Package\DFT_Clean_Employee_Data\DC_Create_Mapping_Keys.Inputs[Derived Column Input].Columns[Productivity_Change]"
+                      cachedDataType="wstr"
+                      cachedLength="50"
+                      cachedName="Productivity_Change"
+                      errorOrTruncationOperation="Computation"
+                      errorRowDisposition="FailComponent"
+                      lineageId="Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Output].Columns[Productivity_Change]"
+                      truncationRowDisposition="FailComponent"
+                      usageType="readWrite">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Derived Column Expression"
+                          name="Expression">[LOWER](#{Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Output].Columns[Productivity_Change]})</property>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Derived Column Friendly Expression"
+                          expressionType="Notify"
+                          name="FriendlyExpression">LOWER(Productivity_Change)</property>
+                      </properties>
+                    </inputColumn>
+                    <inputColumn
+                      refId="Package\DFT_Clean_Employee_Data\DC_Create_Mapping_Keys.Inputs[Derived Column Input].Columns[Satisfaction_with_Work]"
+                      cachedDataType="wstr"
+                      cachedLength="50"
+                      cachedName="Satisfaction_with_Work"
+                      errorOrTruncationOperation="Computation"
+                      errorRowDisposition="FailComponent"
+                      lineageId="Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Output].Columns[Satisfaction_with_Work]"
+                      truncationRowDisposition="FailComponent"
+                      usageType="readWrite">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Derived Column Expression"
+                          name="Expression">[LOWER](#{Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Output].Columns[Satisfaction_with_Work]})</property>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Derived Column Friendly Expression"
+                          expressionType="Notify"
+                          name="FriendlyExpression">LOWER(Satisfaction_with_Work)</property>
+                      </properties>
+                    </inputColumn>
+                    <inputColumn
+                      refId="Package\DFT_Clean_Employee_Data\DC_Create_Mapping_Keys.Inputs[Derived Column Input].Columns[Physical_Activity]"
+                      cachedDataType="wstr"
+                      cachedLength="50"
+                      cachedName="Physical_Activity"
+                      errorOrTruncationOperation="Computation"
+                      errorRowDisposition="FailComponent"
+                      lineageId="Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Output].Columns[Physical_Activity]"
+                      truncationRowDisposition="FailComponent"
+                      usageType="readWrite">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Derived Column Expression"
+                          name="Expression">[LOWER](#{Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Output].Columns[Physical_Activity]})</property>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Derived Column Friendly Expression"
+                          expressionType="Notify"
+                          name="FriendlyExpression">LOWER(Physical_Activity)</property>
+                      </properties>
+                    </inputColumn>
+                    <inputColumn
+                      refId="Package\DFT_Clean_Employee_Data\DC_Create_Mapping_Keys.Inputs[Derived Column Input].Columns[Sleep_Quality]"
+                      cachedDataType="wstr"
+                      cachedLength="50"
+                      cachedName="Sleep_Quality"
+                      errorOrTruncationOperation="Computation"
+                      errorRowDisposition="FailComponent"
+                      lineageId="Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Output].Columns[Sleep_Quality]"
+                      truncationRowDisposition="FailComponent"
+                      usageType="readWrite">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Derived Column Expression"
+                          name="Expression">[LOWER](#{Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Output].Columns[Sleep_Quality]})</property>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Derived Column Friendly Expression"
+                          expressionType="Notify"
+                          name="FriendlyExpression">LOWER(Sleep_Quality)</property>
+                      </properties>
+                    </inputColumn>
+                    <inputColumn
+                      refId="Package\DFT_Clean_Employee_Data\DC_Create_Mapping_Keys.Inputs[Derived Column Input].Columns[Region]"
+                      cachedDataType="wstr"
+                      cachedLength="50"
+                      cachedName="Region"
+                      errorOrTruncationOperation="Computation"
+                      errorRowDisposition="FailComponent"
+                      lineageId="Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Output].Columns[Region]"
+                      truncationRowDisposition="FailComponent"
+                      usageType="readWrite">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Derived Column Expression"
+                          name="Expression">[LOWER](#{Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Output].Columns[Region]})</property>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Derived Column Friendly Expression"
+                          expressionType="Notify"
+                          name="FriendlyExpression">LOWER(Region)</property>
+                      </properties>
+                    </inputColumn>
+                  </inputColumns>
+                  <externalMetadataColumns />
+                </input>
+              </inputs>
+              <outputs>
+                <output
+                  refId="Package\DFT_Clean_Employee_Data\DC_Create_Mapping_Keys.Outputs[Derived Column Output]"
+                  description="Default Output of the Derived Column Transformation"
+                  exclusionGroup="1"
+                  name="Derived Column Output"
+                  synchronousInputId="Package\DFT_Clean_Employee_Data\DC_Create_Mapping_Keys.Inputs[Derived Column Input]">
+                  <externalMetadataColumns />
+                </output>
+                <output
+                  refId="Package\DFT_Clean_Employee_Data\DC_Create_Mapping_Keys.Outputs[Derived Column Error Output]"
+                  description="Error Output of the Derived Column Transformation"
+                  exclusionGroup="1"
+                  isErrorOut="true"
+                  name="Derived Column Error Output"
+                  synchronousInputId="Package\DFT_Clean_Employee_Data\DC_Create_Mapping_Keys.Inputs[Derived Column Input]">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\DFT_Clean_Employee_Data\DC_Create_Mapping_Keys.Outputs[Derived Column Error Output].Columns[ErrorCode]"
+                      dataType="i4"
+                      lineageId="Package\DFT_Clean_Employee_Data\DC_Create_Mapping_Keys.Outputs[Derived Column Error Output].Columns[ErrorCode]"
+                      name="ErrorCode"
+                      specialFlags="1" />
+                    <outputColumn
+                      refId="Package\DFT_Clean_Employee_Data\DC_Create_Mapping_Keys.Outputs[Derived Column Error Output].Columns[ErrorColumn]"
+                      dataType="i4"
+                      lineageId="Package\DFT_Clean_Employee_Data\DC_Create_Mapping_Keys.Outputs[Derived Column Error Output].Columns[ErrorColumn]"
+                      name="ErrorColumn"
+                      specialFlags="2" />
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+              </outputs>
+            </component>
+            <component
+              refId="Package\DFT_Clean_Employee_Data\DC_Trim_And_Handle_Blanks"
+              componentClassID="Microsoft.DerivedColumn"
+              contactInfo="Derived Column;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved; http://www.microsoft.com/sql/support;0"
+              description="Creates new column values by applying expressions to transformation input columns. Create new columns or overwrite existing ones. For example, concatenate the values from the 'first name' and 'last name' column to make a 'full name' column."
+              name="DC_Trim_And_Handle_Blanks"
+              usesDispositions="true">
+              <inputs>
+                <input
+                  refId="Package\DFT_Clean_Employee_Data\DC_Trim_And_Handle_Blanks.Inputs[Derived Column Input]"
+                  description="Input to the Derived Column Transformation"
+                  name="Derived Column Input">
+                  <inputColumns>
+                    <inputColumn
+                      refId="Package\DFT_Clean_Employee_Data\DC_Trim_And_Handle_Blanks.Inputs[Derived Column Input].Columns[Employee_ID]"
+                      cachedDataType="wstr"
+                      cachedLength="50"
+                      cachedName="Employee_ID"
+                      errorOrTruncationOperation="Computation"
+                      errorRowDisposition="FailComponent"
+                      lineageId="Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Output].Columns[Employee_ID]"
+                      truncationRowDisposition="FailComponent"
+                      usageType="readWrite">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Derived Column Expression"
+                          name="Expression">[TRIM](#{Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Output].Columns[Employee_ID]})</property>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Derived Column Friendly Expression"
+                          expressionType="Notify"
+                          name="FriendlyExpression">TRIM(Employee_ID)</property>
+                      </properties>
+                    </inputColumn>
+                    <inputColumn
+                      refId="Package\DFT_Clean_Employee_Data\DC_Trim_And_Handle_Blanks.Inputs[Derived Column Input].Columns[Age]"
+                      cachedDataType="wstr"
+                      cachedLength="50"
+                      cachedName="Age"
+                      errorOrTruncationOperation="Computation"
+                      errorRowDisposition="FailComponent"
+                      lineageId="Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Output].Columns[Age]"
+                      truncationRowDisposition="FailComponent"
+                      usageType="readWrite">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Derived Column Expression"
+                          name="Expression">[LEN]([TRIM](#{Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Output].Columns[Age]})) == 0 ? NULL(DT_WSTR,50) : [TRIM](#{Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Output].Columns[Age]})</property>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Derived Column Friendly Expression"
+                          expressionType="Notify"
+                          name="FriendlyExpression">LEN(TRIM(Age)) == 0 ? NULL(DT_WSTR,50) : TRIM(Age)</property>
+                      </properties>
+                    </inputColumn>
+                    <inputColumn
+                      refId="Package\DFT_Clean_Employee_Data\DC_Trim_And_Handle_Blanks.Inputs[Derived Column Input].Columns[Gender]"
+                      cachedDataType="wstr"
+                      cachedLength="50"
+                      cachedName="Gender"
+                      errorOrTruncationOperation="Computation"
+                      errorRowDisposition="FailComponent"
+                      lineageId="Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Output].Columns[Gender]"
+                      truncationRowDisposition="FailComponent"
+                      usageType="readWrite">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Derived Column Expression"
+                          name="Expression">[LEN]([TRIM](#{Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Output].Columns[Gender]})) == 0 ? NULL(DT_WSTR,50) : [TRIM](#{Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Output].Columns[Gender]})</property>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Derived Column Friendly Expression"
+                          expressionType="Notify"
+                          name="FriendlyExpression">LEN(TRIM(Gender)) == 0 ? NULL(DT_WSTR,50) : TRIM(Gender)</property>
+                      </properties>
+                    </inputColumn>
+                    <inputColumn
+                      refId="Package\DFT_Clean_Employee_Data\DC_Trim_And_Handle_Blanks.Inputs[Derived Column Input].Columns[Job_Role]"
+                      cachedDataType="wstr"
+                      cachedLength="50"
+                      cachedName="Job_Role"
+                      errorOrTruncationOperation="Computation"
+                      errorRowDisposition="FailComponent"
+                      lineageId="Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Output].Columns[Job_Role]"
+                      truncationRowDisposition="FailComponent"
+                      usageType="readWrite">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Derived Column Expression"
+                          name="Expression">[LEN]([TRIM](#{Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Output].Columns[Job_Role]})) == 0 ? NULL(DT_WSTR,50) : [TRIM](#{Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Output].Columns[Job_Role]})</property>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Derived Column Friendly Expression"
+                          expressionType="Notify"
+                          name="FriendlyExpression">LEN(TRIM(Job_Role)) == 0 ? NULL(DT_WSTR,50) : TRIM(Job_Role)</property>
+                      </properties>
+                    </inputColumn>
+                    <inputColumn
+                      refId="Package\DFT_Clean_Employee_Data\DC_Trim_And_Handle_Blanks.Inputs[Derived Column Input].Columns[Industry]"
+                      cachedDataType="wstr"
+                      cachedLength="50"
+                      cachedName="Industry"
+                      errorOrTruncationOperation="Computation"
+                      errorRowDisposition="FailComponent"
+                      lineageId="Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Output].Columns[Industry]"
+                      truncationRowDisposition="FailComponent"
+                      usageType="readWrite">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Derived Column Expression"
+                          name="Expression">[LEN]([TRIM](#{Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Output].Columns[Industry]})) == 0 ? NULL(DT_WSTR,50) : [TRIM](#{Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Output].Columns[Industry]})</property>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Derived Column Friendly Expression"
+                          expressionType="Notify"
+                          name="FriendlyExpression">LEN(TRIM(Industry)) == 0 ? NULL(DT_WSTR,50) : TRIM(Industry)</property>
+                      </properties>
+                    </inputColumn>
+                    <inputColumn
+                      refId="Package\DFT_Clean_Employee_Data\DC_Trim_And_Handle_Blanks.Inputs[Derived Column Input].Columns[Years_of_Experience]"
+                      cachedDataType="wstr"
+                      cachedLength="50"
+                      cachedName="Years_of_Experience"
+                      errorOrTruncationOperation="Computation"
+                      errorRowDisposition="FailComponent"
+                      lineageId="Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Output].Columns[Years_of_Experience]"
+                      truncationRowDisposition="FailComponent"
+                      usageType="readWrite">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Derived Column Expression"
+                          name="Expression">[LEN]([TRIM](#{Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Output].Columns[Years_of_Experience]})) == 0 ? NULL(DT_WSTR,50) : [TRIM](#{Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Output].Columns[Years_of_Experience]})</property>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Derived Column Friendly Expression"
+                          expressionType="Notify"
+                          name="FriendlyExpression">LEN(TRIM(Years_of_Experience)) == 0 ? NULL(DT_WSTR,50) : TRIM(Years_of_Experience)</property>
+                      </properties>
+                    </inputColumn>
+                    <inputColumn
+                      refId="Package\DFT_Clean_Employee_Data\DC_Trim_And_Handle_Blanks.Inputs[Derived Column Input].Columns[Work_Location]"
+                      cachedDataType="wstr"
+                      cachedLength="50"
+                      cachedName="Work_Location"
+                      errorOrTruncationOperation="Computation"
+                      errorRowDisposition="FailComponent"
+                      lineageId="Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Output].Columns[Work_Location]"
+                      truncationRowDisposition="FailComponent"
+                      usageType="readWrite">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Derived Column Expression"
+                          name="Expression">[LEN]([TRIM](#{Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Output].Columns[Work_Location]})) == 0 ? NULL(DT_WSTR,50) : [TRIM](#{Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Output].Columns[Work_Location]})</property>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Derived Column Friendly Expression"
+                          expressionType="Notify"
+                          name="FriendlyExpression">LEN(TRIM(Work_Location)) == 0 ? NULL(DT_WSTR,50) : TRIM(Work_Location)</property>
+                      </properties>
+                    </inputColumn>
+                    <inputColumn
+                      refId="Package\DFT_Clean_Employee_Data\DC_Trim_And_Handle_Blanks.Inputs[Derived Column Input].Columns[Hours_Worked_Per_Week]"
+                      cachedDataType="wstr"
+                      cachedLength="50"
+                      cachedName="Hours_Worked_Per_Week"
+                      errorOrTruncationOperation="Computation"
+                      errorRowDisposition="FailComponent"
+                      lineageId="Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Output].Columns[Hours_Worked_Per_Week]"
+                      truncationRowDisposition="FailComponent"
+                      usageType="readWrite">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Derived Column Expression"
+                          name="Expression">[LEN]([TRIM](#{Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Output].Columns[Hours_Worked_Per_Week]})) == 0 ? NULL(DT_WSTR,50) : [TRIM](#{Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Output].Columns[Hours_Worked_Per_Week]})</property>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Derived Column Friendly Expression"
+                          expressionType="Notify"
+                          name="FriendlyExpression">LEN(TRIM(Hours_Worked_Per_Week)) == 0 ? NULL(DT_WSTR,50) : TRIM(Hours_Worked_Per_Week)</property>
+                      </properties>
+                    </inputColumn>
+                    <inputColumn
+                      refId="Package\DFT_Clean_Employee_Data\DC_Trim_And_Handle_Blanks.Inputs[Derived Column Input].Columns[Number_of_Virtual_Meetings]"
+                      cachedDataType="wstr"
+                      cachedLength="50"
+                      cachedName="Number_of_Virtual_Meetings"
+                      errorOrTruncationOperation="Computation"
+                      errorRowDisposition="FailComponent"
+                      lineageId="Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Output].Columns[Number_of_Virtual_Meetings]"
+                      truncationRowDisposition="FailComponent"
+                      usageType="readWrite">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Derived Column Expression"
+                          name="Expression">[LEN]([TRIM](#{Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Output].Columns[Number_of_Virtual_Meetings]})) == 0 ? NULL(DT_WSTR,50) : [TRIM](#{Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Output].Columns[Number_of_Virtual_Meetings]})</property>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Derived Column Friendly Expression"
+                          expressionType="Notify"
+                          name="FriendlyExpression">LEN(TRIM(Number_of_Virtual_Meetings)) == 0 ? NULL(DT_WSTR,50) : TRIM(Number_of_Virtual_Meetings)</property>
+                      </properties>
+                    </inputColumn>
+                    <inputColumn
+                      refId="Package\DFT_Clean_Employee_Data\DC_Trim_And_Handle_Blanks.Inputs[Derived Column Input].Columns[Work_Life_Balance_Rating]"
+                      cachedDataType="wstr"
+                      cachedLength="50"
+                      cachedName="Work_Life_Balance_Rating"
+                      errorOrTruncationOperation="Computation"
+                      errorRowDisposition="FailComponent"
+                      lineageId="Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Output].Columns[Work_Life_Balance_Rating]"
+                      truncationRowDisposition="FailComponent"
+                      usageType="readWrite">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Derived Column Expression"
+                          name="Expression">[LEN]([TRIM](#{Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Output].Columns[Work_Life_Balance_Rating]})) == 0 ? NULL(DT_WSTR,50) : [TRIM](#{Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Output].Columns[Work_Life_Balance_Rating]})</property>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Derived Column Friendly Expression"
+                          expressionType="Notify"
+                          name="FriendlyExpression">LEN(TRIM(Work_Life_Balance_Rating)) == 0 ? NULL(DT_WSTR,50) : TRIM(Work_Life_Balance_Rating)</property>
+                      </properties>
+                    </inputColumn>
+                    <inputColumn
+                      refId="Package\DFT_Clean_Employee_Data\DC_Trim_And_Handle_Blanks.Inputs[Derived Column Input].Columns[Stress_Level]"
+                      cachedDataType="wstr"
+                      cachedLength="50"
+                      cachedName="Stress_Level"
+                      errorOrTruncationOperation="Computation"
+                      errorRowDisposition="FailComponent"
+                      lineageId="Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Output].Columns[Stress_Level]"
+                      truncationRowDisposition="FailComponent"
+                      usageType="readWrite">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Derived Column Expression"
+                          name="Expression">[LEN]([TRIM](#{Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Output].Columns[Stress_Level]})) == 0 ? NULL(DT_WSTR,50) : [TRIM](#{Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Output].Columns[Stress_Level]})</property>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Derived Column Friendly Expression"
+                          expressionType="Notify"
+                          name="FriendlyExpression">LEN(TRIM(Stress_Level)) == 0 ? NULL(DT_WSTR,50) : TRIM(Stress_Level)</property>
+                      </properties>
+                    </inputColumn>
+                    <inputColumn
+                      refId="Package\DFT_Clean_Employee_Data\DC_Trim_And_Handle_Blanks.Inputs[Derived Column Input].Columns[Mental_Health_Condition]"
+                      cachedDataType="wstr"
+                      cachedLength="50"
+                      cachedName="Mental_Health_Condition"
+                      errorOrTruncationOperation="Computation"
+                      errorRowDisposition="FailComponent"
+                      lineageId="Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Output].Columns[Mental_Health_Condition]"
+                      truncationRowDisposition="FailComponent"
+                      usageType="readWrite">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Derived Column Expression"
+                          name="Expression">[LEN]([TRIM](#{Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Output].Columns[Mental_Health_Condition]})) == 0 ? NULL(DT_WSTR,50) : [TRIM](#{Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Output].Columns[Mental_Health_Condition]})</property>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Derived Column Friendly Expression"
+                          expressionType="Notify"
+                          name="FriendlyExpression">LEN(TRIM(Mental_Health_Condition)) == 0 ? NULL(DT_WSTR,50) : TRIM(Mental_Health_Condition)</property>
+                      </properties>
+                    </inputColumn>
+                    <inputColumn
+                      refId="Package\DFT_Clean_Employee_Data\DC_Trim_And_Handle_Blanks.Inputs[Derived Column Input].Columns[Access_to_Mental_Health_Resources]"
+                      cachedDataType="wstr"
+                      cachedLength="50"
+                      cachedName="Access_to_Mental_Health_Resources"
+                      errorOrTruncationOperation="Computation"
+                      errorRowDisposition="FailComponent"
+                      lineageId="Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Output].Columns[Access_to_Mental_Health_Resources]"
+                      truncationRowDisposition="FailComponent"
+                      usageType="readWrite">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Derived Column Expression"
+                          name="Expression">[LEN]([TRIM](#{Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Output].Columns[Access_to_Mental_Health_Resources]})) == 0 ? NULL(DT_WSTR,50) : [TRIM](#{Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Output].Columns[Access_to_Mental_Health_Resources]})</property>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Derived Column Friendly Expression"
+                          expressionType="Notify"
+                          name="FriendlyExpression">LEN(TRIM(Access_to_Mental_Health_Resources)) == 0 ? NULL(DT_WSTR,50) : TRIM(Access_to_Mental_Health_Resources)</property>
+                      </properties>
+                    </inputColumn>
+                    <inputColumn
+                      refId="Package\DFT_Clean_Employee_Data\DC_Trim_And_Handle_Blanks.Inputs[Derived Column Input].Columns[Productivity_Change]"
+                      cachedDataType="wstr"
+                      cachedLength="50"
+                      cachedName="Productivity_Change"
+                      errorOrTruncationOperation="Computation"
+                      errorRowDisposition="FailComponent"
+                      lineageId="Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Output].Columns[Productivity_Change]"
+                      truncationRowDisposition="FailComponent"
+                      usageType="readWrite">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Derived Column Expression"
+                          name="Expression">[LEN]([TRIM](#{Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Output].Columns[Productivity_Change]})) == 0 ? NULL(DT_WSTR,50) : [TRIM](#{Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Output].Columns[Productivity_Change]})</property>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Derived Column Friendly Expression"
+                          expressionType="Notify"
+                          name="FriendlyExpression">LEN(TRIM(Productivity_Change)) == 0 ? NULL(DT_WSTR,50) : TRIM(Productivity_Change)</property>
+                      </properties>
+                    </inputColumn>
+                    <inputColumn
+                      refId="Package\DFT_Clean_Employee_Data\DC_Trim_And_Handle_Blanks.Inputs[Derived Column Input].Columns[Social_Isolation_Rating]"
+                      cachedDataType="wstr"
+                      cachedLength="50"
+                      cachedName="Social_Isolation_Rating"
+                      errorOrTruncationOperation="Computation"
+                      errorRowDisposition="FailComponent"
+                      lineageId="Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Output].Columns[Social_Isolation_Rating]"
+                      truncationRowDisposition="FailComponent"
+                      usageType="readWrite">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Derived Column Expression"
+                          name="Expression">[LEN]([TRIM](#{Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Output].Columns[Social_Isolation_Rating]})) == 0 ? NULL(DT_WSTR,50) : [TRIM](#{Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Output].Columns[Social_Isolation_Rating]})</property>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Derived Column Friendly Expression"
+                          expressionType="Notify"
+                          name="FriendlyExpression">LEN(TRIM(Social_Isolation_Rating)) == 0 ? NULL(DT_WSTR,50) : TRIM(Social_Isolation_Rating)</property>
+                      </properties>
+                    </inputColumn>
+                    <inputColumn
+                      refId="Package\DFT_Clean_Employee_Data\DC_Trim_And_Handle_Blanks.Inputs[Derived Column Input].Columns[Satisfaction_with_Work]"
+                      cachedDataType="wstr"
+                      cachedLength="50"
+                      cachedName="Satisfaction_with_Work"
+                      errorOrTruncationOperation="Computation"
+                      errorRowDisposition="FailComponent"
+                      lineageId="Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Output].Columns[Satisfaction_with_Work]"
+                      truncationRowDisposition="FailComponent"
+                      usageType="readWrite">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Derived Column Expression"
+                          name="Expression">[LEN]([TRIM](#{Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Output].Columns[Satisfaction_with_Work]})) == 0 ? NULL(DT_WSTR,50) : [TRIM](#{Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Output].Columns[Satisfaction_with_Work]})</property>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Derived Column Friendly Expression"
+                          expressionType="Notify"
+                          name="FriendlyExpression">LEN(TRIM(Satisfaction_with_Work)) == 0 ? NULL(DT_WSTR,50) : TRIM(Satisfaction_with_Work)</property>
+                      </properties>
+                    </inputColumn>
+                    <inputColumn
+                      refId="Package\DFT_Clean_Employee_Data\DC_Trim_And_Handle_Blanks.Inputs[Derived Column Input].Columns[Physical_Activity]"
+                      cachedDataType="wstr"
+                      cachedLength="50"
+                      cachedName="Physical_Activity"
+                      errorOrTruncationOperation="Computation"
+                      errorRowDisposition="FailComponent"
+                      lineageId="Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Output].Columns[Physical_Activity]"
+                      truncationRowDisposition="FailComponent"
+                      usageType="readWrite">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Derived Column Expression"
+                          name="Expression">[LEN]([TRIM](#{Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Output].Columns[Physical_Activity]})) == 0 ? NULL(DT_WSTR,50) : [TRIM](#{Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Output].Columns[Physical_Activity]})</property>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Derived Column Friendly Expression"
+                          expressionType="Notify"
+                          name="FriendlyExpression">LEN(TRIM(Physical_Activity)) == 0 ? NULL(DT_WSTR,50) : TRIM(Physical_Activity)</property>
+                      </properties>
+                    </inputColumn>
+                    <inputColumn
+                      refId="Package\DFT_Clean_Employee_Data\DC_Trim_And_Handle_Blanks.Inputs[Derived Column Input].Columns[Sleep_Quality]"
+                      cachedDataType="wstr"
+                      cachedLength="50"
+                      cachedName="Sleep_Quality"
+                      errorOrTruncationOperation="Computation"
+                      errorRowDisposition="FailComponent"
+                      lineageId="Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Output].Columns[Sleep_Quality]"
+                      truncationRowDisposition="FailComponent"
+                      usageType="readWrite">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Derived Column Expression"
+                          name="Expression">[LEN]([TRIM](#{Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Output].Columns[Sleep_Quality]})) == 0 ? NULL(DT_WSTR,50) : [TRIM](#{Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Output].Columns[Sleep_Quality]})</property>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Derived Column Friendly Expression"
+                          expressionType="Notify"
+                          name="FriendlyExpression">LEN(TRIM(Sleep_Quality)) == 0 ? NULL(DT_WSTR,50) : TRIM(Sleep_Quality)</property>
+                      </properties>
+                    </inputColumn>
+                    <inputColumn
+                      refId="Package\DFT_Clean_Employee_Data\DC_Trim_And_Handle_Blanks.Inputs[Derived Column Input].Columns[Region]"
+                      cachedDataType="wstr"
+                      cachedLength="50"
+                      cachedName="Region"
+                      errorOrTruncationOperation="Computation"
+                      errorRowDisposition="FailComponent"
+                      lineageId="Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Output].Columns[Region]"
+                      truncationRowDisposition="FailComponent"
+                      usageType="readWrite">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Derived Column Expression"
+                          name="Expression">[LEN]([TRIM](#{Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Output].Columns[Region]})) == 0 ? NULL(DT_WSTR,50) : [TRIM](#{Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Output].Columns[Region]})</property>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Derived Column Friendly Expression"
+                          expressionType="Notify"
+                          name="FriendlyExpression">LEN(TRIM(Region)) == 0 ? NULL(DT_WSTR,50) : TRIM(Region)</property>
+                      </properties>
+                    </inputColumn>
+                    <inputColumn
+                      refId="Package\DFT_Clean_Employee_Data\DC_Trim_And_Handle_Blanks.Inputs[Derived Column Input].Columns[SourceSystem]"
+                      cachedDataType="wstr"
+                      cachedLength="10"
+                      cachedName="SourceSystem"
+                      errorOrTruncationOperation="Computation"
+                      errorRowDisposition="FailComponent"
+                      lineageId="Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Output].Columns[SourceSystem]"
+                      truncationRowDisposition="FailComponent"
+                      usageType="readWrite">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Derived Column Expression"
+                          name="Expression">[TRIM](#{Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Output].Columns[SourceSystem]})</property>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Derived Column Friendly Expression"
+                          expressionType="Notify"
+                          name="FriendlyExpression">TRIM(SourceSystem)</property>
+                      </properties>
+                    </inputColumn>
+                  </inputColumns>
+                  <externalMetadataColumns />
+                </input>
+              </inputs>
+              <outputs>
+                <output
+                  refId="Package\DFT_Clean_Employee_Data\DC_Trim_And_Handle_Blanks.Outputs[Derived Column Output]"
+                  description="Default Output of the Derived Column Transformation"
+                  exclusionGroup="1"
+                  name="Derived Column Output"
+                  synchronousInputId="Package\DFT_Clean_Employee_Data\DC_Trim_And_Handle_Blanks.Inputs[Derived Column Input]">
+                  <externalMetadataColumns />
+                </output>
+                <output
+                  refId="Package\DFT_Clean_Employee_Data\DC_Trim_And_Handle_Blanks.Outputs[Derived Column Error Output]"
+                  description="Error Output of the Derived Column Transformation"
+                  exclusionGroup="1"
+                  isErrorOut="true"
+                  name="Derived Column Error Output"
+                  synchronousInputId="Package\DFT_Clean_Employee_Data\DC_Trim_And_Handle_Blanks.Inputs[Derived Column Input]">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\DFT_Clean_Employee_Data\DC_Trim_And_Handle_Blanks.Outputs[Derived Column Error Output].Columns[ErrorCode]"
+                      dataType="i4"
+                      lineageId="Package\DFT_Clean_Employee_Data\DC_Trim_And_Handle_Blanks.Outputs[Derived Column Error Output].Columns[ErrorCode]"
+                      name="ErrorCode"
+                      specialFlags="1" />
+                    <outputColumn
+                      refId="Package\DFT_Clean_Employee_Data\DC_Trim_And_Handle_Blanks.Outputs[Derived Column Error Output].Columns[ErrorColumn]"
+                      dataType="i4"
+                      lineageId="Package\DFT_Clean_Employee_Data\DC_Trim_And_Handle_Blanks.Outputs[Derived Column Error Output].Columns[ErrorColumn]"
+                      name="ErrorColumn"
+                      specialFlags="2" />
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+              </outputs>
+            </component>
+            <component
+              refId="Package\DFT_Clean_Employee_Data\LK_Gender"
+              componentClassID="Microsoft.Lookup"
+              contactInfo="Lookup;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved; http://www.microsoft.com/sql/support;6"
+              description="Joins additional columns to the data flow by looking up values in a table. For example, join to the 'employee id' column the employees table to get 'hire date' and 'employee name'. We recommend this transformation when the lookup table can fit into memory."
+              name="LK_Gender"
+              usesDispositions="true"
+              version="6">
+              <properties>
+                <property
+                  dataType="System.String"
+                  description="Specifies the SQL statement that generates the lookup table."
+                  expressionType="Notify"
+                  name="SqlCommand"
+                  UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor, Microsoft.DataTransformationServices.Controls, Version=17.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91">SELECT
+    NormalizedValue,
+    CanonicalValue AS Gender_Canonical
+FROM ref.CategoryMapping
+WHERE ColumnName = N'Gender';</property>
+                <property
+                  dataType="System.String"
+                  description="Specifies a SQL statement that uses parameters to generate the lookup table."
+                  expressionType="Notify"
+                  name="SqlCommandParam"
+                  UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor, Microsoft.DataTransformationServices.Controls, Version=17.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91">select * from (SELECT
+    NormalizedValue,
+    CanonicalValue AS Gender_Canonical
+FROM ref.CategoryMapping
+WHERE ColumnName = N'Gender';) [refTable]
+where [refTable].[NormalizedValue] = ?</property>
+                <property
+                  dataType="System.Int32"
+                  description="Specifies the type of connection used to access the reference dataset."
+                  name="ConnectionType"
+                  typeConverter="LookupConnectionType">0</property>
+                <property
+                  dataType="System.Int32"
+                  description="Specifies the cache type of the lookup table."
+                  name="CacheType"
+                  typeConverter="CacheType">0</property>
+                <property
+                  dataType="System.Int32"
+                  description="Specifies how the Lookup transformation handles rows without matching entries in the reference data set."
+                  name="NoMatchBehavior"
+                  typeConverter="LookupNoMatchBehavior">0</property>
+                <property
+                  dataType="System.Int32"
+                  description="Specifies the percentage of the cache that is allocated for rows with no matching entries in the reference dataset."
+                  name="NoMatchCachePercentage">0</property>
+                <property
+                  dataType="System.Int32"
+                  description="Maximum Memory Usage for Reference Cache on a 32 bit platform."
+                  name="MaxMemoryUsage">25</property>
+                <property
+                  dataType="System.Int64"
+                  description="Maximum Memory Usage for Reference Cache on a 64 bit platform."
+                  name="MaxMemoryUsage64">25</property>
+                <property
+                  dataType="System.String"
+                  description="Indicates whether to reference metadata in an XML format."
+                  name="ReferenceMetadataXml">&lt;referenceMetadata&gt;&lt;referenceColumns&gt;&lt;referenceColumn name="NormalizedValue" dataType="DT_WSTR" length="100" precision="0" scale="0" codePage="0"/&gt;&lt;referenceColumn name="Gender_Canonical" dataType="DT_WSTR" length="100" precision="0" scale="0" codePage="0"/&gt;&lt;/referenceColumns&gt;&lt;/referenceMetadata&gt;</property>
+                <property
+                  containsID="true"
+                  dataType="System.String"
+                  description="Specifies the list of lineage identifiers that map to the parameters that the SQL statement in the SQLCommand property uses. Entries in the list are separated by semicolons."
+                  name="ParameterMap">#{Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Output].Columns[Gender]};</property>
+                <property
+                  dataType="System.Int32"
+                  description="Specifies the column code page to use when code page information is unavailable from the data source."
+                  name="DefaultCodePage">1252</property>
+                <property
+                  dataType="System.Boolean"
+                  description="Determines whether duplicate keys in the reference data should be treated as errors when full cache mode is used."
+                  name="TreatDuplicateKeysAsError">false</property>
+              </properties>
+              <connections>
+                <connection
+                  refId="Package\DFT_Clean_Employee_Data\LK_Gender.Connections[OleDbConnection]"
+                  connectionManagerID="Package.ConnectionManagers[CM_OLEDB_WorkplaceMentalHealthDW]"
+                  connectionManagerRefId="Package.ConnectionManagers[CM_OLEDB_WorkplaceMentalHealthDW]"
+                  description="Connection manager used to access lookup data."
+                  name="OleDbConnection" />
+              </connections>
+              <inputs>
+                <input
+                  refId="Package\DFT_Clean_Employee_Data\LK_Gender.Inputs[Lookup Input]"
+                  name="Lookup Input">
+                  <inputColumns>
+                    <inputColumn
+                      refId="Package\DFT_Clean_Employee_Data\LK_Gender.Inputs[Lookup Input].Columns[Gender]"
+                      cachedDataType="wstr"
+                      cachedLength="50"
+                      cachedName="Gender"
+                      lineageId="Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Output].Columns[Gender]">
+                      <properties>
+                        <property
+                          dataType="System.String"
+                          description="Specifies the column in the reference table that a column joins."
+                          name="JoinToReferenceColumn">NormalizedValue</property>
+                        <property
+                          dataType="System.Null"
+                          description="Specifies the column in the reference table from which a column is copied."
+                          name="CopyFromReferenceColumn" />
+                      </properties>
+                    </inputColumn>
+                  </inputColumns>
+                  <externalMetadataColumns />
+                </input>
+              </inputs>
+              <outputs>
+                <output
+                  refId="Package\DFT_Clean_Employee_Data\LK_Gender.Outputs[Lookup Match Output]"
+                  errorOrTruncationOperation="Lookup"
+                  errorRowDisposition="FailComponent"
+                  exclusionGroup="1"
+                  name="Lookup Match Output"
+                  synchronousInputId="Package\DFT_Clean_Employee_Data\LK_Gender.Inputs[Lookup Input]">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\DFT_Clean_Employee_Data\LK_Gender.Outputs[Lookup Match Output].Columns[Gender_Canonical]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Copy Column"
+                      length="100"
+                      lineageId="Package\DFT_Clean_Employee_Data\LK_Gender.Outputs[Lookup Match Output].Columns[Gender_Canonical]"
+                      name="Gender_Canonical"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.String"
+                          description="Specifies the column in the reference table from which a column is copied."
+                          name="CopyFromReferenceColumn">Gender_Canonical</property>
+                      </properties>
+                    </outputColumn>
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+                <output
+                  refId="Package\DFT_Clean_Employee_Data\LK_Gender.Outputs[Lookup No Match Output]"
+                  description="The Lookup output that handles rows with no matching entries in the reference dataset. Use this output when the NoMatchBehavior property is set to &quot;Send rows with no matching entries to the no match output.&quot;"
+                  exclusionGroup="1"
+                  name="Lookup No Match Output"
+                  synchronousInputId="Package\DFT_Clean_Employee_Data\LK_Gender.Inputs[Lookup Input]">
+                  <externalMetadataColumns />
+                </output>
+                <output
+                  refId="Package\DFT_Clean_Employee_Data\LK_Gender.Outputs[Lookup Error Output]"
+                  exclusionGroup="1"
+                  isErrorOut="true"
+                  name="Lookup Error Output"
+                  synchronousInputId="Package\DFT_Clean_Employee_Data\LK_Gender.Inputs[Lookup Input]">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\DFT_Clean_Employee_Data\LK_Gender.Outputs[Lookup Error Output].Columns[ErrorCode]"
+                      dataType="i4"
+                      lineageId="Package\DFT_Clean_Employee_Data\LK_Gender.Outputs[Lookup Error Output].Columns[ErrorCode]"
+                      name="ErrorCode"
+                      specialFlags="1" />
+                    <outputColumn
+                      refId="Package\DFT_Clean_Employee_Data\LK_Gender.Outputs[Lookup Error Output].Columns[ErrorColumn]"
+                      dataType="i4"
+                      lineageId="Package\DFT_Clean_Employee_Data\LK_Gender.Outputs[Lookup Error Output].Columns[ErrorColumn]"
+                      name="ErrorColumn"
+                      specialFlags="2" />
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+              </outputs>
+            </component>
+            <component
+              refId="Package\DFT_Clean_Employee_Data\OLE DB Source"
+              componentClassID="Microsoft.OLEDBSource"
+              contactInfo="OLE DB Source;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved; http://www.microsoft.com/sql/support;7"
+              description="OLE DB Source"
+              name="OLE DB Source"
+              usesDispositions="true"
+              version="7">
+              <properties>
+                <property
+                  dataType="System.Int32"
+                  description="The number of seconds before a command times out.  A value of 0 indicates an infinite time-out."
+                  name="CommandTimeout">0</property>
+                <property
+                  dataType="System.String"
+                  description="Specifies the name of the database object used to open a rowset."
+                  name="OpenRowset"></property>
+                <property
+                  dataType="System.String"
+                  description="Specifies the variable that contains the name of the database object used to open a rowset."
+                  name="OpenRowsetVariable"></property>
+                <property
+                  dataType="System.String"
+                  description="The SQL command to be executed."
+                  name="SqlCommand"
+                  UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor, Microsoft.DataTransformationServices.Controls, Version=17.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91">SELECT
+    RawRowID,
+    Employee_ID,
+    Age,
+    Gender,
+    Job_Role,
+    Industry,
+    Years_of_Experience,
+    Work_Location,
+    Hours_Worked_Per_Week,
+    Number_of_Virtual_Meetings,
+    Work_Life_Balance_Rating,
+    Stress_Level,
+    Mental_Health_Condition,
+    Access_to_Mental_Health_Resources,
+    Productivity_Change,
+    Social_Isolation_Rating,
+    Satisfaction_with_Work,
+    Physical_Activity,
+    Sleep_Quality,
+    Region,
+    SourceSystem
+FROM stg.Employee_Raw_Integrated;</property>
+                <property
+                  dataType="System.String"
+                  description="The variable that contains the SQL command to be executed."
+                  name="SqlCommandVariable"></property>
+                <property
+                  dataType="System.Int32"
+                  description="Specifies the column code page to use when code page information is unavailable from the data source."
+                  name="DefaultCodePage">1252</property>
+                <property
+                  dataType="System.Boolean"
+                  description="Forces the use of the DefaultCodePage property value when describing character data."
+                  name="AlwaysUseDefaultCodePage">false</property>
+                <property
+                  dataType="System.Int32"
+                  description="Specifies the mode used to access the database."
+                  name="AccessMode"
+                  typeConverter="AccessMode">2</property>
+                <property
+                  dataType="System.String"
+                  description="The mappings between the parameters in the SQL command and variables."
+                  name="ParameterMapping"></property>
+              </properties>
+              <connections>
+                <connection
+                  refId="Package\DFT_Clean_Employee_Data\OLE DB Source.Connections[OleDbConnection]"
+                  connectionManagerID="Package.ConnectionManagers[CM_OLEDB_WorkplaceMentalHealthDW]"
+                  connectionManagerRefId="Package.ConnectionManagers[CM_OLEDB_WorkplaceMentalHealthDW]"
+                  description="The OLE DB runtime connection used to access the database."
+                  name="OleDbConnection" />
+              </connections>
+              <outputs>
+                <output
+                  refId="Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Output]"
+                  name="OLE DB Source Output">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Output].Columns[RawRowID]"
+                      dataType="i8"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Output].ExternalColumns[RawRowID]"
+                      lineageId="Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Output].Columns[RawRowID]"
+                      name="RawRowID"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Output].Columns[Employee_ID]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Output].ExternalColumns[Employee_ID]"
+                      length="50"
+                      lineageId="Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Output].Columns[Employee_ID]"
+                      name="Employee_ID"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Output].Columns[Age]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Output].ExternalColumns[Age]"
+                      length="50"
+                      lineageId="Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Output].Columns[Age]"
+                      name="Age"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Output].Columns[Gender]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Output].ExternalColumns[Gender]"
+                      length="50"
+                      lineageId="Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Output].Columns[Gender]"
+                      name="Gender"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Output].Columns[Job_Role]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Output].ExternalColumns[Job_Role]"
+                      length="50"
+                      lineageId="Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Output].Columns[Job_Role]"
+                      name="Job_Role"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Output].Columns[Industry]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Output].ExternalColumns[Industry]"
+                      length="50"
+                      lineageId="Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Output].Columns[Industry]"
+                      name="Industry"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Output].Columns[Years_of_Experience]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Output].ExternalColumns[Years_of_Experience]"
+                      length="50"
+                      lineageId="Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Output].Columns[Years_of_Experience]"
+                      name="Years_of_Experience"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Output].Columns[Work_Location]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Output].ExternalColumns[Work_Location]"
+                      length="50"
+                      lineageId="Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Output].Columns[Work_Location]"
+                      name="Work_Location"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Output].Columns[Hours_Worked_Per_Week]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Output].ExternalColumns[Hours_Worked_Per_Week]"
+                      length="50"
+                      lineageId="Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Output].Columns[Hours_Worked_Per_Week]"
+                      name="Hours_Worked_Per_Week"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Output].Columns[Number_of_Virtual_Meetings]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Output].ExternalColumns[Number_of_Virtual_Meetings]"
+                      length="50"
+                      lineageId="Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Output].Columns[Number_of_Virtual_Meetings]"
+                      name="Number_of_Virtual_Meetings"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Output].Columns[Work_Life_Balance_Rating]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Output].ExternalColumns[Work_Life_Balance_Rating]"
+                      length="50"
+                      lineageId="Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Output].Columns[Work_Life_Balance_Rating]"
+                      name="Work_Life_Balance_Rating"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Output].Columns[Stress_Level]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Output].ExternalColumns[Stress_Level]"
+                      length="50"
+                      lineageId="Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Output].Columns[Stress_Level]"
+                      name="Stress_Level"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Output].Columns[Mental_Health_Condition]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Output].ExternalColumns[Mental_Health_Condition]"
+                      length="50"
+                      lineageId="Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Output].Columns[Mental_Health_Condition]"
+                      name="Mental_Health_Condition"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Output].Columns[Access_to_Mental_Health_Resources]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Output].ExternalColumns[Access_to_Mental_Health_Resources]"
+                      length="50"
+                      lineageId="Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Output].Columns[Access_to_Mental_Health_Resources]"
+                      name="Access_to_Mental_Health_Resources"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Output].Columns[Productivity_Change]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Output].ExternalColumns[Productivity_Change]"
+                      length="50"
+                      lineageId="Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Output].Columns[Productivity_Change]"
+                      name="Productivity_Change"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Output].Columns[Social_Isolation_Rating]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Output].ExternalColumns[Social_Isolation_Rating]"
+                      length="50"
+                      lineageId="Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Output].Columns[Social_Isolation_Rating]"
+                      name="Social_Isolation_Rating"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Output].Columns[Satisfaction_with_Work]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Output].ExternalColumns[Satisfaction_with_Work]"
+                      length="50"
+                      lineageId="Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Output].Columns[Satisfaction_with_Work]"
+                      name="Satisfaction_with_Work"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Output].Columns[Physical_Activity]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Output].ExternalColumns[Physical_Activity]"
+                      length="50"
+                      lineageId="Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Output].Columns[Physical_Activity]"
+                      name="Physical_Activity"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Output].Columns[Sleep_Quality]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Output].ExternalColumns[Sleep_Quality]"
+                      length="50"
+                      lineageId="Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Output].Columns[Sleep_Quality]"
+                      name="Sleep_Quality"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Output].Columns[Region]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Output].ExternalColumns[Region]"
+                      length="50"
+                      lineageId="Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Output].Columns[Region]"
+                      name="Region"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Output].Columns[SourceSystem]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Output].ExternalColumns[SourceSystem]"
+                      length="10"
+                      lineageId="Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Output].Columns[SourceSystem]"
+                      name="SourceSystem"
+                      truncationRowDisposition="FailComponent" />
+                  </outputColumns>
+                  <externalMetadataColumns
+                    isUsed="True">
+                    <externalMetadataColumn
+                      refId="Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Output].ExternalColumns[RawRowID]"
+                      dataType="i8"
+                      name="RawRowID" />
+                    <externalMetadataColumn
+                      refId="Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Output].ExternalColumns[Employee_ID]"
+                      dataType="wstr"
+                      length="50"
+                      name="Employee_ID" />
+                    <externalMetadataColumn
+                      refId="Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Output].ExternalColumns[Age]"
+                      dataType="wstr"
+                      length="50"
+                      name="Age" />
+                    <externalMetadataColumn
+                      refId="Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Output].ExternalColumns[Gender]"
+                      dataType="wstr"
+                      length="50"
+                      name="Gender" />
+                    <externalMetadataColumn
+                      refId="Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Output].ExternalColumns[Job_Role]"
+                      dataType="wstr"
+                      length="50"
+                      name="Job_Role" />
+                    <externalMetadataColumn
+                      refId="Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Output].ExternalColumns[Industry]"
+                      dataType="wstr"
+                      length="50"
+                      name="Industry" />
+                    <externalMetadataColumn
+                      refId="Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Output].ExternalColumns[Years_of_Experience]"
+                      dataType="wstr"
+                      length="50"
+                      name="Years_of_Experience" />
+                    <externalMetadataColumn
+                      refId="Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Output].ExternalColumns[Work_Location]"
+                      dataType="wstr"
+                      length="50"
+                      name="Work_Location" />
+                    <externalMetadataColumn
+                      refId="Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Output].ExternalColumns[Hours_Worked_Per_Week]"
+                      dataType="wstr"
+                      length="50"
+                      name="Hours_Worked_Per_Week" />
+                    <externalMetadataColumn
+                      refId="Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Output].ExternalColumns[Number_of_Virtual_Meetings]"
+                      dataType="wstr"
+                      length="50"
+                      name="Number_of_Virtual_Meetings" />
+                    <externalMetadataColumn
+                      refId="Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Output].ExternalColumns[Work_Life_Balance_Rating]"
+                      dataType="wstr"
+                      length="50"
+                      name="Work_Life_Balance_Rating" />
+                    <externalMetadataColumn
+                      refId="Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Output].ExternalColumns[Stress_Level]"
+                      dataType="wstr"
+                      length="50"
+                      name="Stress_Level" />
+                    <externalMetadataColumn
+                      refId="Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Output].ExternalColumns[Mental_Health_Condition]"
+                      dataType="wstr"
+                      length="50"
+                      name="Mental_Health_Condition" />
+                    <externalMetadataColumn
+                      refId="Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Output].ExternalColumns[Access_to_Mental_Health_Resources]"
+                      dataType="wstr"
+                      length="50"
+                      name="Access_to_Mental_Health_Resources" />
+                    <externalMetadataColumn
+                      refId="Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Output].ExternalColumns[Productivity_Change]"
+                      dataType="wstr"
+                      length="50"
+                      name="Productivity_Change" />
+                    <externalMetadataColumn
+                      refId="Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Output].ExternalColumns[Social_Isolation_Rating]"
+                      dataType="wstr"
+                      length="50"
+                      name="Social_Isolation_Rating" />
+                    <externalMetadataColumn
+                      refId="Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Output].ExternalColumns[Satisfaction_with_Work]"
+                      dataType="wstr"
+                      length="50"
+                      name="Satisfaction_with_Work" />
+                    <externalMetadataColumn
+                      refId="Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Output].ExternalColumns[Physical_Activity]"
+                      dataType="wstr"
+                      length="50"
+                      name="Physical_Activity" />
+                    <externalMetadataColumn
+                      refId="Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Output].ExternalColumns[Sleep_Quality]"
+                      dataType="wstr"
+                      length="50"
+                      name="Sleep_Quality" />
+                    <externalMetadataColumn
+                      refId="Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Output].ExternalColumns[Region]"
+                      dataType="wstr"
+                      length="50"
+                      name="Region" />
+                    <externalMetadataColumn
+                      refId="Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Output].ExternalColumns[SourceSystem]"
+                      dataType="wstr"
+                      length="10"
+                      name="SourceSystem" />
+                  </externalMetadataColumns>
+                </output>
+                <output
+                  refId="Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Error Output]"
+                  isErrorOut="true"
+                  name="OLE DB Source Error Output">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Error Output].Columns[RawRowID]"
+                      dataType="i8"
+                      lineageId="Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Error Output].Columns[RawRowID]"
+                      name="RawRowID" />
+                    <outputColumn
+                      refId="Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Error Output].Columns[Employee_ID]"
+                      dataType="wstr"
+                      length="50"
+                      lineageId="Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Error Output].Columns[Employee_ID]"
+                      name="Employee_ID" />
+                    <outputColumn
+                      refId="Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Error Output].Columns[Age]"
+                      dataType="wstr"
+                      length="50"
+                      lineageId="Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Error Output].Columns[Age]"
+                      name="Age" />
+                    <outputColumn
+                      refId="Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Error Output].Columns[Gender]"
+                      dataType="wstr"
+                      length="50"
+                      lineageId="Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Error Output].Columns[Gender]"
+                      name="Gender" />
+                    <outputColumn
+                      refId="Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Error Output].Columns[Job_Role]"
+                      dataType="wstr"
+                      length="50"
+                      lineageId="Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Error Output].Columns[Job_Role]"
+                      name="Job_Role" />
+                    <outputColumn
+                      refId="Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Error Output].Columns[Industry]"
+                      dataType="wstr"
+                      length="50"
+                      lineageId="Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Error Output].Columns[Industry]"
+                      name="Industry" />
+                    <outputColumn
+                      refId="Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Error Output].Columns[Years_of_Experience]"
+                      dataType="wstr"
+                      length="50"
+                      lineageId="Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Error Output].Columns[Years_of_Experience]"
+                      name="Years_of_Experience" />
+                    <outputColumn
+                      refId="Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Error Output].Columns[Work_Location]"
+                      dataType="wstr"
+                      length="50"
+                      lineageId="Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Error Output].Columns[Work_Location]"
+                      name="Work_Location" />
+                    <outputColumn
+                      refId="Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Error Output].Columns[Hours_Worked_Per_Week]"
+                      dataType="wstr"
+                      length="50"
+                      lineageId="Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Error Output].Columns[Hours_Worked_Per_Week]"
+                      name="Hours_Worked_Per_Week" />
+                    <outputColumn
+                      refId="Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Error Output].Columns[Number_of_Virtual_Meetings]"
+                      dataType="wstr"
+                      length="50"
+                      lineageId="Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Error Output].Columns[Number_of_Virtual_Meetings]"
+                      name="Number_of_Virtual_Meetings" />
+                    <outputColumn
+                      refId="Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Error Output].Columns[Work_Life_Balance_Rating]"
+                      dataType="wstr"
+                      length="50"
+                      lineageId="Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Error Output].Columns[Work_Life_Balance_Rating]"
+                      name="Work_Life_Balance_Rating" />
+                    <outputColumn
+                      refId="Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Error Output].Columns[Stress_Level]"
+                      dataType="wstr"
+                      length="50"
+                      lineageId="Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Error Output].Columns[Stress_Level]"
+                      name="Stress_Level" />
+                    <outputColumn
+                      refId="Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Error Output].Columns[Mental_Health_Condition]"
+                      dataType="wstr"
+                      length="50"
+                      lineageId="Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Error Output].Columns[Mental_Health_Condition]"
+                      name="Mental_Health_Condition" />
+                    <outputColumn
+                      refId="Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Error Output].Columns[Access_to_Mental_Health_Resources]"
+                      dataType="wstr"
+                      length="50"
+                      lineageId="Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Error Output].Columns[Access_to_Mental_Health_Resources]"
+                      name="Access_to_Mental_Health_Resources" />
+                    <outputColumn
+                      refId="Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Error Output].Columns[Productivity_Change]"
+                      dataType="wstr"
+                      length="50"
+                      lineageId="Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Error Output].Columns[Productivity_Change]"
+                      name="Productivity_Change" />
+                    <outputColumn
+                      refId="Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Error Output].Columns[Social_Isolation_Rating]"
+                      dataType="wstr"
+                      length="50"
+                      lineageId="Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Error Output].Columns[Social_Isolation_Rating]"
+                      name="Social_Isolation_Rating" />
+                    <outputColumn
+                      refId="Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Error Output].Columns[Satisfaction_with_Work]"
+                      dataType="wstr"
+                      length="50"
+                      lineageId="Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Error Output].Columns[Satisfaction_with_Work]"
+                      name="Satisfaction_with_Work" />
+                    <outputColumn
+                      refId="Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Error Output].Columns[Physical_Activity]"
+                      dataType="wstr"
+                      length="50"
+                      lineageId="Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Error Output].Columns[Physical_Activity]"
+                      name="Physical_Activity" />
+                    <outputColumn
+                      refId="Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Error Output].Columns[Sleep_Quality]"
+                      dataType="wstr"
+                      length="50"
+                      lineageId="Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Error Output].Columns[Sleep_Quality]"
+                      name="Sleep_Quality" />
+                    <outputColumn
+                      refId="Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Error Output].Columns[Region]"
+                      dataType="wstr"
+                      length="50"
+                      lineageId="Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Error Output].Columns[Region]"
+                      name="Region" />
+                    <outputColumn
+                      refId="Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Error Output].Columns[SourceSystem]"
+                      dataType="wstr"
+                      length="10"
+                      lineageId="Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Error Output].Columns[SourceSystem]"
+                      name="SourceSystem" />
+                    <outputColumn
+                      refId="Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Error Output].Columns[ErrorCode]"
+                      dataType="i4"
+                      lineageId="Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Error Output].Columns[ErrorCode]"
+                      name="ErrorCode"
+                      specialFlags="1" />
+                    <outputColumn
+                      refId="Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Error Output].Columns[ErrorColumn]"
+                      dataType="i4"
+                      lineageId="Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Error Output].Columns[ErrorColumn]"
+                      name="ErrorColumn"
+                      specialFlags="2" />
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+              </outputs>
+            </component>
+          </components>
+          <paths>
+            <path
+              refId="Package\DFT_Clean_Employee_Data.Paths[Derived Column Output]"
+              endId="Package\DFT_Clean_Employee_Data\DC_Create_Mapping_Keys.Inputs[Derived Column Input]"
+              name="Derived Column Output"
+              startId="Package\DFT_Clean_Employee_Data\DC_Trim_And_Handle_Blanks.Outputs[Derived Column Output]" />
+            <path
+              refId="Package\DFT_Clean_Employee_Data.Paths[Derived Column Output1]"
+              endId="Package\DFT_Clean_Employee_Data\LK_Gender.Inputs[Lookup Input]"
+              name="Derived Column Output"
+              startId="Package\DFT_Clean_Employee_Data\DC_Create_Mapping_Keys.Outputs[Derived Column Output]" />
+            <path
+              refId="Package\DFT_Clean_Employee_Data.Paths[OLE DB Source Output]"
+              endId="Package\DFT_Clean_Employee_Data\DC_Trim_And_Handle_Blanks.Inputs[Derived Column Input]"
+              name="OLE DB Source Output"
+              startId="Package\DFT_Clean_Employee_Data\OLE DB Source.Outputs[OLE DB Source Output]" />
+          </paths>
+        </pipeline>
+      </DTS:ObjectData>
+    </DTS:Executable>
+  </DTS:Executables>
+  <DTS:DesignTimeProperties><![CDATA[<?xml version="1.0"?>
+<!--This CDATA section contains the layout information of the package. The section includes information such as (x,y) coordinates, width, and height.-->
+<!--If you manually edit this section and make a mistake, you can delete it. -->
+<!--The package will still be able to load normally but the previous layout information will be lost and the designer will automatically re-arrange the elements on the design surface.-->
+<Objects
+  Version="8">
+  <!--Each node below will contain properties that do not affect runtime behavior.-->
+  <Package
+    design-time-name="Package">
+    <LayoutInfo>
+      <GraphLayout
+        Capacity="4" xmlns="clr-namespace:Microsoft.SqlServer.IntegrationServices.Designer.Model.Serialization;assembly=Microsoft.SqlServer.IntegrationServices.Graph">
+        <NodeLayout
+          Size="211.2,41.6"
+          Id="Package\DFT_Clean_Employee_Data"
+          TopLeft="276.333318535653,114.699999240637" />
+      </GraphLayout>
+    </LayoutInfo>
+  </Package>
+  <TaskHost
+    design-time-name="Package\DFT_Clean_Employee_Data">
+    <LayoutInfo>
+      <GraphLayout
+        Capacity="8" xmlns="clr-namespace:Microsoft.SqlServer.IntegrationServices.Designer.Model.Serialization;assembly=Microsoft.SqlServer.IntegrationServices.Graph" xmlns:mssgle="clr-namespace:Microsoft.SqlServer.Graph.LayoutEngine;assembly=Microsoft.SqlServer.Graph" xmlns:assembly="http://schemas.microsoft.com/winfx/2006/xaml">
+        <NodeLayout
+          Size="152,41.6"
+          Id="Package\DFT_Clean_Employee_Data\OLE DB Source"
+          TopLeft="320.833315803774,43.3333330319988" />
+        <NodeLayout
+          Size="220,41.6"
+          Id="Package\DFT_Clean_Employee_Data\DC_Trim_And_Handle_Blanks"
+          TopLeft="289.999984155099,136.066665720476" />
+        <EdgeLayout
+          Id="Package\DFT_Clean_Employee_Data.Paths[OLE DB Source Output]"
+          TopLeft="398.416649979436,84.9333330319988">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="0,51.1333326884773"
+              Start="0,0"
+              End="0,43.6333326884773">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,43.6333326884773" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <NodeLayout
+          Size="204.8,41.6"
+          Id="Package\DFT_Clean_Employee_Data\DC_Create_Mapping_Keys"
+          TopLeft="294.166650594109,220.999998463194" />
+        <EdgeLayout
+          Id="Package\DFT_Clean_Employee_Data.Paths[Derived Column Output]"
+          TopLeft="398.283317374604,177.666665720476">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="0,43.3333327427175"
+              Start="0,0"
+              End="0,35.8333327427175">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,35.8333327427175" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <NodeLayout
+          Size="131.2,41.6"
+          Id="Package\DFT_Clean_Employee_Data\LK_Gender"
+          TopLeft="332.499981833002,314.599997812311" />
+        <EdgeLayout
+          Id="Package\DFT_Clean_Employee_Data.Paths[Derived Column Output1]"
+          TopLeft="397.333316213556,262.599998463194">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="0,51.9999993491172"
+              Start="0,0"
+              End="0,44.4999993491172">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,44.4999993491172" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+      </GraphLayout>
+    </LayoutInfo>
+  </TaskHost>
+  <PipelineComponentMetadata
+    design-time-name="Package\DFT_Clean_Employee_Data\OLE DB Source">
+    <Properties>
+      <Property>
+        <Name>DataSourceViewID</Name>
+      </Property>
+      <Property>
+        <Name>TableInfoObjectType</Name>
+        <Value
+          type="q2:string">Table</Value>
+      </Property>
+    </Properties>
+  </PipelineComponentMetadata>
+  <PipelineComponentMetadata
+    design-time-name="Package\DFT_Clean_Employee_Data\LK_Gender">
+    <Properties>
+      <Property>
+        <Name>OverwriteParamsSQLProp</Name>
+        <Value
+          type="q2:boolean">false</Value>
+      </Property>
+      <Property>
+        <Name>UsedTableName</Name>
+        <Value
+          type="q3:string"></Value>
+      </Property>
+      <Property>
+        <Name>TableInfoObjectType</Name>
+        <Value
+          type="q4:int">0</Value>
+      </Property>
+      <Property>
+        <Name>DataSourceViewID</Name>
+      </Property>
+    </Properties>
+  </PipelineComponentMetadata>
+</Objects>]]></DTS:DesignTimeProperties>
+</DTS:Executable>

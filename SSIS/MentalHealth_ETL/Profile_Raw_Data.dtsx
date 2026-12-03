@@ -11,8 +11,8 @@
   DTS:LocaleID="1033"
   DTS:ObjectName="Profile_Raw_Data"
   DTS:PackageType="5"
-  DTS:VersionBuild="12"
-  DTS:VersionGUID="{4A4310CA-8481-40C7-911D-CF27BBBB2EF2}">
+  DTS:VersionBuild="15"
+  DTS:VersionGUID="{A2BDDAE1-AE81-4800-ABFF-10D8CE7610F4}">
   <DTS:Property
     DTS:Name="PackageFormatVersion">8</DTS:Property>
   <DTS:ConnectionManagers>
@@ -71,91 +71,84 @@
         <DataSourceID>{3A0F2C93-689C-4473-8223-2F5E8FB8DA5B}</DataSourceID>
         <Table Schema="stg" Table="Employee_Raw_Integrated" />
         <Column IsWildCard="false" ColumnName="Gender" />
-        <Option>FrequentValues</Option>
+        <Option>AllValues</Option>
         <FrequentValueThreshold>0.001</FrequentValueThreshold>
       </ColumnValueDistributionProfileRequest>
       <ColumnValueDistributionProfileRequest ID="ValueDistReq1">
         <DataSourceID>{3A0F2C93-689C-4473-8223-2F5E8FB8DA5B}</DataSourceID>
         <Table Schema="stg" Table="Employee_Raw_Integrated" />
         <Column IsWildCard="false" ColumnName="Job_Role" />
-        <Option>FrequentValues</Option>
+        <Option>AllValues</Option>
         <FrequentValueThreshold>0.001</FrequentValueThreshold>
       </ColumnValueDistributionProfileRequest>
       <ColumnValueDistributionProfileRequest ID="ValueDistReq2">
         <DataSourceID>{3A0F2C93-689C-4473-8223-2F5E8FB8DA5B}</DataSourceID>
         <Table Schema="stg" Table="Employee_Raw_Integrated" />
         <Column IsWildCard="false" ColumnName="Industry" />
-        <Option>FrequentValues</Option>
+        <Option>AllValues</Option>
         <FrequentValueThreshold>0.001</FrequentValueThreshold>
       </ColumnValueDistributionProfileRequest>
       <ColumnValueDistributionProfileRequest ID="ValueDistReq3">
         <DataSourceID>{3A0F2C93-689C-4473-8223-2F5E8FB8DA5B}</DataSourceID>
         <Table Schema="stg" Table="Employee_Raw_Integrated" />
         <Column IsWildCard="false" ColumnName="Work_Location" />
-        <Option>FrequentValues</Option>
-        <FrequentValueThreshold>0.001</FrequentValueThreshold>
-      </ColumnValueDistributionProfileRequest>
-      <ColumnValueDistributionProfileRequest ID="ValueDistReq4">
-        <DataSourceID>{3A0F2C93-689C-4473-8223-2F5E8FB8DA5B}</DataSourceID>
-        <Table Schema="stg" Table="Employee_Raw_Integrated" />
-        <Column IsWildCard="false" ColumnName="Work_Location" />
-        <Option>FrequentValues</Option>
+        <Option>AllValues</Option>
         <FrequentValueThreshold>0.001</FrequentValueThreshold>
       </ColumnValueDistributionProfileRequest>
       <ColumnValueDistributionProfileRequest ID="ValueDistReq5">
         <DataSourceID>{3A0F2C93-689C-4473-8223-2F5E8FB8DA5B}</DataSourceID>
         <Table Schema="stg" Table="Employee_Raw_Integrated" />
         <Column IsWildCard="false" ColumnName="Stress_Level" />
-        <Option>FrequentValues</Option>
+        <Option>AllValues</Option>
         <FrequentValueThreshold>0.001</FrequentValueThreshold>
       </ColumnValueDistributionProfileRequest>
       <ColumnValueDistributionProfileRequest ID="ValueDistReq6">
         <DataSourceID>{3A0F2C93-689C-4473-8223-2F5E8FB8DA5B}</DataSourceID>
         <Table Schema="stg" Table="Employee_Raw_Integrated" />
         <Column IsWildCard="false" ColumnName="Mental_Health_Condition" />
-        <Option>FrequentValues</Option>
+        <Option>AllValues</Option>
         <FrequentValueThreshold>0.001</FrequentValueThreshold>
       </ColumnValueDistributionProfileRequest>
       <ColumnValueDistributionProfileRequest ID="ValueDistReq7">
         <DataSourceID>{3A0F2C93-689C-4473-8223-2F5E8FB8DA5B}</DataSourceID>
         <Table Schema="stg" Table="Employee_Raw_Integrated" />
         <Column IsWildCard="false" ColumnName="Access_to_Mental_Health_Resources" />
-        <Option>FrequentValues</Option>
+        <Option>AllValues</Option>
         <FrequentValueThreshold>0.001</FrequentValueThreshold>
       </ColumnValueDistributionProfileRequest>
       <ColumnValueDistributionProfileRequest ID="ValueDistReq8">
         <DataSourceID>{3A0F2C93-689C-4473-8223-2F5E8FB8DA5B}</DataSourceID>
         <Table Schema="stg" Table="Employee_Raw_Integrated" />
         <Column IsWildCard="false" ColumnName="Productivity_Change" />
-        <Option>FrequentValues</Option>
+        <Option>AllValues</Option>
         <FrequentValueThreshold>0.001</FrequentValueThreshold>
       </ColumnValueDistributionProfileRequest>
       <ColumnValueDistributionProfileRequest ID="ValueDistReq9">
         <DataSourceID>{3A0F2C93-689C-4473-8223-2F5E8FB8DA5B}</DataSourceID>
         <Table Schema="stg" Table="Employee_Raw_Integrated" />
         <Column IsWildCard="false" ColumnName="Satisfaction_with_Work" />
-        <Option>FrequentValues</Option>
+        <Option>AllValues</Option>
         <FrequentValueThreshold>0.001</FrequentValueThreshold>
       </ColumnValueDistributionProfileRequest>
       <ColumnValueDistributionProfileRequest ID="ValueDistReq10">
         <DataSourceID>{3A0F2C93-689C-4473-8223-2F5E8FB8DA5B}</DataSourceID>
         <Table Schema="stg" Table="Employee_Raw_Integrated" />
         <Column IsWildCard="false" ColumnName="Physical_Activity" />
-        <Option>FrequentValues</Option>
+        <Option>AllValues</Option>
         <FrequentValueThreshold>0.001</FrequentValueThreshold>
       </ColumnValueDistributionProfileRequest>
       <ColumnValueDistributionProfileRequest ID="ValueDistReq11">
         <DataSourceID>{3A0F2C93-689C-4473-8223-2F5E8FB8DA5B}</DataSourceID>
         <Table Schema="stg" Table="Employee_Raw_Integrated" />
         <Column IsWildCard="false" ColumnName="Sleep_Quality" />
-        <Option>FrequentValues</Option>
+        <Option>AllValues</Option>
         <FrequentValueThreshold>0.001</FrequentValueThreshold>
       </ColumnValueDistributionProfileRequest>
       <ColumnValueDistributionProfileRequest ID="ValueDistReq12">
         <DataSourceID>{3A0F2C93-689C-4473-8223-2F5E8FB8DA5B}</DataSourceID>
         <Table Schema="stg" Table="Employee_Raw_Integrated" />
         <Column IsWildCard="false" ColumnName="Region" />
-        <Option>FrequentValues</Option>
+        <Option>AllValues</Option>
         <FrequentValueThreshold>0.001</FrequentValueThreshold>
       </ColumnValueDistributionProfileRequest>
       <CandidateKeyProfileRequest ID="KeyReq">
@@ -167,14 +160,14 @@
         <ThresholdSetting>None</ThresholdSetting>
         <KeyStrengthThreshold>0.95</KeyStrengthThreshold>
         <VerifyOutputInFastMode>false</VerifyOutputInFastMode>
-        <MaxNumberOfViolations>100</MaxNumberOfViolations>
+        <MaxNumberOfViolations>500</MaxNumberOfViolations>
       </CandidateKeyProfileRequest>
       <ColumnLengthDistributionProfileRequest ID="LengthDistReq">
         <DataSourceID>{3A0F2C93-689C-4473-8223-2F5E8FB8DA5B}</DataSourceID>
         <Table Schema="stg" Table="Employee_Raw_Integrated" />
         <Column IsWildCard="false" ColumnName="Employee_ID" />
         <IgnoreLeadingSpace>false</IgnoreLeadingSpace>
-        <IgnoreTrailingSpace>true</IgnoreTrailingSpace>
+        <IgnoreTrailingSpace>false</IgnoreTrailingSpace>
       </ColumnLengthDistributionProfileRequest>
       <ColumnPatternProfileRequest ID="PatternReq">
         <DataSourceID>{3A0F2C93-689C-4473-8223-2F5E8FB8DA5B}</DataSourceID>
@@ -212,7 +205,7 @@
         <NodeLayout
           Size="188.8,41.6"
           Id="Package\DPT_Profile_Raw_Data"
-          TopLeft="257.499985930821,45.9333330139186" />
+          TopLeft="223.333321130939,58.9333329235182" />
       </GraphLayout>
     </LayoutInfo>
   </Package>
