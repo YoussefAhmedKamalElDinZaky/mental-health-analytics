@@ -11,24 +11,10 @@
   DTS:LocaleID="1033"
   DTS:ObjectName="Clean_Employee_Data"
   DTS:PackageType="5"
-  DTS:VersionBuild="35"
-  DTS:VersionGUID="{EF49006D-422E-4681-9ED5-3ECB71CAD289}">
+  DTS:VersionBuild="36"
+  DTS:VersionGUID="{5177339F-23E8-4E22-BFD3-A6AEC5EB900D}">
   <DTS:Property
     DTS:Name="PackageFormatVersion">8</DTS:Property>
-  <DTS:ConnectionManagers>
-    <DTS:ConnectionManager
-      DTS:refId="Package.ConnectionManagers[CM_OLEDB_WorkplaceMentalHealthDW]"
-      DTS:CreationName="OLEDB"
-      DTS:DTSID="{E09F86B5-7E6B-400B-A9B1-F23BD02C618C}"
-      DTS:ObjectName="CM_OLEDB_WorkplaceMentalHealthDW">
-      <DTS:ObjectData>
-        <DTS:ConnectionManager
-          DTS:ConnectRetryCount="1"
-          DTS:ConnectRetryInterval="5"
-          DTS:ConnectionString="Data Source=localhost;Initial Catalog=WorkplaceMentalHealthDW;Provider=MSOLEDBSQL19.1;Integrated Security=SSPI;Auto Translate=False;Application Name=SSIS-Clean_Employee_Data-{E09F86B5-7E6B-400B-A9B1-F23BD02C618C}localhost.WorkplaceMentalHealthDW;Trust Server Certificate=True;" />
-      </DTS:ObjectData>
-    </DTS:ConnectionManager>
-  </DTS:ConnectionManagers>
   <DTS:Variables />
   <DTS:Executables>
     <DTS:Executable
@@ -1450,8 +1436,8 @@ where [refTable].[NormalizedValue] = ?</property>
               <connections>
                 <connection
                   refId="Package\DFT_Clean_Employee_Data\LK_Access_to_Resources.Connections[OleDbConnection]"
-                  connectionManagerID="Package.ConnectionManagers[CM_OLEDB_WorkplaceMentalHealthDW]"
-                  connectionManagerRefId="Package.ConnectionManagers[CM_OLEDB_WorkplaceMentalHealthDW]"
+                  connectionManagerID="{E09F86B5-7E6B-400B-A9B1-F23BD02C618C}:external"
+                  connectionManagerRefId="Project.ConnectionManagers[CM_OLEDB_WorkplaceMentalHealthDW]"
                   description="Connection manager used to access lookup data."
                   name="OleDbConnection" />
               </connections>
@@ -1616,8 +1602,8 @@ where [refTable].[NormalizedValue] = ?</property>
               <connections>
                 <connection
                   refId="Package\DFT_Clean_Employee_Data\LK_Gender.Connections[OleDbConnection]"
-                  connectionManagerID="Package.ConnectionManagers[CM_OLEDB_WorkplaceMentalHealthDW]"
-                  connectionManagerRefId="Package.ConnectionManagers[CM_OLEDB_WorkplaceMentalHealthDW]"
+                  connectionManagerID="{E09F86B5-7E6B-400B-A9B1-F23BD02C618C}:external"
+                  connectionManagerRefId="Project.ConnectionManagers[CM_OLEDB_WorkplaceMentalHealthDW]"
                   description="Connection manager used to access lookup data."
                   name="OleDbConnection" />
               </connections>
@@ -1776,8 +1762,8 @@ where [refTable].[NormalizedValue] = ?</property>
               <connections>
                 <connection
                   refId="Package\DFT_Clean_Employee_Data\LK_Industry.Connections[OleDbConnection]"
-                  connectionManagerID="Package.ConnectionManagers[CM_OLEDB_WorkplaceMentalHealthDW]"
-                  connectionManagerRefId="Package.ConnectionManagers[CM_OLEDB_WorkplaceMentalHealthDW]"
+                  connectionManagerID="{E09F86B5-7E6B-400B-A9B1-F23BD02C618C}:external"
+                  connectionManagerRefId="Project.ConnectionManagers[CM_OLEDB_WorkplaceMentalHealthDW]"
                   description="Connection manager used to access lookup data."
                   name="OleDbConnection" />
               </connections>
@@ -1936,8 +1922,8 @@ where [refTable].[NormalizedValue] = ?</property>
               <connections>
                 <connection
                   refId="Package\DFT_Clean_Employee_Data\LK_Job_Role.Connections[OleDbConnection]"
-                  connectionManagerID="Package.ConnectionManagers[CM_OLEDB_WorkplaceMentalHealthDW]"
-                  connectionManagerRefId="Package.ConnectionManagers[CM_OLEDB_WorkplaceMentalHealthDW]"
+                  connectionManagerID="{E09F86B5-7E6B-400B-A9B1-F23BD02C618C}:external"
+                  connectionManagerRefId="Project.ConnectionManagers[CM_OLEDB_WorkplaceMentalHealthDW]"
                   description="Connection manager used to access lookup data."
                   name="OleDbConnection" />
               </connections>
@@ -2096,8 +2082,8 @@ where [refTable].[NormalizedValue] = ?</property>
               <connections>
                 <connection
                   refId="Package\DFT_Clean_Employee_Data\LK_Mental_Health_Condition.Connections[OleDbConnection]"
-                  connectionManagerID="Package.ConnectionManagers[CM_OLEDB_WorkplaceMentalHealthDW]"
-                  connectionManagerRefId="Package.ConnectionManagers[CM_OLEDB_WorkplaceMentalHealthDW]"
+                  connectionManagerID="{E09F86B5-7E6B-400B-A9B1-F23BD02C618C}:external"
+                  connectionManagerRefId="Project.ConnectionManagers[CM_OLEDB_WorkplaceMentalHealthDW]"
                   description="Connection manager used to access lookup data."
                   name="OleDbConnection" />
               </connections>
@@ -2256,8 +2242,8 @@ where [refTable].[NormalizedValue] = ?</property>
               <connections>
                 <connection
                   refId="Package\DFT_Clean_Employee_Data\LK_Physical_Activity.Connections[OleDbConnection]"
-                  connectionManagerID="Package.ConnectionManagers[CM_OLEDB_WorkplaceMentalHealthDW]"
-                  connectionManagerRefId="Package.ConnectionManagers[CM_OLEDB_WorkplaceMentalHealthDW]"
+                  connectionManagerID="{E09F86B5-7E6B-400B-A9B1-F23BD02C618C}:external"
+                  connectionManagerRefId="Project.ConnectionManagers[CM_OLEDB_WorkplaceMentalHealthDW]"
                   description="Connection manager used to access lookup data."
                   name="OleDbConnection" />
               </connections>
@@ -2416,8 +2402,8 @@ where [refTable].[NormalizedValue] = ?</property>
               <connections>
                 <connection
                   refId="Package\DFT_Clean_Employee_Data\LK_Productivity_Change.Connections[OleDbConnection]"
-                  connectionManagerID="Package.ConnectionManagers[CM_OLEDB_WorkplaceMentalHealthDW]"
-                  connectionManagerRefId="Package.ConnectionManagers[CM_OLEDB_WorkplaceMentalHealthDW]"
+                  connectionManagerID="{E09F86B5-7E6B-400B-A9B1-F23BD02C618C}:external"
+                  connectionManagerRefId="Project.ConnectionManagers[CM_OLEDB_WorkplaceMentalHealthDW]"
                   description="Connection manager used to access lookup data."
                   name="OleDbConnection" />
               </connections>
@@ -2576,8 +2562,8 @@ where [refTable].[NormalizedValue] = ?</property>
               <connections>
                 <connection
                   refId="Package\DFT_Clean_Employee_Data\LK_Region.Connections[OleDbConnection]"
-                  connectionManagerID="Package.ConnectionManagers[CM_OLEDB_WorkplaceMentalHealthDW]"
-                  connectionManagerRefId="Package.ConnectionManagers[CM_OLEDB_WorkplaceMentalHealthDW]"
+                  connectionManagerID="{E09F86B5-7E6B-400B-A9B1-F23BD02C618C}:external"
+                  connectionManagerRefId="Project.ConnectionManagers[CM_OLEDB_WorkplaceMentalHealthDW]"
                   description="Connection manager used to access lookup data."
                   name="OleDbConnection" />
               </connections>
@@ -2736,8 +2722,8 @@ where [refTable].[NormalizedValue] = ?</property>
               <connections>
                 <connection
                   refId="Package\DFT_Clean_Employee_Data\LK_Satisfaction_with_Work.Connections[OleDbConnection]"
-                  connectionManagerID="Package.ConnectionManagers[CM_OLEDB_WorkplaceMentalHealthDW]"
-                  connectionManagerRefId="Package.ConnectionManagers[CM_OLEDB_WorkplaceMentalHealthDW]"
+                  connectionManagerID="{E09F86B5-7E6B-400B-A9B1-F23BD02C618C}:external"
+                  connectionManagerRefId="Project.ConnectionManagers[CM_OLEDB_WorkplaceMentalHealthDW]"
                   description="Connection manager used to access lookup data."
                   name="OleDbConnection" />
               </connections>
@@ -2896,8 +2882,8 @@ where [refTable].[NormalizedValue] = ?</property>
               <connections>
                 <connection
                   refId="Package\DFT_Clean_Employee_Data\LK_Sleep_Quality.Connections[OleDbConnection]"
-                  connectionManagerID="Package.ConnectionManagers[CM_OLEDB_WorkplaceMentalHealthDW]"
-                  connectionManagerRefId="Package.ConnectionManagers[CM_OLEDB_WorkplaceMentalHealthDW]"
+                  connectionManagerID="{E09F86B5-7E6B-400B-A9B1-F23BD02C618C}:external"
+                  connectionManagerRefId="Project.ConnectionManagers[CM_OLEDB_WorkplaceMentalHealthDW]"
                   description="Connection manager used to access lookup data."
                   name="OleDbConnection" />
               </connections>
@@ -3056,8 +3042,8 @@ where [refTable].[NormalizedValue] = ?</property>
               <connections>
                 <connection
                   refId="Package\DFT_Clean_Employee_Data\LK_Stress_Level.Connections[OleDbConnection]"
-                  connectionManagerID="Package.ConnectionManagers[CM_OLEDB_WorkplaceMentalHealthDW]"
-                  connectionManagerRefId="Package.ConnectionManagers[CM_OLEDB_WorkplaceMentalHealthDW]"
+                  connectionManagerID="{E09F86B5-7E6B-400B-A9B1-F23BD02C618C}:external"
+                  connectionManagerRefId="Project.ConnectionManagers[CM_OLEDB_WorkplaceMentalHealthDW]"
                   description="Connection manager used to access lookup data."
                   name="OleDbConnection" />
               </connections>
@@ -3216,8 +3202,8 @@ where [refTable].[NormalizedValue] = ?</property>
               <connections>
                 <connection
                   refId="Package\DFT_Clean_Employee_Data\LK_Work_Location.Connections[OleDbConnection]"
-                  connectionManagerID="Package.ConnectionManagers[CM_OLEDB_WorkplaceMentalHealthDW]"
-                  connectionManagerRefId="Package.ConnectionManagers[CM_OLEDB_WorkplaceMentalHealthDW]"
+                  connectionManagerID="{E09F86B5-7E6B-400B-A9B1-F23BD02C618C}:external"
+                  connectionManagerRefId="Project.ConnectionManagers[CM_OLEDB_WorkplaceMentalHealthDW]"
                   description="Connection manager used to access lookup data."
                   name="OleDbConnection" />
               </connections>
@@ -3379,8 +3365,8 @@ FROM stg.Employee_Raw_Integrated;</property>
               <connections>
                 <connection
                   refId="Package\DFT_Clean_Employee_Data\OLE DB Source.Connections[OleDbConnection]"
-                  connectionManagerID="Package.ConnectionManagers[CM_OLEDB_WorkplaceMentalHealthDW]"
-                  connectionManagerRefId="Package.ConnectionManagers[CM_OLEDB_WorkplaceMentalHealthDW]"
+                  connectionManagerID="{E09F86B5-7E6B-400B-A9B1-F23BD02C618C}:external"
+                  connectionManagerRefId="Project.ConnectionManagers[CM_OLEDB_WorkplaceMentalHealthDW]"
                   description="The OLE DB runtime connection used to access the database."
                   name="OleDbConnection" />
               </connections>
@@ -3913,8 +3899,8 @@ FROM stg.Employee_Raw_Integrated;</property>
               <connections>
                 <connection
                   refId="Package\DFT_Clean_Employee_Data\OLE_DST_Employee_Clean_Stage.Connections[OleDbConnection]"
-                  connectionManagerID="Package.ConnectionManagers[CM_OLEDB_WorkplaceMentalHealthDW]"
-                  connectionManagerRefId="Package.ConnectionManagers[CM_OLEDB_WorkplaceMentalHealthDW]"
+                  connectionManagerID="{E09F86B5-7E6B-400B-A9B1-F23BD02C618C}:external"
+                  connectionManagerRefId="Project.ConnectionManagers[CM_OLEDB_WorkplaceMentalHealthDW]"
                   description="The OLE DB runtime connection used to access the database."
                   name="OleDbConnection" />
               </connections>
