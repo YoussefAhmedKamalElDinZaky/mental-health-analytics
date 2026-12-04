@@ -16,7 +16,7 @@
       <SSIS:Property
         SSIS:Name="Sensitive">0</SSIS:Property>
       <SSIS:Property
-        SSIS:Name="Value">D:\GitHub\Business Intelligence\workplace-mental-health-analytics\dataset</SSIS:Property>
+        SSIS:Name="Value">C:\Users\jana1\OneDrive\المستندات\GitHub\mental-health-analytics\dataset</SSIS:Property>
       <SSIS:Property
         SSIS:Name="DataType">18</SSIS:Property>
     </SSIS:Properties>
@@ -37,7 +37,7 @@
       <SSIS:Property
         SSIS:Name="Sensitive">0</SSIS:Property>
       <SSIS:Property
-        SSIS:Name="Value">D:\GitHub\Business Intelligence\workplace-mental-health-analytics\SSIS\Schemas</SSIS:Property>
+        SSIS:Name="Value">C:\Users\jana1\OneDrive\المستندات\GitHub\mental-health-analytics\SSIS\Schemas</SSIS:Property>
       <SSIS:Property
         SSIS:Name="DataType">18</SSIS:Property>
     </SSIS:Properties>
@@ -58,7 +58,7 @@
       <SSIS:Property
         SSIS:Name="Sensitive">0</SSIS:Property>
       <SSIS:Property
-        SSIS:Name="Value">D:\GitHub\Business Intelligence\workplace-mental-health-analytics\SSIS\Output</SSIS:Property>
+        SSIS:Name="Value">C:\Users\jana1\OneDrive\المستندات\GitHub\mental-health-analytics\SSIS\Output</SSIS:Property>
       <SSIS:Property
         SSIS:Name="DataType">18</SSIS:Property>
     </SSIS:Properties>
