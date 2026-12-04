@@ -1,0 +1,87 @@
+// ================================================================
+// Workplace Mental Health Analytics - all 15 DAX measures in one go
+// HOW TO USE (Power BI Desktop):
+//  1. Create the table _Measures first (Home -> Enter data -> name it _Measures -> Load).
+//  2. Click the DAX query view icon on the left (the 4th icon, under Model view).
+//  3. Paste this whole file, then click 'Update model with changes' (top of the editor).
+//     All 15 measures are added to _Measures. Click Run to preview their values.
+//  4. Set each measure's format afterwards (see DAX_Measures.md).
+// Table names assume the 'dw ' prefix was removed after import.
+// ================================================================
+DEFINE
+    MEASURE '_Measures'[Total Employees] =
+        COUNTROWS ( FactEmployeeWellbeing )
+
+    MEASURE '_Measures'[Employees Bad MH] =
+        SUM ( FactEmployeeWellbeing[IsMentalHealthBad] )
+
+    MEASURE '_Measures'[Employees Good MH] =
+        [Total Employees] - [Employees Bad MH]
+
+    MEASURE '_Measures'[% Bad Mental Health] =
+        DIVIDE ( [Employees Bad MH], [Total Employees] )
+
+    MEASURE '_Measures'[% Good Mental Health] =
+        DIVIDE ( [Employees Good MH], [Total Employees] )
+
+    MEASURE '_Measures'[Bad MH vs Overall] =
+        [% Bad Mental Health]
+            - CALCULATE ( [% Bad Mental Health], REMOVEFILTERS () )
+
+    MEASURE '_Measures'[Avg Hours Worked] =
+        AVERAGE ( FactEmployeeWellbeing[HoursWorkedPerWeek] )
+
+    MEASURE '_Measures'[% Working Over 50 Hours] =
+        DIVIDE (
+            CALCULATE ( [Total Employees], FactEmployeeWellbeing[HoursWorkedPerWeek] > 50 ),
+            CALCULATE ( [Total Employees], NOT ISBLANK ( FactEmployeeWellbeing[HoursWorkedPerWeek] ) )
+        )
+
+    MEASURE '_Measures'[Avg Virtual Meetings] =
+        AVERAGE ( FactEmployeeWellbeing[VirtualMeetings] )
+
+    MEASURE '_Measures'[Avg Work-Life Balance] =
+        AVERAGE ( FactEmployeeWellbeing[WorkLifeBalanceRating] )
+
+    MEASURE '_Measures'[Avg Years of Experience] =
+        AVERAGE ( FactEmployeeWellbeing[YearsOfExperience] )
+
+    MEASURE '_Measures'[% High Stress] =
+        DIVIDE (
+            CALCULATE ( [Total Employees], DimStressLevel[StressLevel] = "High" ),
+            CALCULATE ( [Total Employees], DimStressLevel[StressLevel] <> "Unknown" )
+        )
+
+    MEASURE '_Measures'[% Poor Sleep] =
+        DIVIDE (
+            CALCULATE ( [Total Employees], DimSleepQuality[SleepQuality] = "Poor" ),
+            CALCULATE ( [Total Employees], DimSleepQuality[SleepQuality] <> "Unknown" )
+        )
+
+    MEASURE '_Measures'[Avg Social Isolation] =
+        AVERAGE ( FactEmployeeWellbeing[SocialIsolationRating] )
+
+    MEASURE '_Measures'[% With Resource Access] =
+        DIVIDE (
+            CALCULATE ( [Total Employees], DimResourceAccess[ResourceAccess] = "Yes" ),
+            CALCULATE ( [Total Employees], DimResourceAccess[ResourceAccess] <> "Unknown" )
+        )
+
+EVALUATE
+    ROW (
+        "Total Employees", [Total Employees],
+        "Employees Bad MH", [Employees Bad MH],
+        "Employees Good MH", [Employees Good MH],
+        "% Bad Mental Health", [% Bad Mental Health],
+        "% Good Mental Health", [% Good Mental Health],
+        "Bad MH vs Overall", [Bad MH vs Overall],
+        "Avg Hours Worked", [Avg Hours Worked],
+        "% Working Over 50 Hours", [% Working Over 50 Hours],
+        "Avg Virtual Meetings", [Avg Virtual Meetings],
+        "Avg Work-Life Balance", [Avg Work-Life Balance],
+        "Avg Years of Experience", [Avg Years of Experience],
+        "% High Stress", [% High Stress],
+        "% Poor Sleep", [% Poor Sleep],
+        "Avg Social Isolation", [Avg Social Isolation],
+        "% With Resource Access", [% With Resource Access]
+    )
