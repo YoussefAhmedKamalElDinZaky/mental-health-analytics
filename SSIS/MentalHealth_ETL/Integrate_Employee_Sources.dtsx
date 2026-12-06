@@ -11,8 +11,9 @@
   DTS:LocaleID="1033"
   DTS:ObjectName="Integrate_Employee_Sources"
   DTS:PackageType="5"
-  DTS:VersionBuild="56"
-  DTS:VersionGUID="{96895A73-9A4E-4B66-BD5D-C430AF492E61}">
+  DTS:ProtectionLevel="0"
+  DTS:VersionBuild="60"
+  DTS:VersionGUID="{AC2CEA57-ADDF-4DCA-8C17-CB3C7677200A}">
   <DTS:Property
     DTS:Name="PackageFormatVersion">8</DTS:Property>
   <DTS:ConnectionManagers>
@@ -32,7 +33,7 @@
           DTS:RowDelimiter=""
           DTS:TextQualifier="_x0022_"
           DTS:CodePage="65001"
-          DTS:ConnectionString="C:\Users\jana1\OneDrive\المستندات\GitHub\mental-health-analytics\dataset\Mental_Health_Final_.csv">
+          DTS:ConnectionString="D:\GitHub\Business Intelligence\workplace-mental-health-analytics\dataset\Mental_Health_Final_.csv">
           <DTS:FlatFileColumns>
             <DTS:FlatFileColumn
               DTS:ColumnType="Delimited"
@@ -237,7 +238,7 @@
           DTS:RowDelimiter=""
           DTS:TextQualifier="_x003C_none_x003E_"
           DTS:CodePage="65001"
-          DTS:ConnectionString="C:\Users\jana1\OneDrive\المستندات\GitHub\mental-health-analytics\dataset\Mental_Health_Text_1k.txt">
+          DTS:ConnectionString="D:\GitHub\Business Intelligence\workplace-mental-health-analytics\dataset\Mental_Health_Text_1k.txt">
           <DTS:FlatFileColumns>
             <DTS:FlatFileColumn
               DTS:ColumnType="Delimited"
@@ -3941,7 +3942,7 @@
                   dataType="System.String"
                   description="The XML data used by the XML source adapter."
                   expressionType="Notify"
-                  name="XMLData">C:\Users\jana1\OneDrive\المستندات\GitHub\mental-health-analytics\dataset\Mental_Health_XML_1k.xml</property>
+                  name="XMLData">D:\GitHub\Business Intelligence\workplace-mental-health-analytics\dataset\Mental_Health_XML_1k.xml</property>
                 <property
                   dataType="System.String"
                   description="The variable used by the XML source adapter to specify XML data."
@@ -3954,7 +3955,7 @@
                   dataType="System.String"
                   description="The XML schema definition used by the XML source adapter."
                   expressionType="Notify"
-                  name="XMLSchemaDefinition">C:\Users\jana1\OneDrive\المستندات\GitHub\mental-health-analytics\SSIS\Schemas\Mental_Health_XML_1k.xsd</property>
+                  name="XMLSchemaDefinition">D:\GitHub\Business Intelligence\workplace-mental-health-analytics\SSIS\Schemas\Mental_Health_XML_1k.xsd</property>
                 <property
                   dataType="System.Boolean"
                   description="Identifies whether or not to use inline schema."
@@ -6384,7 +6385,7 @@
         <NodeLayout
           Size="189.6,41.6"
           Id="Package\DFT_Integrate_Sources"
-          TopLeft="278.333318125871,58.9333329235183" />
+          TopLeft="116.666660292281,65.4333328783181" />
       </GraphLayout>
     </LayoutInfo>
   </Package>
@@ -6394,13 +6395,13 @@
       <GraphLayout
         Capacity="32" xmlns="clr-namespace:Microsoft.SqlServer.IntegrationServices.Designer.Model.Serialization;assembly=Microsoft.SqlServer.IntegrationServices.Graph" xmlns:mssgle="clr-namespace:Microsoft.SqlServer.Graph.LayoutEngine;assembly=Microsoft.SqlServer.Graph" xmlns:assembly="http://schemas.microsoft.com/winfx/2006/xaml">
         <NodeLayout
-          Size="120,41.6"
-          Id="Package\DFT_Integrate_Sources\Union All"
-          TopLeft="464.99999307096,371.999994456768" />
-        <NodeLayout
           Size="159.2,41.6"
           Id="Package\DFT_Integrate_Sources\DC_XML_Source"
           TopLeft="672.999989971519,133.999998003244" />
+        <NodeLayout
+          Size="123.2,41.6"
+          Id="Package\DFT_Integrate_Sources\SRC_XML"
+          TopLeft="705.714287216566,60.8823529123538" />
         <NodeLayout
           Size="181.6,41.6"
           Id="Package\DFT_Integrate_Sources\DC_CSV_Standardize"
@@ -6417,6 +6418,10 @@
           Size="181.6,41.6"
           Id="Package\DFT_Integrate_Sources\DC_XML_Standardize"
           TopLeft="661.999990135431,239.999996423721" />
+        <NodeLayout
+          Size="120,41.6"
+          Id="Package\DFT_Integrate_Sources\Union All"
+          TopLeft="464.99999307096,371.999994456768" />
         <NodeLayout
           Size="178.4,41.6"
           Id="Package\DFT_Integrate_Sources\DST_Raw_Integrated"
@@ -6491,6 +6496,40 @@
                   Capacity="5">
                   <mssgle:LineSegment
                     End="0,54.8999984502793" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package\DFT_Integrate_Sources.Paths[Employee]"
+          TopLeft="767.314287216566,102.482352912354">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="-14.7142972450474,31.5176450908902"
+              Start="0,0"
+              End="-14.7142972450474,24.0176450908902">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,11.7588225454451" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,11.7588225454451"
+                    Point2="0,15.7588225454451"
+                    Point3="-4,15.7588225454451" />
+                  <mssgle:LineSegment
+                    End="-10.7142972450474,15.7588225454451" />
+                  <mssgle:CubicBezierSegment
+                    Point1="-10.7142972450474,15.7588225454451"
+                    Point2="-14.7142972450474,15.7588225454451"
+                    Point3="-14.7142972450474,19.7588225454451" />
+                  <mssgle:LineSegment
+                    End="-14.7142972450474,24.0176450908902" />
                 </mssgle:SegmentCollection>
               </mssgle:Curve.Segments>
             </mssgle:Curve>
@@ -6647,44 +6686,6 @@
                   Capacity="5">
                   <mssgle:LineSegment
                     End="0,82.8999980330467" />
-                </mssgle:SegmentCollection>
-              </mssgle:Curve.Segments>
-            </mssgle:Curve>
-          </EdgeLayout.Curve>
-          <EdgeLayout.Labels>
-            <EdgeLabelCollection />
-          </EdgeLayout.Labels>
-        </EdgeLayout>
-        <NodeLayout
-          Size="123.2,41.6"
-          Id="Package\DFT_Integrate_Sources\SRC_XML"
-          TopLeft="705.714287216566,60.8823529123538" />
-        <EdgeLayout
-          Id="Package\DFT_Integrate_Sources.Paths[Employee]"
-          TopLeft="767.314287216566,102.482352912354">
-          <EdgeLayout.Curve>
-            <mssgle:Curve
-              StartConnector="{assembly:Null}"
-              EndConnector="-14.7142972450474,31.5176450908902"
-              Start="0,0"
-              End="-14.7142972450474,24.0176450908902">
-              <mssgle:Curve.Segments>
-                <mssgle:SegmentCollection
-                  Capacity="5">
-                  <mssgle:LineSegment
-                    End="0,11.7588225454451" />
-                  <mssgle:CubicBezierSegment
-                    Point1="0,11.7588225454451"
-                    Point2="0,15.7588225454451"
-                    Point3="-4,15.7588225454451" />
-                  <mssgle:LineSegment
-                    End="-10.7142972450474,15.7588225454451" />
-                  <mssgle:CubicBezierSegment
-                    Point1="-10.7142972450474,15.7588225454451"
-                    Point2="-14.7142972450474,15.7588225454451"
-                    Point3="-14.7142972450474,19.7588225454451" />
-                  <mssgle:LineSegment
-                    End="-14.7142972450474,24.0176450908902" />
                 </mssgle:SegmentCollection>
               </mssgle:Curve.Segments>
             </mssgle:Curve>

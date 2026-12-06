@@ -11,8 +11,9 @@
   DTS:LocaleID="3072"
   DTS:ObjectName="Package1"
   DTS:PackageType="5"
-  DTS:VersionBuild="4"
-  DTS:VersionGUID="{79B1123C-0C5F-40A8-AC01-06662585882E}">
+  DTS:ProtectionLevel="0"
+  DTS:VersionBuild="5"
+  DTS:VersionGUID="{0FDD32C2-8C9A-4036-B1FE-4B1BE37657B1}">
   <DTS:Property
     DTS:Name="PackageFormatVersion">8</DTS:Property>
   <DTS:Variables />
@@ -124,21 +125,21 @@
       <GraphLayout
         Capacity="8" xmlns="clr-namespace:Microsoft.SqlServer.IntegrationServices.Designer.Model.Serialization;assembly=Microsoft.SqlServer.IntegrationServices.Graph" xmlns:mssgle="clr-namespace:Microsoft.SqlServer.Graph.LayoutEngine;assembly=Microsoft.SqlServer.Graph" xmlns:assembly="http://schemas.microsoft.com/winfx/2006/xaml">
         <NodeLayout
-          Size="187.2,41.6"
-          Id="Package\SQL_Reset_Raw_Stage"
-          TopLeft="250.714286247991,54.2941175994679" />
+          Size="207.2,41.6"
+          Id="Package\EPT_Clean_Employee_Data"
+          TopLeft="251.428571963797,232.470588031525" />
         <NodeLayout
           Size="188.8,41.6"
           Id="Package\EPT_Integrate_Sources"
           TopLeft="242.857143374122,144.52941163802" />
         <NodeLayout
-          Size="207.2,41.6"
-          Id="Package\EPT_Clean_Employee_Data"
-          TopLeft="251.428571963797,232.470588031525" />
-        <NodeLayout
           Size="192.8,41.6"
           Id="Package\EPT_Load_Star_Schema"
           TopLeft="261.428571985084,331.117646768586" />
+        <NodeLayout
+          Size="187.2,41.6"
+          Id="Package\SQL_Reset_Raw_Stage"
+          TopLeft="250.714286247991,54.2941175994679" />
         <EdgeLayout
           Id="Package.PrecedenceConstraints[Constraint]"
           TopLeft="340.785714811056,95.8941175994679">

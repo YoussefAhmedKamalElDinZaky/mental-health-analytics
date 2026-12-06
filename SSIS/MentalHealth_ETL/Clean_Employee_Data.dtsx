@@ -11,8 +11,9 @@
   DTS:LocaleID="1033"
   DTS:ObjectName="Clean_Employee_Data"
   DTS:PackageType="5"
-  DTS:VersionBuild="36"
-  DTS:VersionGUID="{5177339F-23E8-4E22-BFD3-A6AEC5EB900D}">
+  DTS:ProtectionLevel="0"
+  DTS:VersionBuild="38"
+  DTS:VersionGUID="{803A2B44-3306-44A9-B847-7DC746B629B8}">
   <DTS:Property
     DTS:Name="PackageFormatVersion">8</DTS:Property>
   <DTS:Variables />
@@ -4202,75 +4203,75 @@ FROM stg.Employee_Raw_Integrated;</property>
               name="Derived Column Output"
               startId="Package\DFT_Clean_Employee_Data\DC_Create_Mapping_Keys.Outputs[Derived Column Output]" />
             <path
-              refId="Package\DFT_Clean_Employee_Data.Paths[Derived Column Output3]"
+              refId="Package\DFT_Clean_Employee_Data.Paths[Derived Column Output2]"
               endId="Package\DFT_Clean_Employee_Data\OLE_DST_Employee_Clean_Stage.Inputs[OLE DB Destination Input]"
               name="Derived Column Output"
               startId="Package\DFT_Clean_Employee_Data\DC_Validate_Ranges.Outputs[Derived Column Output]" />
             <path
-              refId="Package\DFT_Clean_Employee_Data.Paths[Derived Column Output2]"
+              refId="Package\DFT_Clean_Employee_Data.Paths[Derived Column Output3]"
               endId="Package\DFT_Clean_Employee_Data\DC_Validate_Ranges.Inputs[Derived Column Input]"
               name="Derived Column Output"
               startId="Package\DFT_Clean_Employee_Data\DC_Convert_Numeric.Outputs[Derived Column Output]" />
-            <path
-              refId="Package\DFT_Clean_Employee_Data.Paths[Lookup Match Output9]"
-              endId="Package\DFT_Clean_Employee_Data\LK_Stress_Level.Inputs[Lookup Input]"
-              name="Lookup Match Output"
-              startId="Package\DFT_Clean_Employee_Data\LK_Work_Location.Outputs[Lookup Match Output]" />
-            <path
-              refId="Package\DFT_Clean_Employee_Data.Paths[Lookup Match Output8]"
-              endId="Package\DFT_Clean_Employee_Data\DC_Convert_Numeric.Inputs[Derived Column Input]"
-              name="Lookup Match Output"
-              startId="Package\DFT_Clean_Employee_Data\LK_Region.Outputs[Lookup Match Output]" />
-            <path
-              refId="Package\DFT_Clean_Employee_Data.Paths[Lookup Match Output7]"
-              endId="Package\DFT_Clean_Employee_Data\LK_Region.Inputs[Lookup Input]"
-              name="Lookup Match Output"
-              startId="Package\DFT_Clean_Employee_Data\LK_Sleep_Quality.Outputs[Lookup Match Output]" />
-            <path
-              refId="Package\DFT_Clean_Employee_Data.Paths[Lookup Match Output6]"
-              endId="Package\DFT_Clean_Employee_Data\LK_Sleep_Quality.Inputs[Lookup Input]"
-              name="Lookup Match Output"
-              startId="Package\DFT_Clean_Employee_Data\LK_Physical_Activity.Outputs[Lookup Match Output]" />
-            <path
-              refId="Package\DFT_Clean_Employee_Data.Paths[Lookup Match Output5]"
-              endId="Package\DFT_Clean_Employee_Data\LK_Physical_Activity.Inputs[Lookup Input]"
-              name="Lookup Match Output"
-              startId="Package\DFT_Clean_Employee_Data\LK_Satisfaction_with_Work.Outputs[Lookup Match Output]" />
-            <path
-              refId="Package\DFT_Clean_Employee_Data.Paths[Lookup Match Output4]"
-              endId="Package\DFT_Clean_Employee_Data\LK_Satisfaction_with_Work.Inputs[Lookup Input]"
-              name="Lookup Match Output"
-              startId="Package\DFT_Clean_Employee_Data\LK_Productivity_Change.Outputs[Lookup Match Output]" />
-            <path
-              refId="Package\DFT_Clean_Employee_Data.Paths[Lookup Match Output3]"
-              endId="Package\DFT_Clean_Employee_Data\LK_Productivity_Change.Inputs[Lookup Input]"
-              name="Lookup Match Output"
-              startId="Package\DFT_Clean_Employee_Data\LK_Access_to_Resources.Outputs[Lookup Match Output]" />
-            <path
-              refId="Package\DFT_Clean_Employee_Data.Paths[Lookup Match Output2]"
-              endId="Package\DFT_Clean_Employee_Data\LK_Access_to_Resources.Inputs[Lookup Input]"
-              name="Lookup Match Output"
-              startId="Package\DFT_Clean_Employee_Data\LK_Mental_Health_Condition.Outputs[Lookup Match Output]" />
-            <path
-              refId="Package\DFT_Clean_Employee_Data.Paths[Lookup Match Output1]"
-              endId="Package\DFT_Clean_Employee_Data\LK_Mental_Health_Condition.Inputs[Lookup Input]"
-              name="Lookup Match Output"
-              startId="Package\DFT_Clean_Employee_Data\LK_Stress_Level.Outputs[Lookup Match Output]" />
-            <path
-              refId="Package\DFT_Clean_Employee_Data.Paths[Lookup Match Output]"
-              endId="Package\DFT_Clean_Employee_Data\LK_Job_Role.Inputs[Lookup Input]"
-              name="Lookup Match Output"
-              startId="Package\DFT_Clean_Employee_Data\LK_Gender.Outputs[Lookup Match Output]" />
             <path
               refId="Package\DFT_Clean_Employee_Data.Paths[Lookup Match Output10]"
               endId="Package\DFT_Clean_Employee_Data\LK_Industry.Inputs[Lookup Input]"
               name="Lookup Match Output"
               startId="Package\DFT_Clean_Employee_Data\LK_Job_Role.Outputs[Lookup Match Output]" />
             <path
+              refId="Package\DFT_Clean_Employee_Data.Paths[Lookup Match Output9]"
+              endId="Package\DFT_Clean_Employee_Data\LK_Job_Role.Inputs[Lookup Input]"
+              name="Lookup Match Output"
+              startId="Package\DFT_Clean_Employee_Data\LK_Gender.Outputs[Lookup Match Output]" />
+            <path
+              refId="Package\DFT_Clean_Employee_Data.Paths[Lookup Match Output8]"
+              endId="Package\DFT_Clean_Employee_Data\LK_Mental_Health_Condition.Inputs[Lookup Input]"
+              name="Lookup Match Output"
+              startId="Package\DFT_Clean_Employee_Data\LK_Stress_Level.Outputs[Lookup Match Output]" />
+            <path
+              refId="Package\DFT_Clean_Employee_Data.Paths[Lookup Match Output7]"
+              endId="Package\DFT_Clean_Employee_Data\LK_Access_to_Resources.Inputs[Lookup Input]"
+              name="Lookup Match Output"
+              startId="Package\DFT_Clean_Employee_Data\LK_Mental_Health_Condition.Outputs[Lookup Match Output]" />
+            <path
+              refId="Package\DFT_Clean_Employee_Data.Paths[Lookup Match Output6]"
+              endId="Package\DFT_Clean_Employee_Data\LK_Productivity_Change.Inputs[Lookup Input]"
+              name="Lookup Match Output"
+              startId="Package\DFT_Clean_Employee_Data\LK_Access_to_Resources.Outputs[Lookup Match Output]" />
+            <path
+              refId="Package\DFT_Clean_Employee_Data.Paths[Lookup Match Output4]"
+              endId="Package\DFT_Clean_Employee_Data\LK_Physical_Activity.Inputs[Lookup Input]"
+              name="Lookup Match Output"
+              startId="Package\DFT_Clean_Employee_Data\LK_Satisfaction_with_Work.Outputs[Lookup Match Output]" />
+            <path
               refId="Package\DFT_Clean_Employee_Data.Paths[Lookup Match Output11]"
               endId="Package\DFT_Clean_Employee_Data\LK_Work_Location.Inputs[Lookup Input]"
               name="Lookup Match Output"
               startId="Package\DFT_Clean_Employee_Data\LK_Industry.Outputs[Lookup Match Output]" />
+            <path
+              refId="Package\DFT_Clean_Employee_Data.Paths[Lookup Match Output3]"
+              endId="Package\DFT_Clean_Employee_Data\LK_Sleep_Quality.Inputs[Lookup Input]"
+              name="Lookup Match Output"
+              startId="Package\DFT_Clean_Employee_Data\LK_Physical_Activity.Outputs[Lookup Match Output]" />
+            <path
+              refId="Package\DFT_Clean_Employee_Data.Paths[Lookup Match Output2]"
+              endId="Package\DFT_Clean_Employee_Data\LK_Region.Inputs[Lookup Input]"
+              name="Lookup Match Output"
+              startId="Package\DFT_Clean_Employee_Data\LK_Sleep_Quality.Outputs[Lookup Match Output]" />
+            <path
+              refId="Package\DFT_Clean_Employee_Data.Paths[Lookup Match Output1]"
+              endId="Package\DFT_Clean_Employee_Data\DC_Convert_Numeric.Inputs[Derived Column Input]"
+              name="Lookup Match Output"
+              startId="Package\DFT_Clean_Employee_Data\LK_Region.Outputs[Lookup Match Output]" />
+            <path
+              refId="Package\DFT_Clean_Employee_Data.Paths[Lookup Match Output]"
+              endId="Package\DFT_Clean_Employee_Data\LK_Stress_Level.Inputs[Lookup Input]"
+              name="Lookup Match Output"
+              startId="Package\DFT_Clean_Employee_Data\LK_Work_Location.Outputs[Lookup Match Output]" />
+            <path
+              refId="Package\DFT_Clean_Employee_Data.Paths[Lookup Match Output5]"
+              endId="Package\DFT_Clean_Employee_Data\LK_Satisfaction_with_Work.Inputs[Lookup Input]"
+              name="Lookup Match Output"
+              startId="Package\DFT_Clean_Employee_Data\LK_Productivity_Change.Outputs[Lookup Match Output]" />
             <path
               refId="Package\DFT_Clean_Employee_Data.Paths[OLE DB Source Output]"
               endId="Package\DFT_Clean_Employee_Data\DC_Trim_And_Handle_Blanks.Inputs[Derived Column Input]"
@@ -4348,6 +4349,10 @@ FROM stg.Employee_Raw_Integrated;</property>
           Id="Package\DFT_Clean_Employee_Data"
           TopLeft="276.333318535653,114.699999240637" />
         <NodeLayout
+          Size="214.4,41.6"
+          Id="Package\SQL_Deduplicate_Employees"
+          TopLeft="310.000000659909,200.352941000853" />
+        <NodeLayout
           Size="197.6,41.6"
           Id="Package\SQL_Reset_Clean_Tables"
           TopLeft="289.285714901528,44.3529411375935" />
@@ -4373,10 +4378,6 @@ FROM stg.Employee_Raw_Integrated;</property>
             <EdgeLabelCollection />
           </EdgeLayout.Labels>
         </EdgeLayout>
-        <NodeLayout
-          Size="214.4,41.6"
-          Id="Package\SQL_Deduplicate_Employees"
-          TopLeft="310.000000659909,200.352941000853" />
         <EdgeLayout
           Id="Package.PrecedenceConstraints[Constraint 1]"
           TopLeft="381.933318535653,156.299999240637">
@@ -4420,35 +4421,485 @@ FROM stg.Employee_Raw_Integrated;</property>
       <GraphLayout
         Capacity="64" xmlns="clr-namespace:Microsoft.SqlServer.IntegrationServices.Designer.Model.Serialization;assembly=Microsoft.SqlServer.IntegrationServices.Graph" xmlns:mssgle="clr-namespace:Microsoft.SqlServer.Graph.LayoutEngine;assembly=Microsoft.SqlServer.Graph" xmlns:assembly="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:mssgm="clr-namespace:Microsoft.SqlServer.Graph.Model;assembly=Microsoft.SqlServer.Graph">
         <NodeLayout
+          Size="238.4,41.6"
+          Id="Package\DFT_Clean_Employee_Data\OLE_DST_Employee_Clean_Stage"
+          TopLeft="803.363067441581,118.595105682893" />
+        <NodeLayout
+          Size="204.8,41.6"
+          Id="Package\DFT_Clean_Employee_Data\DC_Create_Mapping_Keys"
+          TopLeft="52.4999971315262,184.599998716315" />
+        <NodeLayout
           Size="152,41.6"
           Id="Package\DFT_Clean_Employee_Data\OLE DB Source"
           TopLeft="320.833315803774,43.3333330319988" />
         <NodeLayout
+          Size="176,41.6"
+          Id="Package\DFT_Clean_Employee_Data\DC_Validate_Ranges"
+          TopLeft="836.10116251284,214.916673283308" />
+        <NodeLayout
+          Size="192,41.6"
+          Id="Package\DFT_Clean_Employee_Data\LK_Productivity_Change"
+          TopLeft="591.309497300073,201.023533168765" />
+        <NodeLayout
+          Size="138.4,41.6"
+          Id="Package\DFT_Clean_Employee_Data\LK_Job_Role"
+          TopLeft="80.9523838684134,350.949019342359" />
+        <NodeLayout
+          Size="196,41.6"
+          Id="Package\DFT_Clean_Employee_Data\LK_Access_to_Resources"
+          TopLeft="584.999973997475,118.054905974388" />
+        <NodeLayout
+          Size="135.2,43.2"
+          Id="Package\DFT_Clean_Employee_Data\LK_Industry"
+          TopLeft="367.738081876637,353.874510190792" />
+        <NodeLayout
+          Size="154.4,41.6"
+          Id="Package\DFT_Clean_Employee_Data\LK_Stress_Level"
+          TopLeft="361.904749145855,200.988237727412" />
+        <NodeLayout
+          Size="128,41.6"
+          Id="Package\DFT_Clean_Employee_Data\LK_Region"
+          TopLeft="840.505914445566,417.828435505678" />
+        <NodeLayout
+          Size="213.6,41.6"
+          Id="Package\DFT_Clean_Employee_Data\LK_Mental_Health_Condition"
+          TopLeft="340.238081960013,117.439219276142" />
+        <NodeLayout
           Size="129.6,41.6"
           Id="Package\DFT_Clean_Employee_Data\LK_Gender"
-          TopLeft="332.499981833002,314.599997812311" />
+          TopLeft="106.666660838657,268.666664798392" />
+        <NodeLayout
+          Size="160,41.6"
+          Id="Package\DFT_Clean_Employee_Data\LK_Sleep_Quality"
+          TopLeft="589.166641571812,426.54118020293" />
+        <NodeLayout
+          Size="165.6,41.6"
+          Id="Package\DFT_Clean_Employee_Data\LK_Work_Location"
+          TopLeft="350.714273120778,277.047060334793" />
+        <NodeLayout
+          Size="205.6,41.6"
+          Id="Package\DFT_Clean_Employee_Data\LK_Satisfaction_with_Work"
+          TopLeft="580.833307274634,274.776474265488" />
+        <NodeLayout
+          Size="172.8,41.6"
+          Id="Package\DFT_Clean_Employee_Data\LK_Physical_Activity"
+          TopLeft="582.26187955774,355.670591813451" />
+        <NodeLayout
+          Size="179.2,41.6"
+          Id="Package\DFT_Clean_Employee_Data\DC_Convert_Numeric"
+          TopLeft="832.886876933628,308.860789627993" />
         <NodeLayout
           Size="220,41.6"
           Id="Package\DFT_Clean_Employee_Data\DC_Trim_And_Handle_Blanks"
-          TopLeft="289.999984155099,136.066665720476" />
-        <NodeLayout
-          Size="204.8,41.6"
-          Id="Package\DFT_Clean_Employee_Data\DC_Create_Mapping_Keys"
-          TopLeft="294.166650594109,220.999998463194" />
+          TopLeft="29.999998360872,110.066665901277" />
         <EdgeLayout
-          Id="Package\DFT_Clean_Employee_Data.Paths[OLE DB Source Output]"
-          TopLeft="398.416649979436,84.9333330319988">
+          Id="Package\DFT_Clean_Employee_Data.Paths[Lookup Match Output11]"
+          TopLeft="435.338081876637,353.874510190792">
           <EdgeLayout.Curve>
             <mssgle:Curve
               StartConnector="{assembly:Null}"
-              EndConnector="0,51.1333326884773"
+              EndConnector="24.4428579108073,-35.2274498559996"
               Start="0,0"
-              End="0,43.6333326884773">
+              End="24.4428579108073,-27.7274498559996">
               <mssgle:Curve.Segments>
                 <mssgle:SegmentCollection
                   Capacity="5">
                   <mssgle:LineSegment
-                    End="0,43.6333326884773" />
+                    End="0,-16.9342070436132" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,-16.9342070436132"
+                    Point2="0,-20.9342070436132"
+                    Point3="4,-20.9342070436132" />
+                  <mssgle:LineSegment
+                    End="20.4428579108073,-20.9342070436132" />
+                  <mssgle:CubicBezierSegment
+                    Point1="20.4428579108073,-20.9342070436132"
+                    Point2="24.4428579108073,-20.9342070436132"
+                    Point3="24.4428579108073,-24.9342070436132" />
+                  <mssgle:LineSegment
+                    End="24.4428579108073,-27.7274498559996" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <mssgm:EdgeLabel
+              BoundingBox="-35.9699577633463,-15.9342070436132,96.3827734375,11.609375"
+              RelativePosition="Any" />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package\DFT_Clean_Employee_Data.Paths[Lookup Match Output10]"
+          TopLeft="219.352383868413,373.611764766576">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="148.385698008223,0"
+              Start="0,0"
+              End="140.885698008223,0">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="140.885698008223,0" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <mssgm:EdgeLabel
+              BoundingBox="22.2514622853617,5,96.3827734375,11.609375"
+              RelativePosition="Any" />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package\DFT_Clean_Employee_Data.Paths[Lookup Match Output9]"
+          TopLeft="171.466660838657,310.266664798392">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="-21.314276970244,40.6823545439669"
+              Start="0,0"
+              End="-21.314276970244,33.1823545439669">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,16.3411772719834" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,16.3411772719834"
+                    Point2="0,20.3411772719834"
+                    Point3="-4,20.3411772719834" />
+                  <mssgle:LineSegment
+                    End="-17.314276970244,20.3411772719834" />
+                  <mssgle:CubicBezierSegment
+                    Point1="-17.314276970244,20.3411772719834"
+                    Point2="-21.314276970244,20.3411772719834"
+                    Point3="-21.314276970244,24.3411772719834" />
+                  <mssgle:LineSegment
+                    End="-21.314276970244,33.1823545439669" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <mssgm:EdgeLabel
+              BoundingBox="-58.848525203872,25.3411772719834,96.3827734375,11.609375"
+              RelativePosition="Any" />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package\DFT_Clean_Employee_Data.Paths[Lookup Match Output8]"
+          TopLeft="439.104749145855,200.988237727412">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="42.1999994808247,-41.9490184512697"
+              Start="0,0"
+              End="42.1999994808247,-34.4490184512697">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,-20.9822779029494" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,-20.9822779029494"
+                    Point2="0,-24.9822779029494"
+                    Point3="4,-24.9822779029494" />
+                  <mssgle:LineSegment
+                    End="38.1999994808247,-24.9822779029494" />
+                  <mssgle:CubicBezierSegment
+                    Point1="38.1999994808247,-24.9822779029494"
+                    Point2="42.1999994808247,-24.9822779029494"
+                    Point3="42.1999994808247,-28.9822779029494" />
+                  <mssgle:LineSegment
+                    End="42.1999994808247,-34.4490184512697" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <mssgm:EdgeLabel
+              BoundingBox="-27.0913869783377,-19.9822779029494,96.3827734375,11.609375"
+              RelativePosition="Any" />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package\DFT_Clean_Employee_Data.Paths[Lookup Match Output7]"
+          TopLeft="553.838081960013,138.547062625265">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="31.1618920374627,0"
+              Start="0,0"
+              End="23.6618920374627,0">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="23.6618920374627,0" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <mssgm:EdgeLabel
+              BoundingBox="-36.3604407000186,5,96.3827734375,11.609375"
+              RelativePosition="Any" />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package\DFT_Clean_Employee_Data.Paths[Lookup Match Output6]"
+          TopLeft="685.154735648774,159.654905974388">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="0,41.3686271943766"
+              Start="0,0"
+              End="0,33.8686271943766">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,33.8686271943766" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <mssgm:EdgeLabel
+              BoundingBox="-48.19138671875,11.1296260971883,96.3827734375,11.609375"
+              RelativePosition="Any" />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package\DFT_Clean_Employee_Data.Paths[Lookup Match Output5]"
+          TopLeft="685.471402287353,242.623533168765">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="0,32.152941096723"
+              Start="0,0"
+              End="0,24.652941096723">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,24.652941096723" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <mssgm:EdgeLabel
+              BoundingBox="-48.19138671875,6.5217830483615,96.3827734375,11.609375"
+              RelativePosition="Any" />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package\DFT_Clean_Employee_Data.Paths[Lookup Match Output4]"
+          TopLeft="683.633307274633,316.376474265488">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="-14.971427716893,39.2941175479634"
+              Start="0,0"
+              End="-14.971427716893,31.7941175479634">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,15.6470587739817" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,15.6470587739817"
+                    Point2="0,19.6470587739817"
+                    Point3="-4,19.6470587739817" />
+                  <mssgle:LineSegment
+                    End="-10.971427716893,19.6470587739817" />
+                  <mssgle:CubicBezierSegment
+                    Point1="-10.971427716893,19.6470587739817"
+                    Point2="-14.971427716893,19.6470587739817"
+                    Point3="-14.971427716893,23.6470587739817" />
+                  <mssgle:LineSegment
+                    End="-14.971427716893,31.7941175479634" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <mssgm:EdgeLabel
+              BoundingBox="-55.6771005771965,24.6470587739817,96.3827734375,11.609375"
+              RelativePosition="Any" />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package\DFT_Clean_Employee_Data.Paths[Lookup Match Output3]"
+          TopLeft="668.914260564776,397.270591813451">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="0,29.2705883894789"
+              Start="0,0"
+              End="0,21.7705883894789">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,21.7705883894789" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <mssgm:EdgeLabel
+              BoundingBox="-48.19138671875,5.08060669473946,96.3827734375,11.609375"
+              RelativePosition="Any" />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package\DFT_Clean_Employee_Data.Paths[Lookup Match Output2]"
+          TopLeft="749.166641571812,447.34118020293">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="91.3392728737549,-8.71274469725188"
+              Start="0,0"
+              End="83.8392728737549,-8.71274469725188">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="41.6696364368775,0" />
+                  <mssgle:CubicBezierSegment
+                    Point1="41.6696364368775,0"
+                    Point2="45.6696364368775,0"
+                    Point3="45.6696364368775,-4" />
+                  <mssgle:LineSegment
+                    End="45.6696364368775,-4.71274469725188" />
+                  <mssgle:CubicBezierSegment
+                    Point1="45.6696364368775,-4.71274469725188"
+                    Point2="45.6696364368775,-8.71274469725188"
+                    Point3="49.6696364368775,-8.71274469725188" />
+                  <mssgle:LineSegment
+                    End="83.8392728737549,-8.71274469725188" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <mssgm:EdgeLabel
+              BoundingBox="-2.52175028187255,1,96.3827734375,11.609375"
+              RelativePosition="Any" />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package\DFT_Clean_Employee_Data.Paths[Lookup Match Output1]"
+          TopLeft="904.505914445566,417.828435505678">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="17.980962488062,-67.3676458776854"
+              Start="0,0"
+              End="17.980962488062,-59.8676458776854">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,-29.6838229388427" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,-29.6838229388427"
+                    Point2="0,-33.6838229388427"
+                    Point3="4,-33.6838229388427" />
+                  <mssgle:LineSegment
+                    End="13.980962488062,-33.6838229388427" />
+                  <mssgle:CubicBezierSegment
+                    Point1="13.980962488062,-33.6838229388427"
+                    Point2="17.980962488062,-33.6838229388427"
+                    Point3="17.980962488062,-37.6838229388427" />
+                  <mssgle:LineSegment
+                    End="17.980962488062,-59.8676458776854" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <mssgm:EdgeLabel
+              BoundingBox="-39.200905474719,-28.6838229388427,96.3827734375,11.609375"
+              RelativePosition="Any" />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package\DFT_Clean_Employee_Data.Paths[Lookup Match Output]"
+          TopLeft="433.514273120778,277.047060334793">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="29.990476025077,-34.4588226073811"
+              Start="0,0"
+              End="29.990476025077,-26.9588226073811">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,-16.4632392714601" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,-16.4632392714601"
+                    Point2="0,-20.4632392714601"
+                    Point3="4,-20.4632392714601" />
+                  <mssgle:LineSegment
+                    End="25.990476025077,-20.4632392714601" />
+                  <mssgle:CubicBezierSegment
+                    Point1="25.990476025077,-20.4632392714601"
+                    Point2="29.990476025077,-20.4632392714601"
+                    Point3="29.990476025077,-24.4632392714601" />
+                  <mssgle:LineSegment
+                    End="29.990476025077,-26.9588226073811" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <mssgm:EdgeLabel
+              BoundingBox="-33.1961487062115,-15.4632392714601,96.3827734375,11.609375"
+              RelativePosition="Any" />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package\DFT_Clean_Employee_Data.Paths[Derived Column Output3]"
+          TopLeft="923.294019723234,308.860789627993">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="0,-52.3441163446848"
+              Start="0,0"
+              End="0,-44.8441163446848">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,-44.8441163446848" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package\DFT_Clean_Employee_Data.Paths[Derived Column Output2]"
+          TopLeft="923.332114977211,214.916673283308">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="0,-54.7215676004149"
+              Start="0,0"
+              End="0,-47.2215676004149">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,-47.2215676004149" />
                 </mssgle:SegmentCollection>
               </mssgle:Curve.Segments>
             </mssgle:Curve>
@@ -4459,18 +4910,30 @@ FROM stg.Employee_Raw_Integrated;</property>
         </EdgeLayout>
         <EdgeLayout
           Id="Package\DFT_Clean_Employee_Data.Paths[Derived Column Output1]"
-          TopLeft="396.933316213555,262.599998463194">
+          TopLeft="154.899997131526,226.199998716315">
           <EdgeLayout.Curve>
             <mssgle:Curve
               StartConnector="{assembly:Null}"
-              EndConnector="0,51.999999349117"
+              EndConnector="16.5666637071312,42.4666660820772"
               Start="0,0"
-              End="0,44.499999349117">
+              End="16.5666637071312,34.9666660820772">
               <mssgle:Curve.Segments>
                 <mssgle:SegmentCollection
                   Capacity="5">
                   <mssgle:LineSegment
-                    End="0,44.499999349117" />
+                    End="0,17.2333330410386" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,17.2333330410386"
+                    Point2="0,21.2333330410386"
+                    Point3="4,21.2333330410386" />
+                  <mssgle:LineSegment
+                    End="12.5666637071312,21.2333330410386" />
+                  <mssgle:CubicBezierSegment
+                    Point1="12.5666637071312,21.2333330410386"
+                    Point2="16.5666637071312,21.2333330410386"
+                    Point3="16.5666637071312,25.2333330410386" />
+                  <mssgle:LineSegment
+                    End="16.5666637071312,34.9666660820772" />
                 </mssgle:SegmentCollection>
               </mssgle:Curve.Segments>
             </mssgle:Curve>
@@ -4481,18 +4944,30 @@ FROM stg.Employee_Raw_Integrated;</property>
         </EdgeLayout>
         <EdgeLayout
           Id="Package\DFT_Clean_Employee_Data.Paths[Derived Column Output]"
-          TopLeft="398.283317374604,177.666665720476">
+          TopLeft="139.999998360872,151.666665901277">
           <EdgeLayout.Curve>
             <mssgle:Curve
               StartConnector="{assembly:Null}"
-              EndConnector="0,43.3333327427175"
+              EndConnector="14.8999987706542,32.9333328150383"
               Start="0,0"
-              End="0,35.8333327427175">
+              End="14.8999987706542,25.4333328150383">
               <mssgle:Curve.Segments>
                 <mssgle:SegmentCollection
                   Capacity="5">
                   <mssgle:LineSegment
-                    End="0,35.8333327427175" />
+                    End="0,12.4666664075191" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,12.4666664075191"
+                    Point2="0,16.4666664075191"
+                    Point3="4,16.4666664075191" />
+                  <mssgle:LineSegment
+                    End="10.8999987706542,16.4666664075191" />
+                  <mssgle:CubicBezierSegment
+                    Point1="10.8999987706542,16.4666664075191"
+                    Point2="14.8999987706542,16.4666664075191"
+                    Point3="14.8999987706542,20.4666664075191" />
+                  <mssgle:LineSegment
+                    End="14.8999987706542,25.4333328150383" />
                 </mssgle:SegmentCollection>
               </mssgle:Curve.Segments>
             </mssgle:Curve>
@@ -4501,688 +4976,43 @@ FROM stg.Employee_Raw_Integrated;</property>
             <EdgeLabelCollection />
           </EdgeLayout.Labels>
         </EdgeLayout>
-        <NodeLayout
-          Size="138.4,41.6"
-          Id="Package\DFT_Clean_Employee_Data\LK_Job_Role"
-          TopLeft="129.28571456093,357.882352627479" />
         <EdgeLayout
-          Id="Package\DFT_Clean_Employee_Data.Paths[Lookup Match Output]"
-          TopLeft="332.499981833002,335.399997812311">
+          Id="Package\DFT_Clean_Employee_Data.Paths[OLE DB Source Output]"
+          TopLeft="396.833315803774,84.9333330319988">
           <EdgeLayout.Curve>
             <mssgle:Curve
               StartConnector="{assembly:Null}"
-              EndConnector="-64.8142672720722,43.2823548151677"
+              EndConnector="-256.833317442902,25.133332869278"
               Start="0,0"
-              End="-57.3142672720722,43.2823548151677">
+              End="-256.833317442902,17.633332869278">
               <mssgle:Curve.Segments>
                 <mssgle:SegmentCollection
                   Capacity="5">
                   <mssgle:LineSegment
-                    End="-28.4071336360361,0" />
+                    End="0,8.56666643463898" />
                   <mssgle:CubicBezierSegment
-                    Point1="-28.4071336360361,0"
-                    Point2="-32.4071336360361,0"
-                    Point3="-32.4071336360361,4" />
+                    Point1="0,8.56666643463898"
+                    Point2="0,12.566666434639"
+                    Point3="-4,12.566666434639" />
                   <mssgle:LineSegment
-                    End="-32.4071336360361,39.2823548151677" />
+                    End="-252.833317442902,12.566666434639" />
                   <mssgle:CubicBezierSegment
-                    Point1="-32.4071336360361,39.2823548151677"
-                    Point2="-32.4071336360361,43.2823548151677"
-                    Point3="-36.4071336360361,43.2823548151677" />
+                    Point1="-252.833317442902,12.566666434639"
+                    Point2="-256.833317442902,12.566666434639"
+                    Point3="-256.833317442902,16.566666434639" />
                   <mssgle:LineSegment
-                    End="-57.3142672720722,43.2823548151677" />
-                </mssgle:SegmentCollection>
-              </mssgle:Curve.Segments>
-            </mssgle:Curve>
-          </EdgeLayout.Curve>
-          <EdgeLayout.Labels>
-            <mssgm:EdgeLabel
-              BoundingBox="-80.5985203547861,-17.609375,96.3827734375,11.609375"
-              RelativePosition="Any" />
-          </EdgeLayout.Labels>
-        </EdgeLayout>
-        <NodeLayout
-          Size="154.4,41.6"
-          Id="Package\DFT_Clean_Employee_Data\LK_Stress_Level"
-          TopLeft="123.57142883448,572.788235141961" />
-        <NodeLayout
-          Size="213.6,41.6"
-          Id="Package\DFT_Clean_Employee_Data\LK_Mental_Health_Condition"
-          TopLeft="93.5714287706176,638.305882320767" />
-        <EdgeLayout
-          Id="Package\DFT_Clean_Employee_Data.Paths[Lookup Match Output1]"
-          TopLeft="200.571428802549,614.388235141961">
-          <EdgeLayout.Curve>
-            <mssgle:Curve
-              StartConnector="{assembly:Null}"
-              EndConnector="0,23.9176471788063"
-              Start="0,0"
-              End="0,16.4176471788063">
-              <mssgle:Curve.Segments>
-                <mssgle:SegmentCollection
-                  Capacity="5">
-                  <mssgle:LineSegment
-                    End="0,16.4176471788063" />
-                </mssgle:SegmentCollection>
-              </mssgle:Curve.Segments>
-            </mssgle:Curve>
-          </EdgeLayout.Curve>
-          <EdgeLayout.Labels>
-            <mssgm:EdgeLabel
-              BoundingBox="-48.19138671875,2.40413608940315,96.3827734375,11.609375"
-              RelativePosition="Any" />
-          </EdgeLayout.Labels>
-        </EdgeLayout>
-        <NodeLayout
-          Size="196,41.6"
-          Id="Package\DFT_Clean_Employee_Data\LK_Access_to_Resources"
-          TopLeft="105.000000223518,720.388235119171" />
-        <EdgeLayout
-          Id="Package\DFT_Clean_Employee_Data.Paths[Lookup Match Output2]"
-          TopLeft="201.685714497068,679.905882320767">
-          <EdgeLayout.Curve>
-            <mssgle:Curve
-              StartConnector="{assembly:Null}"
-              EndConnector="0,40.482352798404"
-              Start="0,0"
-              End="0,32.982352798404">
-              <mssgle:Curve.Segments>
-                <mssgle:SegmentCollection
-                  Capacity="5">
-                  <mssgle:LineSegment
-                    End="0,32.982352798404" />
-                </mssgle:SegmentCollection>
-              </mssgle:Curve.Segments>
-            </mssgle:Curve>
-          </EdgeLayout.Curve>
-          <EdgeLayout.Labels>
-            <mssgm:EdgeLabel
-              BoundingBox="-48.19138671875,10.686488899202,96.3827734375,11.609375"
-              RelativePosition="Any" />
-          </EdgeLayout.Labels>
-        </EdgeLayout>
-        <NodeLayout
-          Size="192,41.6"
-          Id="Package\DFT_Clean_Employee_Data\LK_Productivity_Change"
-          TopLeft="102.142857360293,786.023529100748" />
-        <EdgeLayout
-          Id="Package\DFT_Clean_Employee_Data.Paths[Lookup Match Output3]"
-          TopLeft="200.571428791905,761.988235119171">
-          <EdgeLayout.Curve>
-            <mssgle:Curve
-              StartConnector="{assembly:Null}"
-              EndConnector="0,24.0352939815771"
-              Start="0,0"
-              End="0,16.5352939815771">
-              <mssgle:Curve.Segments>
-                <mssgle:SegmentCollection
-                  Capacity="5">
-                  <mssgle:LineSegment
-                    End="0,16.5352939815771" />
-                </mssgle:SegmentCollection>
-              </mssgle:Curve.Segments>
-            </mssgle:Curve>
-          </EdgeLayout.Curve>
-          <EdgeLayout.Labels>
-            <mssgm:EdgeLabel
-              BoundingBox="-48.19138671875,2.46295949078853,96.3827734375,11.609375"
-              RelativePosition="Any" />
-          </EdgeLayout.Labels>
-        </EdgeLayout>
-        <NodeLayout
-          Size="205.6,41.6"
-          Id="Package\DFT_Clean_Employee_Data\LK_Satisfaction_with_Work"
-          TopLeft="100.000000212874,857.176470215551" />
-        <EdgeLayout
-          Id="Package\DFT_Clean_Employee_Data.Paths[Lookup Match Output4]"
-          TopLeft="200.471428786583,827.623529100748">
-          <EdgeLayout.Curve>
-            <mssgle:Curve
-              StartConnector="{assembly:Null}"
-              EndConnector="0,29.5529411148033"
-              Start="0,0"
-              End="0,22.0529411148033">
-              <mssgle:Curve.Segments>
-                <mssgle:SegmentCollection
-                  Capacity="5">
-                  <mssgle:LineSegment
-                    End="0,22.0529411148033" />
-                </mssgle:SegmentCollection>
-              </mssgle:Curve.Segments>
-            </mssgle:Curve>
-          </EdgeLayout.Curve>
-          <EdgeLayout.Labels>
-            <mssgm:EdgeLabel
-              BoundingBox="-48.19138671875,5.22178305740164,96.3827734375,11.609375"
-              RelativePosition="Any" />
-          </EdgeLayout.Labels>
-        </EdgeLayout>
-        <NodeLayout
-          Size="172.8,41.6"
-          Id="Package\DFT_Clean_Employee_Data\LK_Physical_Activity"
-          TopLeft="116.428571676417,922.470587871995" />
-        <EdgeLayout
-          Id="Package\DFT_Clean_Employee_Data.Paths[Lookup Match Output5]"
-          TopLeft="202.814285944646,898.776470215551">
-          <EdgeLayout.Curve>
-            <mssgle:Curve
-              StartConnector="{assembly:Null}"
-              EndConnector="0,23.6941176564434"
-              Start="0,0"
-              End="0,16.1941176564434">
-              <mssgle:Curve.Segments>
-                <mssgle:SegmentCollection
-                  Capacity="5">
-                  <mssgle:LineSegment
-                    End="0,16.1941176564434" />
-                </mssgle:SegmentCollection>
-              </mssgle:Curve.Segments>
-            </mssgle:Curve>
-          </EdgeLayout.Curve>
-          <EdgeLayout.Labels>
-            <mssgm:EdgeLabel
-              BoundingBox="-48.19138671875,2.29237132822169,96.3827734375,11.609375"
-              RelativePosition="Any" />
-          </EdgeLayout.Labels>
-        </EdgeLayout>
-        <NodeLayout
-          Size="160,41.6"
-          Id="Package\DFT_Clean_Employee_Data\LK_Sleep_Quality"
-          TopLeft="125.000000266092,990.741176279554" />
-        <EdgeLayout
-          Id="Package\DFT_Clean_Employee_Data.Paths[Lookup Match Output6]"
-          TopLeft="203.914285971255,964.070587871995">
-          <EdgeLayout.Curve>
-            <mssgle:Curve
-              StartConnector="{assembly:Null}"
-              EndConnector="0,26.6705884075594"
-              Start="0,0"
-              End="0,19.1705884075594">
-              <mssgle:Curve.Segments>
-                <mssgle:SegmentCollection
-                  Capacity="5">
-                  <mssgle:LineSegment
-                    End="0,19.1705884075594" />
-                </mssgle:SegmentCollection>
-              </mssgle:Curve.Segments>
-            </mssgle:Curve>
-          </EdgeLayout.Curve>
-          <EdgeLayout.Labels>
-            <mssgm:EdgeLabel
-              BoundingBox="-48.19138671875,3.78060670377971,96.3827734375,11.609375"
-              RelativePosition="Any" />
-          </EdgeLayout.Labels>
-        </EdgeLayout>
-        <NodeLayout
-          Size="128,41.6"
-          Id="Package\DFT_Clean_Employee_Data\LK_Region"
-          TopLeft="140.714286013829,1062.41176435666" />
-        <EdgeLayout
-          Id="Package\DFT_Clean_Employee_Data.Paths[Lookup Match Output7]"
-          TopLeft="204.857143139961,1032.34117627955">
-          <EdgeLayout.Curve>
-            <mssgle:Curve
-              StartConnector="{assembly:Null}"
-              EndConnector="0,30.0705880771047"
-              Start="0,0"
-              End="0,22.5705880771047">
-              <mssgle:Curve.Segments>
-                <mssgle:SegmentCollection
-                  Capacity="5">
-                  <mssgle:LineSegment
-                    End="0,22.5705880771047" />
-                </mssgle:SegmentCollection>
-              </mssgle:Curve.Segments>
-            </mssgle:Curve>
-          </EdgeLayout.Curve>
-          <EdgeLayout.Labels>
-            <mssgm:EdgeLabel
-              BoundingBox="-48.19138671875,5.48060653855237,96.3827734375,11.609375"
-              RelativePosition="Any" />
-          </EdgeLayout.Labels>
-        </EdgeLayout>
-        <NodeLayout
-          Size="179.2,41.6"
-          Id="Package\DFT_Clean_Employee_Data\DC_Convert_Numeric"
-          TopLeft="311.428572091521,1112.69411737157" />
-        <EdgeLayout
-          Id="Package\DFT_Clean_Employee_Data.Paths[Lookup Match Output8]"
-          TopLeft="268.714286013829,1083.21176435666">
-          <EdgeLayout.Curve>
-            <mssgle:Curve
-              StartConnector="{assembly:Null}"
-              EndConnector="42.7142860776917,50.2823530149089"
-              Start="0,0"
-              End="35.2142860776917,50.2823530149089">
-              <mssgle:Curve.Segments>
-                <mssgle:SegmentCollection
-                  Capacity="5">
-                  <mssgle:LineSegment
-                    End="17.3571430388458,0" />
-                  <mssgle:CubicBezierSegment
-                    Point1="17.3571430388458,0"
-                    Point2="21.3571430388458,0"
-                    Point3="21.3571430388458,4" />
-                  <mssgle:LineSegment
-                    End="21.3571430388458,46.2823530149089" />
-                  <mssgle:CubicBezierSegment
-                    Point1="21.3571430388458,46.2823530149089"
-                    Point2="21.3571430388458,50.2823530149089"
-                    Point3="25.3571430388458,50.2823530149089" />
-                  <mssgle:LineSegment
-                    End="35.2142860776917,50.2823530149089" />
-                </mssgle:SegmentCollection>
-              </mssgle:Curve.Segments>
-            </mssgle:Curve>
-          </EdgeLayout.Curve>
-          <EdgeLayout.Labels>
-            <mssgm:EdgeLabel
-              BoundingBox="-26.8342436799042,-17.609375,96.3827734375,11.609375"
-              RelativePosition="Any" />
-          </EdgeLayout.Labels>
-        </EdgeLayout>
-        <NodeLayout
-          Size="176,41.6"
-          Id="Package\DFT_Clean_Employee_Data\DC_Validate_Ranges"
-          TopLeft="312.142857807327,1190.99999982908" />
-        <EdgeLayout
-          Id="Package\DFT_Clean_Employee_Data.Paths[Derived Column Output2]"
-          TopLeft="400.585714949424,1154.29411737157">
-          <EdgeLayout.Curve>
-            <mssgle:Curve
-              StartConnector="{assembly:Null}"
-              EndConnector="0,36.7058824575072"
-              Start="0,0"
-              End="0,29.2058824575072">
-              <mssgle:Curve.Segments>
-                <mssgle:SegmentCollection
-                  Capacity="5">
-                  <mssgle:LineSegment
-                    End="0,29.2058824575072" />
+                    End="-256.833317442902,17.633332869278" />
                 </mssgle:SegmentCollection>
               </mssgle:Curve.Segments>
             </mssgle:Curve>
           </EdgeLayout.Curve>
           <EdgeLayout.Labels>
             <EdgeLabelCollection />
-          </EdgeLayout.Labels>
-        </EdgeLayout>
-        <NodeLayout
-          Size="238.4,41.6"
-          Id="Package\DFT_Clean_Employee_Data\OLE_DST_Employee_Clean_Stage"
-          TopLeft="283.571429175078,1268.01176435666" />
-        <EdgeLayout
-          Id="Package\DFT_Clean_Employee_Data.Paths[Derived Column Output3]"
-          TopLeft="401.457143491203,1232.59999982907">
-          <EdgeLayout.Curve>
-            <mssgle:Curve
-              StartConnector="{assembly:Null}"
-              EndConnector="0,35.411764527584"
-              Start="0,0"
-              End="0,27.911764527584">
-              <mssgle:Curve.Segments>
-                <mssgle:SegmentCollection
-                  Capacity="5">
-                  <mssgle:LineSegment
-                    End="0,27.911764527584" />
-                </mssgle:SegmentCollection>
-              </mssgle:Curve.Segments>
-            </mssgle:Curve>
-          </EdgeLayout.Curve>
-          <EdgeLayout.Labels>
-            <EdgeLabelCollection />
-          </EdgeLayout.Labels>
-        </EdgeLayout>
-        <NodeLayout
-          Size="165.6,41.6"
-          Id="Package\DFT_Clean_Employee_Data\LK_Work_Location"
-          TopLeft="115.714285960611,508.447058725666" />
-        <EdgeLayout
-          Id="Package\DFT_Clean_Employee_Data.Paths[Lookup Match Output9]"
-          TopLeft="199.642857397545,550.047058725666">
-          <EdgeLayout.Curve>
-            <mssgle:Curve
-              StartConnector="{assembly:Null}"
-              EndConnector="0,22.7411764162943"
-              Start="0,0"
-              End="0,15.2411764162943">
-              <mssgle:Curve.Segments>
-                <mssgle:SegmentCollection
-                  Capacity="5">
-                  <mssgle:LineSegment
-                    End="0,15.2411764162943" />
-                </mssgle:SegmentCollection>
-              </mssgle:Curve.Segments>
-            </mssgle:Curve>
-          </EdgeLayout.Curve>
-          <EdgeLayout.Labels>
-            <mssgm:EdgeLabel
-              BoundingBox="-48.19138671875,1.81590070814713,96.3827734375,11.609375"
-              RelativePosition="Any" />
-          </EdgeLayout.Labels>
-        </EdgeLayout>
-        <NodeLayout
-          Size="135.2,41.6"
-          Id="Package\DFT_Clean_Employee_Data\LK_Industry"
-          TopLeft="118.571428823836,435.34117629095" />
-        <EdgeLayout
-          Id="Package\DFT_Clean_Employee_Data.Paths[Lookup Match Output10]"
-          TopLeft="198.48571456093,399.482352627479">
-          <EdgeLayout.Curve>
-            <mssgle:Curve
-              StartConnector="{assembly:Null}"
-              EndConnector="-12.3142857370935,35.8588236634708"
-              Start="0,0"
-              End="-12.3142857370935,28.3588236634708">
-              <mssgle:Curve.Segments>
-                <mssgle:SegmentCollection
-                  Capacity="5">
-                  <mssgle:LineSegment
-                    End="0,13.9294118317354" />
-                  <mssgle:CubicBezierSegment
-                    Point1="0,13.9294118317354"
-                    Point2="0,17.9294118317354"
-                    Point3="-4,17.9294118317354" />
-                  <mssgle:LineSegment
-                    End="-8.31428573709351,17.9294118317354" />
-                  <mssgle:CubicBezierSegment
-                    Point1="-8.31428573709351,17.9294118317354"
-                    Point2="-12.3142857370935,17.9294118317354"
-                    Point3="-12.3142857370935,21.9294118317354" />
-                  <mssgle:LineSegment
-                    End="-12.3142857370935,28.3588236634708" />
-                </mssgle:SegmentCollection>
-              </mssgle:Curve.Segments>
-            </mssgle:Curve>
-          </EdgeLayout.Curve>
-          <EdgeLayout.Labels>
-            <mssgm:EdgeLabel
-              BoundingBox="-54.3485295872968,22.9294118317354,96.3827734375,11.609375"
-              RelativePosition="Any" />
-          </EdgeLayout.Labels>
-        </EdgeLayout>
-        <EdgeLayout
-          Id="Package\DFT_Clean_Employee_Data.Paths[Lookup Match Output11]"
-          TopLeft="186.171428823836,476.94117629095">
-          <EdgeLayout.Curve>
-            <mssgle:Curve
-              StartConnector="{assembly:Null}"
-              EndConnector="12.3428571367751,31.5058824347169"
-              Start="0,0"
-              End="12.3428571367751,24.0058824347169">
-              <mssgle:Curve.Segments>
-                <mssgle:SegmentCollection
-                  Capacity="5">
-                  <mssgle:LineSegment
-                    End="0,11.7529412173584" />
-                  <mssgle:CubicBezierSegment
-                    Point1="0,11.7529412173584"
-                    Point2="0,15.7529412173584"
-                    Point3="4,15.7529412173584" />
-                  <mssgle:LineSegment
-                    End="8.34285713677505,15.7529412173584" />
-                  <mssgle:CubicBezierSegment
-                    Point1="8.34285713677505,15.7529412173584"
-                    Point2="12.3428571367751,15.7529412173584"
-                    Point3="12.3428571367751,19.7529412173584" />
-                  <mssgle:LineSegment
-                    End="12.3428571367751,24.0058824347169" />
-                </mssgle:SegmentCollection>
-              </mssgle:Curve.Segments>
-            </mssgle:Curve>
-          </EdgeLayout.Curve>
-          <EdgeLayout.Labels>
-            <mssgm:EdgeLabel
-              BoundingBox="-42.0199581503625,20.7529412173584,96.3827734375,11.609375"
-              RelativePosition="Any" />
           </EdgeLayout.Labels>
         </EdgeLayout>
       </GraphLayout>
     </LayoutInfo>
   </TaskHost>
-  <PipelineComponentMetadata
-    design-time-name="Package\DFT_Clean_Employee_Data\OLE DB Source">
-    <Properties>
-      <Property>
-        <Name>DataSourceViewID</Name>
-      </Property>
-      <Property>
-        <Name>TableInfoObjectType</Name>
-        <Value
-          type="q2:string">Table</Value>
-      </Property>
-    </Properties>
-  </PipelineComponentMetadata>
-  <PipelineComponentMetadata
-    design-time-name="Package\DFT_Clean_Employee_Data\LK_Gender">
-    <Properties>
-      <Property>
-        <Name>OverwriteParamsSQLProp</Name>
-        <Value
-          type="q2:boolean">false</Value>
-      </Property>
-      <Property>
-        <Name>UsedTableName</Name>
-        <Value
-          type="q3:string"></Value>
-      </Property>
-      <Property>
-        <Name>TableInfoObjectType</Name>
-        <Value
-          type="q4:int">0</Value>
-      </Property>
-      <Property>
-        <Name>DataSourceViewID</Name>
-      </Property>
-    </Properties>
-  </PipelineComponentMetadata>
-  <PipelineComponentMetadata
-    design-time-name="Package\DFT_Clean_Employee_Data\LK_Job_Role">
-    <Properties>
-      <Property>
-        <Name>OverwriteParamsSQLProp</Name>
-        <Value
-          type="q2:boolean">false</Value>
-      </Property>
-      <Property>
-        <Name>UsedTableName</Name>
-        <Value
-          type="q3:string"></Value>
-      </Property>
-      <Property>
-        <Name>TableInfoObjectType</Name>
-        <Value
-          type="q4:int">0</Value>
-      </Property>
-      <Property>
-        <Name>DataSourceViewID</Name>
-      </Property>
-    </Properties>
-  </PipelineComponentMetadata>
-  <PipelineComponentMetadata
-    design-time-name="Package\DFT_Clean_Employee_Data\LK_Stress_Level">
-    <Properties>
-      <Property>
-        <Name>OverwriteParamsSQLProp</Name>
-        <Value
-          type="q2:boolean">false</Value>
-      </Property>
-      <Property>
-        <Name>UsedTableName</Name>
-        <Value
-          type="q3:string"></Value>
-      </Property>
-      <Property>
-        <Name>TableInfoObjectType</Name>
-        <Value
-          type="q4:int">0</Value>
-      </Property>
-      <Property>
-        <Name>DataSourceViewID</Name>
-      </Property>
-    </Properties>
-  </PipelineComponentMetadata>
-  <PipelineComponentMetadata
-    design-time-name="Package\DFT_Clean_Employee_Data\LK_Mental_Health_Condition">
-    <Properties>
-      <Property>
-        <Name>OverwriteParamsSQLProp</Name>
-        <Value
-          type="q2:boolean">false</Value>
-      </Property>
-      <Property>
-        <Name>UsedTableName</Name>
-        <Value
-          type="q3:string"></Value>
-      </Property>
-      <Property>
-        <Name>TableInfoObjectType</Name>
-        <Value
-          type="q4:int">0</Value>
-      </Property>
-      <Property>
-        <Name>DataSourceViewID</Name>
-      </Property>
-    </Properties>
-  </PipelineComponentMetadata>
-  <PipelineComponentMetadata
-    design-time-name="Package\DFT_Clean_Employee_Data\LK_Access_to_Resources">
-    <Properties>
-      <Property>
-        <Name>OverwriteParamsSQLProp</Name>
-        <Value
-          type="q2:boolean">false</Value>
-      </Property>
-      <Property>
-        <Name>UsedTableName</Name>
-        <Value
-          type="q3:string"></Value>
-      </Property>
-      <Property>
-        <Name>TableInfoObjectType</Name>
-        <Value
-          type="q4:int">0</Value>
-      </Property>
-      <Property>
-        <Name>DataSourceViewID</Name>
-      </Property>
-    </Properties>
-  </PipelineComponentMetadata>
-  <PipelineComponentMetadata
-    design-time-name="Package\DFT_Clean_Employee_Data\LK_Productivity_Change">
-    <Properties>
-      <Property>
-        <Name>OverwriteParamsSQLProp</Name>
-        <Value
-          type="q2:boolean">false</Value>
-      </Property>
-      <Property>
-        <Name>UsedTableName</Name>
-        <Value
-          type="q3:string"></Value>
-      </Property>
-      <Property>
-        <Name>TableInfoObjectType</Name>
-        <Value
-          type="q4:int">0</Value>
-      </Property>
-      <Property>
-        <Name>DataSourceViewID</Name>
-      </Property>
-    </Properties>
-  </PipelineComponentMetadata>
-  <PipelineComponentMetadata
-    design-time-name="Package\DFT_Clean_Employee_Data\LK_Satisfaction_with_Work">
-    <Properties>
-      <Property>
-        <Name>OverwriteParamsSQLProp</Name>
-        <Value
-          type="q2:boolean">false</Value>
-      </Property>
-      <Property>
-        <Name>UsedTableName</Name>
-        <Value
-          type="q3:string"></Value>
-      </Property>
-      <Property>
-        <Name>TableInfoObjectType</Name>
-        <Value
-          type="q4:int">0</Value>
-      </Property>
-      <Property>
-        <Name>DataSourceViewID</Name>
-      </Property>
-    </Properties>
-  </PipelineComponentMetadata>
-  <PipelineComponentMetadata
-    design-time-name="Package\DFT_Clean_Employee_Data\LK_Physical_Activity">
-    <Properties>
-      <Property>
-        <Name>OverwriteParamsSQLProp</Name>
-        <Value
-          type="q2:boolean">false</Value>
-      </Property>
-      <Property>
-        <Name>UsedTableName</Name>
-        <Value
-          type="q3:string"></Value>
-      </Property>
-      <Property>
-        <Name>TableInfoObjectType</Name>
-        <Value
-          type="q4:int">0</Value>
-      </Property>
-      <Property>
-        <Name>DataSourceViewID</Name>
-      </Property>
-    </Properties>
-  </PipelineComponentMetadata>
-  <PipelineComponentMetadata
-    design-time-name="Package\DFT_Clean_Employee_Data\LK_Sleep_Quality">
-    <Properties>
-      <Property>
-        <Name>OverwriteParamsSQLProp</Name>
-        <Value
-          type="q2:boolean">false</Value>
-      </Property>
-      <Property>
-        <Name>UsedTableName</Name>
-        <Value
-          type="q3:string"></Value>
-      </Property>
-      <Property>
-        <Name>TableInfoObjectType</Name>
-        <Value
-          type="q4:int">0</Value>
-      </Property>
-      <Property>
-        <Name>DataSourceViewID</Name>
-      </Property>
-    </Properties>
-  </PipelineComponentMetadata>
-  <PipelineComponentMetadata
-    design-time-name="Package\DFT_Clean_Employee_Data\LK_Region">
-    <Properties>
-      <Property>
-        <Name>OverwriteParamsSQLProp</Name>
-        <Value
-          type="q2:boolean">false</Value>
-      </Property>
-      <Property>
-        <Name>UsedTableName</Name>
-        <Value
-          type="q3:string"></Value>
-      </Property>
-      <Property>
-        <Name>TableInfoObjectType</Name>
-        <Value
-          type="q4:int">0</Value>
-      </Property>
-      <Property>
-        <Name>DataSourceViewID</Name>
-      </Property>
-    </Properties>
-  </PipelineComponentMetadata>
   <PipelineComponentMetadata
     design-time-name="Package\DFT_Clean_Employee_Data\OLE_DST_Employee_Clean_Stage">
     <Properties>
@@ -5197,12 +5027,25 @@ FROM stg.Employee_Raw_Integrated;</property>
     </Properties>
   </PipelineComponentMetadata>
   <PipelineComponentMetadata
-    design-time-name="Package\DFT_Clean_Employee_Data\LK_Work_Location">
+    design-time-name="Package\DFT_Clean_Employee_Data\OLE DB Source">
+    <Properties>
+      <Property>
+        <Name>DataSourceViewID</Name>
+      </Property>
+      <Property>
+        <Name>TableInfoObjectType</Name>
+        <Value
+          type="q2:string">Table</Value>
+      </Property>
+    </Properties>
+  </PipelineComponentMetadata>
+  <PipelineComponentMetadata
+    design-time-name="Package\DFT_Clean_Employee_Data\LK_Productivity_Change">
     <Properties>
       <Property>
         <Name>OverwriteParamsSQLProp</Name>
         <Value
-          type="q2:boolean">false</Value>
+          type="q2:string">false</Value>
       </Property>
       <Property>
         <Name>UsedTableName</Name>
@@ -5212,7 +5055,237 @@ FROM stg.Employee_Raw_Integrated;</property>
       <Property>
         <Name>TableInfoObjectType</Name>
         <Value
-          type="q4:int">0</Value>
+          type="q4:string">0</Value>
+      </Property>
+      <Property>
+        <Name>DataSourceViewID</Name>
+      </Property>
+    </Properties>
+  </PipelineComponentMetadata>
+  <PipelineComponentMetadata
+    design-time-name="Package\DFT_Clean_Employee_Data\LK_Job_Role">
+    <Properties>
+      <Property>
+        <Name>OverwriteParamsSQLProp</Name>
+        <Value
+          type="q2:string">false</Value>
+      </Property>
+      <Property>
+        <Name>UsedTableName</Name>
+        <Value
+          type="q3:string"></Value>
+      </Property>
+      <Property>
+        <Name>TableInfoObjectType</Name>
+        <Value
+          type="q4:string">0</Value>
+      </Property>
+      <Property>
+        <Name>DataSourceViewID</Name>
+      </Property>
+    </Properties>
+  </PipelineComponentMetadata>
+  <PipelineComponentMetadata
+    design-time-name="Package\DFT_Clean_Employee_Data\LK_Access_to_Resources">
+    <Properties>
+      <Property>
+        <Name>OverwriteParamsSQLProp</Name>
+        <Value
+          type="q2:string">false</Value>
+      </Property>
+      <Property>
+        <Name>UsedTableName</Name>
+        <Value
+          type="q3:string"></Value>
+      </Property>
+      <Property>
+        <Name>TableInfoObjectType</Name>
+        <Value
+          type="q4:string">0</Value>
+      </Property>
+      <Property>
+        <Name>DataSourceViewID</Name>
+      </Property>
+    </Properties>
+  </PipelineComponentMetadata>
+  <PipelineComponentMetadata
+    design-time-name="Package\DFT_Clean_Employee_Data\LK_Stress_Level">
+    <Properties>
+      <Property>
+        <Name>OverwriteParamsSQLProp</Name>
+        <Value
+          type="q2:string">false</Value>
+      </Property>
+      <Property>
+        <Name>UsedTableName</Name>
+        <Value
+          type="q3:string"></Value>
+      </Property>
+      <Property>
+        <Name>TableInfoObjectType</Name>
+        <Value
+          type="q4:string">0</Value>
+      </Property>
+      <Property>
+        <Name>DataSourceViewID</Name>
+      </Property>
+    </Properties>
+  </PipelineComponentMetadata>
+  <PipelineComponentMetadata
+    design-time-name="Package\DFT_Clean_Employee_Data\LK_Region">
+    <Properties>
+      <Property>
+        <Name>OverwriteParamsSQLProp</Name>
+        <Value
+          type="q2:string">false</Value>
+      </Property>
+      <Property>
+        <Name>UsedTableName</Name>
+        <Value
+          type="q3:string"></Value>
+      </Property>
+      <Property>
+        <Name>TableInfoObjectType</Name>
+        <Value
+          type="q4:string">0</Value>
+      </Property>
+      <Property>
+        <Name>DataSourceViewID</Name>
+      </Property>
+    </Properties>
+  </PipelineComponentMetadata>
+  <PipelineComponentMetadata
+    design-time-name="Package\DFT_Clean_Employee_Data\LK_Mental_Health_Condition">
+    <Properties>
+      <Property>
+        <Name>OverwriteParamsSQLProp</Name>
+        <Value
+          type="q2:string">false</Value>
+      </Property>
+      <Property>
+        <Name>UsedTableName</Name>
+        <Value
+          type="q3:string"></Value>
+      </Property>
+      <Property>
+        <Name>TableInfoObjectType</Name>
+        <Value
+          type="q4:string">0</Value>
+      </Property>
+      <Property>
+        <Name>DataSourceViewID</Name>
+      </Property>
+    </Properties>
+  </PipelineComponentMetadata>
+  <PipelineComponentMetadata
+    design-time-name="Package\DFT_Clean_Employee_Data\LK_Gender">
+    <Properties>
+      <Property>
+        <Name>OverwriteParamsSQLProp</Name>
+        <Value
+          type="q2:string">false</Value>
+      </Property>
+      <Property>
+        <Name>UsedTableName</Name>
+        <Value
+          type="q3:string"></Value>
+      </Property>
+      <Property>
+        <Name>TableInfoObjectType</Name>
+        <Value
+          type="q4:string">0</Value>
+      </Property>
+      <Property>
+        <Name>DataSourceViewID</Name>
+      </Property>
+    </Properties>
+  </PipelineComponentMetadata>
+  <PipelineComponentMetadata
+    design-time-name="Package\DFT_Clean_Employee_Data\LK_Sleep_Quality">
+    <Properties>
+      <Property>
+        <Name>OverwriteParamsSQLProp</Name>
+        <Value
+          type="q2:string">false</Value>
+      </Property>
+      <Property>
+        <Name>UsedTableName</Name>
+        <Value
+          type="q3:string"></Value>
+      </Property>
+      <Property>
+        <Name>TableInfoObjectType</Name>
+        <Value
+          type="q4:string">0</Value>
+      </Property>
+      <Property>
+        <Name>DataSourceViewID</Name>
+      </Property>
+    </Properties>
+  </PipelineComponentMetadata>
+  <PipelineComponentMetadata
+    design-time-name="Package\DFT_Clean_Employee_Data\LK_Work_Location">
+    <Properties>
+      <Property>
+        <Name>OverwriteParamsSQLProp</Name>
+        <Value
+          type="q2:string">false</Value>
+      </Property>
+      <Property>
+        <Name>UsedTableName</Name>
+        <Value
+          type="q3:string"></Value>
+      </Property>
+      <Property>
+        <Name>TableInfoObjectType</Name>
+        <Value
+          type="q4:string">0</Value>
+      </Property>
+      <Property>
+        <Name>DataSourceViewID</Name>
+      </Property>
+    </Properties>
+  </PipelineComponentMetadata>
+  <PipelineComponentMetadata
+    design-time-name="Package\DFT_Clean_Employee_Data\LK_Satisfaction_with_Work">
+    <Properties>
+      <Property>
+        <Name>OverwriteParamsSQLProp</Name>
+        <Value
+          type="q2:string">false</Value>
+      </Property>
+      <Property>
+        <Name>UsedTableName</Name>
+        <Value
+          type="q3:string"></Value>
+      </Property>
+      <Property>
+        <Name>TableInfoObjectType</Name>
+        <Value
+          type="q4:string">0</Value>
+      </Property>
+      <Property>
+        <Name>DataSourceViewID</Name>
+      </Property>
+    </Properties>
+  </PipelineComponentMetadata>
+  <PipelineComponentMetadata
+    design-time-name="Package\DFT_Clean_Employee_Data\LK_Physical_Activity">
+    <Properties>
+      <Property>
+        <Name>OverwriteParamsSQLProp</Name>
+        <Value
+          type="q2:string">false</Value>
+      </Property>
+      <Property>
+        <Name>UsedTableName</Name>
+        <Value
+          type="q3:string"></Value>
+      </Property>
+      <Property>
+        <Name>TableInfoObjectType</Name>
+        <Value
+          type="q4:string">0</Value>
       </Property>
       <Property>
         <Name>DataSourceViewID</Name>
