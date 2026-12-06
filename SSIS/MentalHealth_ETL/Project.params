@@ -35,9 +35,10 @@
       <SSIS:Property
         SSIS:Name="Required">0</SSIS:Property>
       <SSIS:Property
-        SSIS:Name="Sensitive">0</SSIS:Property>
+        SSIS:Name="Sensitive">1</SSIS:Property>
       <SSIS:Property
-        SSIS:Name="Value">D:\GitHub\Business Intelligence\workplace-mental-health-analytics\SSIS\Schemas</SSIS:Property>
+        SSIS:Name="Value"
+        SSIS:Sensitive="1"></SSIS:Property>
       <SSIS:Property
         SSIS:Name="DataType">18</SSIS:Property>
     </SSIS:Properties>
@@ -56,9 +57,10 @@
       <SSIS:Property
         SSIS:Name="Required">0</SSIS:Property>
       <SSIS:Property
-        SSIS:Name="Sensitive">0</SSIS:Property>
+        SSIS:Name="Sensitive">1</SSIS:Property>
       <SSIS:Property
-        SSIS:Name="Value">D:\GitHub\Business Intelligence\workplace-mental-health-analytics\SSIS\Output</SSIS:Property>
+        SSIS:Name="Value"
+        SSIS:Sensitive="1"></SSIS:Property>
       <SSIS:Property
         SSIS:Name="DataType">18</SSIS:Property>
     </SSIS:Properties>

@@ -11,8 +11,9 @@
   DTS:LocaleID="1033"
   DTS:ObjectName="Profile_Raw_Data"
   DTS:PackageType="5"
-  DTS:VersionBuild="15"
-  DTS:VersionGUID="{A2BDDAE1-AE81-4800-ABFF-10D8CE7610F4}">
+  DTS:ProtectionLevel="0"
+  DTS:VersionBuild="17"
+  DTS:VersionGUID="{A0D1353D-0E28-4E79-9DAD-C1FB90342F62}">
   <DTS:Property
     DTS:Name="PackageFormatVersion">8</DTS:Property>
   <DTS:ConnectionManagers>
@@ -205,7 +206,7 @@
         <NodeLayout
           Size="188.8,41.6"
           Id="Package\DPT_Profile_Raw_Data"
-          TopLeft="223.333321130939,58.9333329235182" />
+          TopLeft="352.499980740251,123.066665810876" />
       </GraphLayout>
     </LayoutInfo>
   </Package>
