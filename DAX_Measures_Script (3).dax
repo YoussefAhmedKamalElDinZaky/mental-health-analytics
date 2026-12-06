@@ -1,0 +1,301 @@
+// Mental Health Analytics - measures
+DEFINE
+
+    // core kpis
+
+    MEASURE _Measures[Total Employees] =
+        DISTINCTCOUNT(FactEmployeeWellbeing[Employee_ID])
+
+    MEASURE _Measures[Bad Condition Employees] =
+        CALCULATE(
+            [Total Employees],
+            FactEmployeeWellbeing[MentalHealthCondition] = "Bad"
+        )
+
+    MEASURE _Measures[Good Condition Employees] =
+        CALCULATE(
+            [Total Employees],
+            FactEmployeeWellbeing[MentalHealthCondition] = "Good"
+        )
+
+    MEASURE _Measures[Bad Rate %] =
+        DIVIDE([Bad Condition Employees], [Total Employees])
+
+    MEASURE _Measures[Good Rate %] =
+        DIVIDE([Good Condition Employees], [Total Employees])
+
+    // benchmark: ignores every slicer
+    MEASURE _Measures[Overall Bad Rate %] =
+        CALCULATE([Bad Rate %], REMOVEFILTERS())
+
+    MEASURE _Measures[Bad Rate vs Overall (pp)] =
+        [Bad Rate %] - [Overall Bad Rate %]
+
+
+    // workforce profile
+
+    MEASURE _Measures[Avg Age] =
+        AVERAGE(FactEmployeeWellbeing[Age])
+
+    MEASURE _Measures[Avg Years of Experience] =
+        AVERAGE(FactEmployeeWellbeing[YearsOfExperience])
+
+    MEASURE _Measures[Avg Hours Per Week] =
+        AVERAGE(FactEmployeeWellbeing[HoursWorkedPerWeek])
+
+    MEASURE _Measures[Avg Virtual Meetings] =
+        AVERAGE(FactEmployeeWellbeing[VirtualMeetings])
+
+    MEASURE _Measures[Avg Work-Life Balance] =
+        AVERAGE(FactEmployeeWellbeing[WorkLifeBalanceRating])
+
+    MEASURE _Measures[Avg Social Isolation] =
+        AVERAGE(FactEmployeeWellbeing[SocialIsolationRating])
+
+
+    // risk factors
+
+    MEASURE _Measures[High Stress %] =
+        DIVIDE(
+            CALCULATE([Total Employees], DimStressLevel[StressLevel] = "High"),
+            CALCULATE([Total Employees], DimStressLevel[StressLevel] <> "Unknown")
+        )
+
+    MEASURE _Measures[Poor Sleep %] =
+        DIVIDE(
+            CALCULATE([Total Employees], DimSleepQuality[SleepQuality] = "Poor"),
+            CALCULATE([Total Employees], DimSleepQuality[SleepQuality] <> "Unknown")
+        )
+
+    MEASURE _Measures[No Physical Activity %] =
+        DIVIDE(
+            CALCULATE([Total Employees], DimPhysicalActivity[PhysicalActivity] = "None"),
+            CALCULATE(
+                [Total Employees],
+                DimPhysicalActivity[PhysicalActivity] <> "Unknown"
+            )
+        )
+
+    MEASURE _Measures[Unsatisfied %] =
+        DIVIDE(
+            CALCULATE([Total Employees], DimSatisfaction[Satisfaction] = "Unsatisfied"),
+            CALCULATE([Total Employees], DimSatisfaction[Satisfaction] <> "Unknown")
+        )
+
+    MEASURE _Measures[Satisfied %] =
+        DIVIDE(
+            CALCULATE([Total Employees], DimSatisfaction[Satisfaction] = "Satisfied"),
+            CALCULATE([Total Employees], DimSatisfaction[Satisfaction] <> "Unknown")
+        )
+
+    MEASURE _Measures[Productivity Decrease %] =
+        DIVIDE(
+            CALCULATE(
+                [Total Employees],
+                DimProductivityChange[ProductivityChange] = "Decrease"
+            ),
+            CALCULATE(
+                [Total Employees],
+                DimProductivityChange[ProductivityChange] <> "Unknown"
+            )
+        )
+
+    MEASURE _Measures[Productivity Increase %] =
+        DIVIDE(
+            CALCULATE(
+                [Total Employees],
+                DimProductivityChange[ProductivityChange] = "Increase"
+            ),
+            CALCULATE(
+                [Total Employees],
+                DimProductivityChange[ProductivityChange] <> "Unknown"
+            )
+        )
+
+    MEASURE _Measures[Net Productivity Change] =
+        [Productivity Increase %] - [Productivity Decrease %]
+
+    MEASURE _Measures[Remote Employees %] =
+        DIVIDE(
+            CALCULATE([Total Employees], DimWorkLocation[WorkLocation] = "Remote"),
+            CALCULATE([Total Employees], DimWorkLocation[WorkLocation] <> "Unknown")
+        )
+
+
+    // mental health resources
+
+    MEASURE _Measures[Resource Access %] =
+        DIVIDE(
+            CALCULATE([Total Employees], DimResourceAccess[ResourceAccess] = "Yes"),
+            CALCULATE([Total Employees], DimResourceAccess[ResourceAccess] <> "Unknown")
+        )
+
+    MEASURE _Measures[Bad Rate - With Access] =
+        CALCULATE([Bad Rate %], DimResourceAccess[ResourceAccess] = "Yes")
+
+    MEASURE _Measures[Bad Rate - Without Access] =
+        CALCULATE([Bad Rate %], DimResourceAccess[ResourceAccess] = "No")
+
+    // association only, not proof of cause
+    MEASURE _Measures[Access Impact (pp)] =
+        [Bad Rate - Without Access] - [Bad Rate - With Access]
+
+
+    // high-risk segments
+
+    MEASURE _Measures[High Stress + Poor Sleep Employees] =
+        CALCULATE(
+            [Total Employees],
+            DimStressLevel[StressLevel] = "High",
+            DimSleepQuality[SleepQuality] = "Poor"
+        )
+
+    MEASURE _Measures[Bad Rate - High Stress + Poor Sleep] =
+        CALCULATE(
+            [Bad Rate %],
+            DimStressLevel[StressLevel] = "High",
+            DimSleepQuality[SleepQuality] = "Poor"
+        )
+
+    // 50 hours is our own cut-off for overwork
+    MEASURE _Measures[Long Hours Employees (50+)] =
+        CALCULATE([Total Employees], FactEmployeeWellbeing[HoursWorkedPerWeek] >= 50)
+
+    MEASURE _Measures[Bad Rate - Long Hours] =
+        CALCULATE([Bad Rate %], FactEmployeeWellbeing[HoursWorkedPerWeek] >= 50)
+
+    MEASURE _Measures[Isolated Employees (4+)] =
+        CALCULATE(
+            [Total Employees],
+            FactEmployeeWellbeing[SocialIsolationRating] >= 4
+        )
+
+    MEASURE _Measures[Bad Rate - Isolated] =
+        CALCULATE([Bad Rate %], FactEmployeeWellbeing[SocialIsolationRating] >= 4)
+
+    MEASURE _Measures[Highest Risk Job Role] =
+        VAR t =
+            TOPN(
+                1,
+                FILTER(VALUES(DimJobRole[JobRole]), DimJobRole[JobRole] <> "Unknown"),
+                [Bad Rate %], DESC
+            )
+        RETURN
+            CONCATENATEX(t, DimJobRole[JobRole], ", ")
+
+    MEASURE _Measures[Highest Risk Region] =
+        VAR t =
+            TOPN(
+                1,
+                FILTER(VALUES(DimRegion[Region]), DimRegion[Region] <> "Unknown"),
+                [Bad Rate %], DESC
+            )
+        RETURN
+            CONCATENATEX(t, DimRegion[Region], ", ")
+
+    // 1 = highest bad rate
+    MEASURE _Measures[Job Role Risk Rank] =
+        IF(
+            ISINSCOPE(DimJobRole[JobRole]),
+            RANKX(FILTER(ALL(DimJobRole[JobRole]), DimJobRole[JobRole] <> "Unknown"), [Bad Rate %], , DESC, DENSE)
+        )
+
+
+    // ml predictions
+
+    MEASURE _Measures[ML Employees Scored] =
+        DISTINCTCOUNT(ML_Predictions[Employee_ID])
+
+    MEASURE _Measures[Avg Predicted Risk] =
+        AVERAGE(ML_Predictions[Predicted_Prob_Bad])
+
+    MEASURE _Measures[Predicted Bad Employees] =
+        CALCULATE([ML Employees Scored], ML_Predictions[Predicted_Label] = "Bad")
+
+    MEASURE _Measures[High Risk Employees] =
+        CALCULATE([ML Employees Scored], ML_Predictions[Risk_Band] = "High")
+
+    MEASURE _Measures[Medium Risk Employees] =
+        CALCULATE([ML Employees Scored], ML_Predictions[Risk_Band] = "Medium")
+
+    MEASURE _Measures[Low Risk Employees] =
+        CALCULATE([ML Employees Scored], ML_Predictions[Risk_Band] = "Low")
+
+    MEASURE _Measures[High Risk %] =
+        DIVIDE([High Risk Employees], [ML Employees Scored])
+
+    // confusion matrix, computed over all 7,000 scored rows
+    MEASURE _Measures[True Positives (TP)] =
+        CALCULATE(
+            [Total Employees],
+            ML_Predictions[Predicted_Label] = "Bad",
+            FactEmployeeWellbeing[IsMentalHealthBad] = 1
+        )
+
+    MEASURE _Measures[False Positives (FP)] =
+        CALCULATE(
+            [Total Employees],
+            ML_Predictions[Predicted_Label] = "Bad",
+            FactEmployeeWellbeing[IsMentalHealthBad] = 0
+        )
+
+    MEASURE _Measures[False Negatives (FN)] =
+        CALCULATE(
+            [Total Employees],
+            ML_Predictions[Predicted_Label] = "Good",
+            FactEmployeeWellbeing[IsMentalHealthBad] = 1
+        )
+
+    MEASURE _Measures[True Negatives (TN)] =
+        CALCULATE(
+            [Total Employees],
+            ML_Predictions[Predicted_Label] = "Good",
+            FactEmployeeWellbeing[IsMentalHealthBad] = 0
+        )
+
+    MEASURE _Measures[Model Accuracy] =
+        DIVIDE(
+            [True Positives (TP)] + [True Negatives (TN)],
+            [True Positives (TP)] + [True Negatives (TN)] + [False Positives (FP)] + [False Negatives (FN)]
+        )
+
+    MEASURE _Measures[Model Precision] =
+        DIVIDE([True Positives (TP)], [True Positives (TP)] + [False Positives (FP)])
+
+    MEASURE _Measures[Model Recall] =
+        DIVIDE([True Positives (TP)], [True Positives (TP)] + [False Negatives (FN)])
+
+    MEASURE _Measures[Model F1 Score] =
+        DIVIDE(
+            2 * [Model Precision] * [Model Recall],
+            [Model Precision] + [Model Recall]
+        )
+
+
+    // titles and colors
+
+    // red 5 points above overall, green 5 below
+    MEASURE _Measures[Bad Rate Color] =
+        VAR r = [Bad Rate %]
+        VAR o = [Overall Bad Rate %]
+        RETURN
+            SWITCH(
+                TRUE(),
+                ISBLANK(r), BLANK(),
+                r >= o + 0.05, "#C0392B",
+                r <= o - 0.05, "#27AE60",
+                "#F39C12"
+            )
+
+    MEASURE _Measures[Region Selection Label] =
+        IF(
+            ISFILTERED(DimRegion[Region]),
+            CONCATENATEX(VALUES(DimRegion[Region]), DimRegion[Region], ", ", DimRegion[Region], ASC),
+            "All Regions"
+        )
+
+    MEASURE _Measures[Dynamic Title - Bad Rate] =
+        "Bad Rate: " & FORMAT([Bad Rate %], "0.0%") & " | " & [Region Selection Label]
+
+EVALUATE
+ROW("Employees", [Total Employees], "Bad Rate", [Bad Rate %])

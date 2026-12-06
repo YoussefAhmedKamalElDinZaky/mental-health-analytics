@@ -1,0 +1,36 @@
+// FactEmployeeWellbeing
+Hours Band =
+SWITCH(
+    TRUE(),
+    ISBLANK(FactEmployeeWellbeing[HoursWorkedPerWeek]), "Unknown",
+    FactEmployeeWellbeing[HoursWorkedPerWeek] < 30, "Under 30",
+    FactEmployeeWellbeing[HoursWorkedPerWeek] < 40, "30-39",
+    FactEmployeeWellbeing[HoursWorkedPerWeek] < 50, "40-49",
+    "50+"
+)
+
+// FactEmployeeWellbeing
+Hours Band Order =
+SWITCH(
+    TRUE(),
+    ISBLANK(FactEmployeeWellbeing[HoursWorkedPerWeek]), 5,
+    FactEmployeeWellbeing[HoursWorkedPerWeek] < 30, 1,
+    FactEmployeeWellbeing[HoursWorkedPerWeek] < 40, 2,
+    FactEmployeeWellbeing[HoursWorkedPerWeek] < 50, 3,
+    4
+)
+
+// FactEmployeeWellbeing
+Experience Band =
+SWITCH(
+    TRUE(),
+    ISBLANK(FactEmployeeWellbeing[YearsOfExperience]), "Unknown",
+    FactEmployeeWellbeing[YearsOfExperience] < 5, "0-4 yrs",
+    FactEmployeeWellbeing[YearsOfExperience] < 10, "5-9 yrs",
+    FactEmployeeWellbeing[YearsOfExperience] < 20, "10-19 yrs",
+    "20+ yrs"
+)
+
+// ML_Predictions
+Risk Band Order =
+SWITCH(ML_Predictions[Risk_Band], "Low", 1, "Medium", 2, "High", 3, 4)
